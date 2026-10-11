@@ -29,6 +29,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `S-XEOL`: preferred label.
 - BioSAXS: add missing skos:prefLabel.
 - `total_electrons`: no longer equivalent to `auger_electrons` or `photo_electrons`, it means all emitted electrons together.
+- TFY-XAS, PFY-XAS and HERFD-XAS are no longer equivalent; HERFD-XAS is a PFY-XAS.
 
 ## [2.1.0]
 
