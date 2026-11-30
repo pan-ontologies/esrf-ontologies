@@ -1,3 +1,21 @@
+# Contributing
+
+## How to contribute
+
+1. Before starting any work, open an issue (or comment on an existing one) to describe the change
+   and agree on the approach with a maintainer.
+2. Ontology changes (techniques, labels, definitions, ...) need someone who knows the scientific domain.
+   Describe the scientific need in the issue.
+3. Create a branch named after the issue number, make your changes and run the checks described below.
+4. Open a pull request that links the issue and fill in the pull request template.
+
+Pull requests that are not linked to an agreed issue may be closed without review.
+
+## AI policy
+
+If you use generative AI at any point of the process, read and comply with our
+[policy on generative AI](doc/ai_policy.rst).
+
 ## Getting started
 
 Development requirements are listed in `pyproject.toml` and can be installed with
