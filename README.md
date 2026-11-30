@@ -2,18 +2,14 @@
 
 The *ESRF Ontologies* project provides ontologies related to [ESRF](https://esrf.fr/) data acquisition.
 
-Ontologies maintained by the ESRF in this repository:
+Ontologies provided in this repository:
 
-* *ESRFET* is an ontology of experimental techniques used at the ESRF connected to
-  the [PaNET](https://doi.org/10.5281/zenodo.4806026) ontology.
-* *ESRFFAIR* is an ontology of experiment participation (work in progress).
-
-Ontologies maintained elsewhere and included here as copies of their upstream source:
-
-| Ontology | Maintained by | Upstream source |
-|----------|---------------|-----------------|
-| *PaNET* | [PaN Ontologies](https://github.com/pan-ontologies) (originally ExPaNDS) | https://github.com/pan-ontologies/PaNET |
-| *NeXus Ontology* | [NIAC](https://www.nexusformat.org/NIAC.html), developed by [FAIRmat](https://www.fairmat-nfdi.eu/) | https://github.com/nexusformat/NeXusOntology |
+| Ontology | Maintained by | Description | Upstream source |
+|----------|---------------|-------------|-----------------|
+| *ESRFET* | [ESRF](https://esrf.fr/) | Experimental techniques used at the ESRF, connected to [PaNET](https://doi.org/10.5281/zenodo.4806026). | [This repository](ontologies/esrfet/) |
+| *ESRFFAIR* | [ESRF](https://esrf.fr/) | Experiment participation (work in progress). | [This repository](ontologies/esrffair/) |
+| *PaNET* | [PaN Ontologies](https://github.com/pan-ontologies) (originally ExPaNDS) | Local copy of the upstream ontology. | https://github.com/pan-ontologies/PaNET |
+| *NeXus Ontology* | [NIAC](https://www.nexusformat.org/NIAC.html), developed by [FAIRmat](https://www.fairmat-nfdi.eu/) | Local copy of the upstream ontology. | https://github.com/nexusformat/NeXusOntology |
 
 Python API:
 
