@@ -559,9 +559,6 @@
         <Class IRI="#electrons"/>
     </Declaration>
     <Declaration>
-        <Class IRI="#emission_line_photon_energy_window"/>
-    </Declaration>
-    <Declaration>
         <Class IRI="#energy_dispersive_detector"/>
     </Declaration>
     <Declaration>
@@ -596,6 +593,9 @@
     </Declaration>
     <Declaration>
         <Class IRI="#high_angular_resolution"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#high_detected_photon_energy_resolution"/>
     </Declaration>
     <Declaration>
         <Class IRI="#high_precision_in_Q_space"/>
@@ -671,6 +671,9 @@
     </Declaration>
     <Declaration>
         <Class IRI="#near_edge"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#partial_photon_energy_window"/>
     </Declaration>
     <Declaration>
         <Class IRI="#photo_electrons"/>
@@ -779,9 +782,6 @@
     </Declaration>
     <Declaration>
         <Class IRI="#strip_detector"/>
-    </Declaration>
-    <Declaration>
-        <Class IRI="#sub_natural_linewidth_photon_energy_window"/>
     </Declaration>
     <Declaration>
         <Class IRI="#technique_property"/>
@@ -1518,11 +1518,11 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_interaction_result_property"/>
-                <Class IRI="#photon_count"/>
+                <Class IRI="#high_detected_photon_energy_resolution"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_interaction_result_property"/>
-                <Class IRI="#sub_natural_linewidth_photon_energy_window"/>
+                <Class IRI="#photon_count"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
@@ -1944,7 +1944,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_interaction_result_property"/>
-                <Class IRI="#emission_line_photon_energy_window"/>
+                <Class IRI="#partial_photon_energy_window"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
@@ -3182,10 +3182,6 @@
         <Class IRI="#sample_input"/>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#emission_line_photon_energy_window"/>
-        <Class IRI="#detected_photon_energy_window"/>
-    </SubClassOf>
-    <SubClassOf>
         <Class IRI="#energy_dispersive_detector"/>
         <Class IRI="#detector_type"/>
     </SubClassOf>
@@ -3227,6 +3223,10 @@
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#high_angular_resolution"/>
+        <Class IRI="#detection_resolution"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#high_detected_photon_energy_resolution"/>
         <Class IRI="#detection_resolution"/>
     </SubClassOf>
     <SubClassOf>
@@ -3328,6 +3328,10 @@
     <SubClassOf>
         <Class IRI="#near_edge"/>
         <Class IRI="#detection_as_a_function_of_incident_energy"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#partial_photon_energy_window"/>
+        <Class IRI="#detected_photon_energy_window"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#photo_electrons"/>
@@ -3474,10 +3478,6 @@
         <Class IRI="#detector_type"/>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#sub_natural_linewidth_photon_energy_window"/>
-        <Class IRI="#emission_line_photon_energy_window"/>
-    </SubClassOf>
-    <SubClassOf>
         <Class IRI="#tomography"/>
         <Class IRI="#space_time"/>
     </SubClassOf>
@@ -3549,7 +3549,7 @@
         </ObjectMaxCardinality>
     </SubClassOf>
     <DisjointClasses>
-        <Class IRI="#emission_line_photon_energy_window"/>
+        <Class IRI="#partial_photon_energy_window"/>
         <Class IRI="#full_photon_energy_window"/>
     </DisjointClasses>
     <DisjointClasses>
@@ -5881,11 +5881,6 @@ The second definition is chosen for this technique.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#emission_line_photon_energy_window</IRI>
-        <Literal>Only photons within an energy window around a specific emission line are counted.</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#energy_dispersive_detector</IRI>
         <Literal>Detector that distinguishes the energy of the waves (photons or particles) it measures with a semiconductor material which seperates energies based on the electrical current they generate in the semiconductor material.</Literal>
     </AnnotationAssertion>
@@ -5997,6 +5992,11 @@ In addition, experimental techniques are semantically defined by
 Angular resolution: min(Δ2θ) = 0.001° to 0.005°
 
 Resolving power (Δ2θ/2θ)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#high_detected_photon_energy_resolution</IRI>
+        <Literal>The energy of the detected photons is resolved to the natural linewidth of an emission line or better (typically 1 eV or less). For example with a crystal analyzer, a dispersive crystal or a transition-edge sensor. This is not the energy bandwidth of the incident beam, and it does not select which photons are counted.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6181,6 +6181,11 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#partial_photon_energy_window</IRI>
+        <Literal>Only photons in a part of the emission spectrum are counted, for example one or more emission lines selected with a region of interest.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#photo_electrons</IRI>
         <Literal>Detecting one result after atomic core excitation (photo electrons)</Literal>
     </AnnotationAssertion>
@@ -6353,11 +6358,6 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#strip_detector</IRI>
         <Literal>Detector that distinguishes the position of the waves (photons or particles) in a 1D strip (line with a certain thickness) in space by using an array of pixels which measure the waves independently.</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#sub_natural_linewidth_photon_energy_window</IRI>
-        <Literal>Only photons within an energy window narrower than the natural linewidth of the emission line are counted.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
