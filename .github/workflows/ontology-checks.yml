@@ -1,0 +1,42 @@
+name: Ontology checks
+
+on:
+  workflow_call:
+
+jobs:
+  owl-test:
+    runs-on: ${{ matrix.os }}
+
+    strategy:
+      matrix:
+        os: [ubuntu-latest]
+        python-version: ["3.11"]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Upgrade pip
+        run: |
+          python -m pip install --upgrade pip
+
+      - name: Install transpilation dependencies
+        run: |
+          pip install .[dev]
+
+      - name: Run ontology transpilation
+        run: |
+          python ontologies/parse.py
+
+      - name: Check transpilation did not modify the python project
+        run: |
+          git diff --exit-code
+
+      - name: Run pre-commit checks
+        run: |
+          pre-commit run --all-files
