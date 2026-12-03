@@ -165,3 +165,21 @@ jobs:
       - name: Test doc building
         run: |
           sphinx-build ./doc ./html
+
+  robot-test:
+    uses: ./.github/workflows/robot.yml
+
+  # Single stable check for branch protection: aggregates all other jobs so
+  # branch protection never needs updating when jobs/matrix entries change.
+  ci-gate:
+    name: CI gate
+    needs: [py-test, owl-test, doc-test, robot-test]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check all jobs succeeded
+        run: |
+          if [[ "${{ contains(needs.*.result, 'failure') }}" == "true" || "${{ contains(needs.*.result, 'cancelled') }}" == "true" ]]; then
+            echo "A required job failed or was cancelled"
+            exit 1
+          fi

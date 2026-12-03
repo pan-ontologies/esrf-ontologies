@@ -64,8 +64,8 @@ python ontologies/parse.py
 [ROBOT](https://robot.obolibrary.org/) checks that the ontologies are in the OWL 2 DL profile, are consistent, have no unsatisfiable classes and have no inferred equivalent classes.
 It also produces quality reports for information.
 
-In GitHub, run the "ROBOT ontology validation" workflow manually from the Actions tab.
-The reports are uploaded as the `robot-reports` artifact.
+In GitHub, CI runs ROBOT. The reports are uploaded as the `robot-reports` artifact of the workflow run.
+You can also run the "ROBOT ontology validation" workflow manually from the Actions tab.
 
 To run it locally, install Java 11 or higher and download the ROBOT jar file
 
