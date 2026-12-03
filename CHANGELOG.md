@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - New `high_angular_resolution` equivalent to deprecated `high_precision_in_Q_space`.
 - New `detected_photon_energy_window` with `full_photon_energy_window` and `partial_photon_energy_window`.
 - New `high_detected_photon_energy_resolution`.
+- XES: semantic definition.
 
 ### Changed
 
