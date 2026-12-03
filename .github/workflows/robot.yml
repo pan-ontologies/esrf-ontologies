@@ -2,9 +2,7 @@ name: ROBOT ontology validation
 
 on:
   workflow_dispatch:
-  pull_request:
-    branches:
-      - "*"
+  workflow_call:
 
 jobs:
   robot-test:
