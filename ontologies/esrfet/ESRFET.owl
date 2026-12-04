@@ -328,6 +328,9 @@
         <Class IRI="#TEM"/>
     </Declaration>
     <Declaration>
+        <Class IRI="#TEY-XAS"/>
+    </Declaration>
+    <Declaration>
         <Class IRI="#TFY-XAS"/>
     </Declaration>
     <Declaration>
@@ -508,6 +511,9 @@
         <Class IRI="#detected_cascade_of_events_property"/>
     </Declaration>
     <Declaration>
+        <Class IRI="#detected_electron_property"/>
+    </Declaration>
+    <Declaration>
         <Class IRI="#detected_photon_property"/>
     </Declaration>
     <Declaration>
@@ -542,6 +548,9 @@
     </Declaration>
     <Declaration>
         <Class IRI="#disperse_incident_energy_in_space"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#electron_count"/>
     </Declaration>
     <Declaration>
         <Class IRI="#electrons"/>
@@ -2100,6 +2109,32 @@
         </ObjectIntersectionOf>
     </EquivalentClasses>
     <EquivalentClasses>
+        <Class IRI="#TEY-XAS"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#experimental_technique"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#measures_as_a_function_of"/>
+                <Class IRI="#detection_as_a_function_of_incident_energy"/>
+            </ObjectSomeValuesFrom>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#measures_interaction_result_property"/>
+                <Class IRI="#electron_count"/>
+            </ObjectSomeValuesFrom>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#measures_result_of_interaction"/>
+                <Class IRI="#atomic_core_excitation"/>
+            </ObjectSomeValuesFrom>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#measures_result_of_interaction"/>
+                <Class IRI="#total_electrons"/>
+            </ObjectSomeValuesFrom>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#requires_sample_input"/>
+                <Class IRI="#x-ray"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
         <Class IRI="#TFY-XAS"/>
         <ObjectIntersectionOf>
             <Class IRI="#experimental_technique"/>
@@ -2723,13 +2758,6 @@
         </ObjectIntersectionOf>
     </EquivalentClasses>
     <EquivalentClasses>
-        <Class IRI="#total_electrons"/>
-        <ObjectUnionOf>
-            <Class IRI="#auger_electrons"/>
-            <Class IRI="#photo_electrons"/>
-        </ObjectUnionOf>
-    </EquivalentClasses>
-    <EquivalentClasses>
         <Class IRI="#3DXRD"/>
         <ObjectIntersectionOf>
             <Class IRI="#experimental_technique"/>
@@ -3066,6 +3094,10 @@
         <Class IRI="#technique_property"/>
     </SubClassOf>
     <SubClassOf>
+        <Class IRI="#detected_electron_property"/>
+        <Class IRI="#detected_cascade_of_events_property"/>
+    </SubClassOf>
+    <SubClassOf>
         <Class IRI="#detected_photon_property"/>
         <Class IRI="#detected_cascade_of_events_property"/>
     </SubClassOf>
@@ -3112,6 +3144,10 @@
     <SubClassOf>
         <Class IRI="#disperse_incident_energy_in_space"/>
         <Class IRI="#sample_input_property"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#electron_count"/>
+        <Class IRI="#detected_electron_property"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#electrons"/>
@@ -4934,6 +4970,21 @@ The second definition is chosen for this technique.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#TEY-XAS</IRI>
+        <Literal>Total Electron Yield X-ray Absorption Spectroscopy (TEY-XAS) measures the total number of electrons emitted by the sample (photoelectrons, Auger electrons and secondary electrons), usually as the sample drain current, as a function of incident X-ray energy to determine element-specific absorption spectra. It is surface-sensitive.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#TEY-XAS</IRI>
+        <Literal>TEY-XAS</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:prefLabel"/>
+        <IRI>#TEY-XAS</IRI>
+        <Literal>Total Electron Yield X-ray Absorption Spectroscopy</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#TFY-XAS</IRI>
         <Literal>Total Fluorescence Yield X-ray Absorption Spectroscopy (TFY-XAS) measures the total emitted fluorescence photons as a function of incident X-ray energy to determine element-specific absorption spectra, providing bulk-sensitive information about electronic and structural properties.</Literal>
     </AnnotationAssertion>
@@ -5724,6 +5775,11 @@ The second definition is chosen for this technique.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#detected_electron_property</IRI>
+        <Literal>The interaction between the sample and sample input(s) leads to a cascade of events, the result being electrons which properties are being measured.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#detected_photon_property</IRI>
         <Literal>The interaction between the sample and sample input(s) leads to a cascade of events, the result being photons which properties are being measured.</Literal>
     </AnnotationAssertion>
@@ -5761,6 +5817,11 @@ The second definition is chosen for this technique.</Literal>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#disperse_incident_energy_in_space</IRI>
         <Literal>Disperse incident wave photons in space with a polychromator (e.g. elliptically curved crystal in Bragg or Laue geometry).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#electron_count</IRI>
+        <Literal>The total number of electrons emitted from a sample or detected by a sensor during a measurement interval.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6250,7 +6311,7 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#total_electrons</IRI>
-        <Literal>Detecting electron results after atomic core excitation (photo-electrons or auger-electrons)</Literal>
+        <Literal>Detecting all electrons emitted after atomic core excitation together (photo-electrons, Auger electrons and secondary electrons)</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
