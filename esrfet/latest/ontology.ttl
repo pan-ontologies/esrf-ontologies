@@ -211,7 +211,8 @@ xsd:date rdf:type rdfs:Datatype .
                                rdf:type owl:Class
                              ] ;
          rdfs:comment "BioSAXS is SAXS applied to biological macromolecules in solution to determine their size, shape, flexibility, and aggregation state in near-native conditions." ;
-         rdfs:label "BioSAXS" .
+         rdfs:label "BioSAXS" ;
+         <http://www.w3.org/2004/02/skos/core#prefLabel> "Biological Small-Angle X-ray Scattering" .
 
 
 ###  https://w3id.org/PaN/ESRFET#CDI

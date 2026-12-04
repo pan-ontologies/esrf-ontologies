@@ -357,6 +357,7 @@
         </owl:equivalentClass>
         <rdfs:comment>BioSAXS is SAXS applied to biological macromolecules in solution to determine their size, shape, flexibility, and aggregation state in near-native conditions.</rdfs:comment>
         <rdfs:label>BioSAXS</rdfs:label>
+        <skos:prefLabel>Biological Small-Angle X-ray Scattering</skos:prefLabel>
     </owl:Class>
     
 

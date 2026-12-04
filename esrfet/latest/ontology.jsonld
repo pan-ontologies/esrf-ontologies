@@ -4625,6 +4625,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
+    "@value" : "Biological Small-Angle X-ray Scattering"
   } ]
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#CDI",
