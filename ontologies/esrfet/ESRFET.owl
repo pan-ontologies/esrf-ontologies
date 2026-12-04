@@ -6033,6 +6033,16 @@ The second definition is chosen for this technique.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#crystalline_sample</IRI>
+        <Literal>A sample made of one or more crystals, e.g. a single crystal or many micro- or nano-crystals.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#data_analysis</IRI>
+        <Literal>The way the measured data are analysed to obtain the result of the experiment.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#detected_cascade_of_events_property</IRI>
         <Literal>The interaction between the sample and sample input(s) leads to a cascade of events, the result has properties which are being detected.</Literal>
     </AnnotationAssertion>
@@ -6302,7 +6312,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#mad_analysis</IRI>
-        <Literal>Treat friedel-pairs as non-equivalent in order to determine phases experimentally at multiple incident beam energies</Literal>
+        <Literal>Treat Friedel pairs as non-equivalent in order to determine phases experimentally at multiple incident beam energies</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6449,7 +6459,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#sad_analysis</IRI>
-        <Literal>Treat friedel-pairs as non-equivalent in order to determine phases experimentally</Literal>
+        <Literal>Treat Friedel pairs as non-equivalent in order to determine phases experimentally</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6515,7 +6525,7 @@ and remove this class</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#serial_screening</IRI>
-        <Literal>A method of data collection where many samples of the same kind are streaming through the sample input (e.g. X-ray beam), one at a time. Measuring only one does not provide enough data that can be analyzed, you need many.</Literal>
+        <Literal>A method of data collection where many individual samples of the same kind go through the sample input (e.g. X-ray beam) one at a time, in any way (e.g. jet, injector or fixed target). Measuring only one does not provide enough data that can be analyzed, you need many.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
