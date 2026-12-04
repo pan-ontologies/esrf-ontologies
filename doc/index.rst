@@ -49,3 +49,4 @@ Get all techniques or a subset based on technique name or acronym
     explanations
     esrfet
     api
+    ai_policy

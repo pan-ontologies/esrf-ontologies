@@ -724,7 +724,7 @@
         <Class IRI="#sample_spatial_resolution_achieved_on_detection"/>
     </Declaration>
     <Declaration>
-        <Class IRI="#sample_spatial_resolution_achived_on_input"/>
+        <Class IRI="#sample_spatial_resolution_achieved_on_input"/>
     </Declaration>
     <Declaration>
         <Class IRI="#sample_temperature"/>
@@ -844,22 +844,10 @@
         <ObjectProperty IRI="#requires_sample_type"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#atomic_distance_resolution_unit"/>
-    </Declaration>
-    <Declaration>
-        <DataProperty IRI="#atomic_distance_unit"/>
-    </Declaration>
-    <Declaration>
         <DataProperty IRI="#energy_range_unit"/>
     </Declaration>
     <Declaration>
         <DataProperty IRI="#energy_range_value"/>
-    </Declaration>
-    <Declaration>
-        <DataProperty IRI="#sample_spatial_resolution"/>
-    </Declaration>
-    <Declaration>
-        <DataProperty IRI="#sample_spatial_resolution_unit"/>
     </Declaration>
     <Declaration>
         <NamedIndividual IRI="#ESRF"/>
@@ -3362,7 +3350,7 @@
         <Class IRI="#sample_spatial_resolution"/>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#sample_spatial_resolution_achived_on_input"/>
+        <Class IRI="#sample_spatial_resolution_achieved_on_input"/>
         <Class IRI="#sample_spatial_resolution"/>
     </SubClassOf>
     <SubClassOf>
@@ -3583,14 +3571,6 @@
         <ObjectProperty IRI="#requires_sample_type"/>
         <Class IRI="#sample_type"/>
     </ObjectPropertyRange>
-    <DataPropertyDomain>
-        <DataProperty IRI="#atomic_distance_unit"/>
-        <Class IRI="#diffraction_of_elastic_scattering"/>
-    </DataPropertyDomain>
-    <DataPropertyRange>
-        <DataProperty IRI="#atomic_distance_unit"/>
-        <Datatype abbreviatedIRI="xsd:string"/>
-    </DataPropertyRange>
     <DataPropertyRange>
         <DataProperty IRI="#energy_range_unit"/>
         <Datatype abbreviatedIRI="xsd:string"/>
@@ -4747,7 +4727,7 @@
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="skos:prefLabel"/>
         <IRI>#S-XEOL</IRI>
-        <Literal>X-ray Excited Optical Luminescence</Literal>
+        <Literal>Scanning X-ray Excited Optical Luminescence</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6185,7 +6165,7 @@ and remove this class</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#sample_spatial_resolution_achived_on_input</IRI>
+        <IRI>#sample_spatial_resolution_achieved_on_input</IRI>
         <Literal>Sample properties are measured with a resolution in space determined by the sample input.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
