@@ -11,10 +11,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - FPDI: new technique without semantic meaning.
 - New `high_angular_resolution` equivalent to deprecated `high_precision_in_Q_space`.
+- LAUE, LAUE-MX and SMAD: new techniques.
+- New `crystalline_sample`, `data_analysis` with `sad_analysis` and `mad_analysis`, and `analyses_data`.
+- New `polychromatic_beam`, parent of `pink_beam` and `white_beam`.
 
 ### Changed
 
 - HR-XRPD: add `analyzer_crystal` and use `high_angular_resolution` instead of `high_precision_in_Q_space`.
+- MX, SMX, SAD, MAD, TR-MX and TR-SSX: semantic definition.
+- SSX: requires `crystalline_sample`.
+- MAD: description.
+
+### Removed
+
+- Unused `sample_spatial_resolution` data property (conflicted with the class of the same name).
+- Unused data properties `sample_spatial_resolution_unit`, `atomic_distance_unit` and `atomic_distance_resolution_unit`.
+
+### Fixed
+
+- Typo in `sample_spatial_resolution_achived_on_input`, renamed to `sample_spatial_resolution_achieved_on_input`.
+- `S-XEOL`: preferred label.
+- BioSAXS: add missing skos:prefLabel.
 
 ## [2.1.0]
 

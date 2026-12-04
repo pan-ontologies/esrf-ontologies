@@ -23,7 +23,7 @@
   {
     "Name": "BioSAXS",
     "Link": "https://w3id.org/PaN/ESRFET/v0.1.0/#BioSAXS",
-    "Alternative names": "",
+    "Alternative names": "Biological Small-Angle X-ray Scattering",
     "Description": "BioSAXS is SAXS applied to biological macromolecules in solution to determine their size, shape, flexibility, and aggregation state in near-native conditions.",
     "copyIRI": "https://w3id.org/PaN/ESRFET#BioSAXS"
   },
@@ -163,7 +163,7 @@
   {
     "Name": "FF-XANES",
     "Link": "https://w3id.org/PaN/ESRFET/v0.1.0/#FF-XANES",
-    "Alternative names": "Full‑Field X-ray Absorption Near Edge Structure Imaging",
+    "Alternative names": "Full-Field X-ray Absorption Near Edge Structure Imaging",
     "Description": "FF-XANES measures the near-edge region of the absorption spectrum across a 2D sample area using broad X-ray beam and an area detector, providing spatially resolved information on chemical state and electronic structure.",
     "copyIRI": "https://w3id.org/PaN/ESRFET#FF-XANES"
   },
@@ -197,10 +197,10 @@
   },
   {
     "Name": "FS-XANES",
-    "Link": "https://w3id.org/PaN/ESRFET/v0.1.0/#FS‑XANES",
-    "Alternative names": "Full‑Spectral X-ray Absorption Near Edge Structure Imaging",
+    "Link": "https://w3id.org/PaN/ESRFET/v0.1.0/#FS-XANES",
+    "Alternative names": "Full-Spectral X-ray Absorption Near Edge Structure Imaging",
     "Description": "FS-XANES measures the near-edge region of the absorption spectrum across a 2D sample area using a focused X-ray beam, providing spatially resolved information on chemical state and electronic structure.",
-    "copyIRI": "https://w3id.org/PaN/ESRFET#FS‑XANES"
+    "copyIRI": "https://w3id.org/PaN/ESRFET#FS-XANES"
   },
   {
     "Name": "FS-XAS",
@@ -301,6 +301,20 @@
     "copyIRI": "https://w3id.org/PaN/ESRFET#KESCT"
   },
   {
+    "Name": "LAUE",
+    "Link": "https://w3id.org/PaN/ESRFET/v0.1.0/#LAUE",
+    "Alternative names": "Laue diffraction",
+    "Description": "Laue diffraction (LAUE) measures X-ray diffraction from a stationary crystal illuminated with a polychromatic (white or pink) beam, recording many reflections in a single exposure.",
+    "copyIRI": "https://w3id.org/PaN/ESRFET#LAUE"
+  },
+  {
+    "Name": "LAUE-MX",
+    "Link": "https://w3id.org/PaN/ESRFET/v0.1.0/#LAUE-MX",
+    "Alternative names": "Laue Macromolecular Crystallography",
+    "Description": "Laue Macromolecular Crystallography (LAUE-MX) measures X-ray diffraction from crystals of biological macromolecules with a polychromatic (white or pink) beam, recording many reflections in a single short exposure.",
+    "copyIRI": "https://w3id.org/PaN/ESRFET#LAUE-MX"
+  },
+  {
     "Name": "LDDC-XAS",
     "Link": "https://w3id.org/PaN/ESRFET/v0.1.0/#LDDS-XAS",
     "Alternative names": "Laser-Driven Dynamic Compression X-ray Absorption Spectroscopy",
@@ -325,7 +339,7 @@
     "Name": "MAD",
     "Link": "https://w3id.org/PaN/ESRFET/v0.1.0/#MAD",
     "Alternative names": "Multi-wavelength Anomalous Dispersion",
-    "Description": "Multi-wavelength Anomalous Dispersion (MAD) measures diffraction at multiple X-ray wavelengths around an absorption edge to use anomalous scattering differences for more accurate phase determination in crystallography.",
+    "Description": "Multi-wavelength Anomalous Dispersion (MAD) measures diffraction at multiple X-ray wavelengths around an absorption edge to use anomalous scattering differences for phase determination in crystallography.",
     "copyIRI": "https://w3id.org/PaN/ESRFET#MAD"
   },
   {
@@ -499,7 +513,7 @@
   {
     "Name": "S-XEOL",
     "Link": "https://w3id.org/PaN/ESRFET/v0.1.0/#S-XEOL",
-    "Alternative names": "X-ray Excited Optical Luminescence",
+    "Alternative names": "Scanning X-ray Excited Optical Luminescence",
     "Description": "Scanning X-ray Excited Optical Luminescence (S-XEOL) measures spatially resolved optical emission induced by X-ray excitation by scanning a focused X-ray beam across a sample, providing 2D maps of luminescence associated with electronic and defect-related states.",
     "copyIRI": "https://w3id.org/PaN/ESRFET#S-XEOL"
   },
@@ -544,6 +558,13 @@
     "Alternative names": "Selectively Induced X-ray Emission Spectroscopy",
     "Description": "Selectively Induced X-ray Emission Spectroscopy (SIXES) measures element- and state-specific X-ray emission by selectively exciting particular electronic states, recording a limited number of scanning X-ray fluorescence (S-XRF) maps at selected incident energies. This approach provides detailed insights into the electronic structure and chemical environment of complex materials while reducing data volume compared to full XANES mapping.\nTwo definitions seem to exist for SIXES:\nSakurai et al. (1988): XAS with a Si(Li) detector.\nSimionovici et al. (2000): XRF maps at a few incident energies.\nThe second definition is chosen for this technique.",
     "copyIRI": "https://w3id.org/PaN/ESRFET#SIXES"
+  },
+  {
+    "Name": "SMAD",
+    "Link": "https://w3id.org/PaN/ESRFET/v0.1.0/#SMAD",
+    "Alternative names": "Serial Multi-wavelength Anomalous Dispersion",
+    "Description": "Serial Multi-wavelength Anomalous Dispersion (SMAD) measures diffraction from many small macromolecular crystals at multiple X-ray wavelengths around an absorption edge to use anomalous scattering differences for phase determination.",
+    "copyIRI": "https://w3id.org/PaN/ESRFET#SMAD"
   },
   {
     "Name": "SMS",
@@ -595,6 +616,13 @@
     "copyIRI": "https://w3id.org/PaN/ESRFET#TR-MX"
   },
   {
+    "Name": "TR-SSX",
+    "Link": "https://w3id.org/PaN/ESRFET/v0.1.0/#TR-SSX",
+    "Alternative names": "Time-Resolved Serial Synchrotron Crystallography",
+    "Description": "Time-Resolved Serial Synchrotron Crystallography (TR-SSX) measures time-dependent diffraction from a sequence of micro- or nano-crystals, each at a slightly different time-delay after reaction initiation. By combining pump–probe triggering (e.g., laser or mix-and-inject) with high-speed fixed-target delivery and fast detectors, TR-SSX enables the reconstruction of 3D “molecular movies” that reveal structural changes in biomolecules under physiological conditions at microsecond to millisecond resolution.",
+    "copyIRI": "https://w3id.org/PaN/ESRFET#TR-SSX"
+  },
+  {
     "Name": "TR-USAXS",
     "Link": "https://w3id.org/PaN/ESRFET/v0.1.0/#TR-USAXS",
     "Alternative names": "Time Resolved Ultra-Small Angle X-ray Scattering",
@@ -614,13 +642,6 @@
     "Alternative names": "Time-Resolved X-ray solution scattering",
     "Description": "Time-Resolved X-ray Solution Scattering (TR-XSS) measures transient changes in X-ray scattering from a solution of chemicals or biomolecules following a triggering perturbation, providing insights into the dynamics of structural rearrangements of the solute and of the surrounding solvent.",
     "copyIRI": "https://w3id.org/PaN/ESRFET#TR-XSS"
-  },
-  {
-    "Name": "TR‑SSX",
-    "Link": "https://w3id.org/PaN/ESRFET/v0.1.0/#TR‑SSX",
-    "Alternative names": "Time-Resolved Serial Synchrotron Crystallography",
-    "Description": "Time-Resolved Serial Synchrotron Crystallography (TR‑SSX) measures time-dependent diffraction from a sequence of micro- or nano-crystals, each at a slightly different time-delay after reaction initiation. By combining pump–probe triggering (e.g., laser or mix-and-inject) with high-speed fixed-target delivery and fast detectors, TR‑SSX enables the reconstruction of 3D “molecular movies” that reveal structural changes in biomolecules under physiological conditions at microsecond to millisecond resolution.",
-    "copyIRI": "https://w3id.org/PaN/ESRFET#TR‑SSX"
   },
   {
     "Name": "TXRF",
