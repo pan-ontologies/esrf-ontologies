@@ -661,6 +661,9 @@
         <Class IRI="#nano_sample_spatial_resolution"/>
     </Declaration>
     <Declaration>
+        <Class IRI="#narrow_photon_energy_window"/>
+    </Declaration>
+    <Declaration>
         <Class IRI="#near_edge"/>
     </Declaration>
     <Declaration>
@@ -1510,6 +1513,10 @@
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_interaction_result_property"/>
                 <Class IRI="#high_detected_photon_energy_resolution"/>
+            </ObjectSomeValuesFrom>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#measures_interaction_result_property"/>
+                <Class IRI="#narrow_photon_energy_window"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_interaction_result_property"/>
@@ -3312,6 +3319,10 @@
         <Class IRI="#sample_spatial_resolution"/>
     </SubClassOf>
     <SubClassOf>
+        <Class IRI="#narrow_photon_energy_window"/>
+        <Class IRI="#detected_photon_energy_window"/>
+    </SubClassOf>
+    <SubClassOf>
         <Class IRI="#near_edge"/>
         <Class IRI="#detection_as_a_function_of_incident_energy"/>
     </SubClassOf>
@@ -3535,6 +3546,7 @@
         </ObjectMaxCardinality>
     </SubClassOf>
     <DisjointClasses>
+        <Class IRI="#narrow_photon_energy_window"/>
         <Class IRI="#partial_photon_energy_window"/>
         <Class IRI="#full_photon_energy_window"/>
     </DisjointClasses>
@@ -6134,6 +6146,11 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#nano_sample_spatial_resolution</IRI>
         <Literal>Sample properties are measured with a resolution in space between 0.5 and 500 nanometer.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#narrow_photon_energy_window</IRI>
+        <Literal>Only photons in a band at or below the core-hole lifetime broadening of one emission line are counted.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
