@@ -508,6 +508,9 @@
         <Class IRI="#detected_cascade_of_events_property"/>
     </Declaration>
     <Declaration>
+        <Class IRI="#detected_photon_energy_window"/>
+    </Declaration>
+    <Declaration>
         <Class IRI="#detected_photon_property"/>
     </Declaration>
     <Declaration>
@@ -571,6 +574,9 @@
         <Class IRI="#full-field_imaging"/>
     </Declaration>
     <Declaration>
+        <Class IRI="#full_photon_energy_window"/>
+    </Declaration>
+    <Declaration>
         <Class IRI="#grating"/>
     </Declaration>
     <Declaration>
@@ -578,6 +584,9 @@
     </Declaration>
     <Declaration>
         <Class IRI="#high_angular_resolution"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#high_detected_photon_energy_resolution"/>
     </Declaration>
     <Declaration>
         <Class IRI="#high_precision_in_Q_space"/>
@@ -652,7 +661,13 @@
         <Class IRI="#nano_sample_spatial_resolution"/>
     </Declaration>
     <Declaration>
+        <Class IRI="#narrow_photon_energy_window"/>
+    </Declaration>
+    <Declaration>
         <Class IRI="#near_edge"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#partial_photon_energy_window"/>
     </Declaration>
     <Declaration>
         <Class IRI="#photo_electrons"/>
@@ -1497,6 +1512,14 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_interaction_result_property"/>
+                <Class IRI="#high_detected_photon_energy_resolution"/>
+            </ObjectSomeValuesFrom>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#measures_interaction_result_property"/>
+                <Class IRI="#narrow_photon_energy_window"/>
+            </ObjectSomeValuesFrom>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#measures_interaction_result_property"/>
                 <Class IRI="#photon_count"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
@@ -1918,6 +1941,10 @@
                 <Class IRI="#photon_count"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#measures_interaction_result_property"/>
+                <Class IRI="#partial_photon_energy_window"/>
+            </ObjectSomeValuesFrom>
+            <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
                 <Class IRI="#atomic_core_excitation"/>
             </ObjectSomeValuesFrom>
@@ -2110,6 +2137,10 @@
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_interaction_result_property"/>
                 <Class IRI="#photon_count"/>
+            </ObjectSomeValuesFrom>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#measures_interaction_result_property"/>
+                <Class IRI="#full_photon_energy_window"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
@@ -2360,6 +2391,32 @@
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_as_a_function_of"/>
                 <Class IRI="#laminography"/>
+            </ObjectSomeValuesFrom>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#requires_sample_input"/>
+                <Class IRI="#x-ray"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#XES"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#experimental_technique"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#measures_interaction_result_property"/>
+                <Class IRI="#high_detected_photon_energy_resolution"/>
+            </ObjectSomeValuesFrom>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#measures_interaction_result_property"/>
+                <Class IRI="#photon_count"/>
+            </ObjectSomeValuesFrom>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#measures_interaction_result_property"/>
+                <Class IRI="#photon_energy"/>
+            </ObjectSomeValuesFrom>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#measures_result_of_interaction"/>
+                <Class IRI="#fluorescence"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -2954,10 +3011,6 @@
         <Class IRI="#experimental_technique"/>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#XES"/>
-        <Class IRI="#experimental_technique"/>
-    </SubClassOf>
-    <SubClassOf>
         <Class IRI="#XFH"/>
         <Class IRI="#experimental_technique"/>
     </SubClassOf>
@@ -3066,6 +3119,10 @@
         <Class IRI="#technique_property"/>
     </SubClassOf>
     <SubClassOf>
+        <Class IRI="#detected_photon_energy_window"/>
+        <Class IRI="#detected_photon_property"/>
+    </SubClassOf>
+    <SubClassOf>
         <Class IRI="#detected_photon_property"/>
         <Class IRI="#detected_cascade_of_events_property"/>
     </SubClassOf>
@@ -3146,6 +3203,10 @@
         <Class IRI="#imaging"/>
     </SubClassOf>
     <SubClassOf>
+        <Class IRI="#full_photon_energy_window"/>
+        <Class IRI="#detected_photon_energy_window"/>
+    </SubClassOf>
+    <SubClassOf>
         <Class IRI="#grating"/>
         <Class IRI="#primary_beam_modification"/>
     </SubClassOf>
@@ -3155,6 +3216,10 @@
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#high_angular_resolution"/>
+        <Class IRI="#detection_resolution"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#high_detected_photon_energy_resolution"/>
         <Class IRI="#detection_resolution"/>
     </SubClassOf>
     <SubClassOf>
@@ -3254,8 +3319,16 @@
         <Class IRI="#sample_spatial_resolution"/>
     </SubClassOf>
     <SubClassOf>
+        <Class IRI="#narrow_photon_energy_window"/>
+        <Class IRI="#detected_photon_energy_window"/>
+    </SubClassOf>
+    <SubClassOf>
         <Class IRI="#near_edge"/>
         <Class IRI="#detection_as_a_function_of_incident_energy"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#partial_photon_energy_window"/>
+        <Class IRI="#detected_photon_energy_window"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#photo_electrons"/>
@@ -3465,6 +3538,18 @@
         <Class IRI="#TR-SSX"/>
         <Class IRI="#experimental_technique"/>
     </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#experimental_technique"/>
+        <ObjectMaxCardinality cardinality="1">
+            <ObjectProperty IRI="#measures_interaction_result_property"/>
+            <Class IRI="#detected_photon_energy_window"/>
+        </ObjectMaxCardinality>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="#narrow_photon_energy_window"/>
+        <Class IRI="#partial_photon_energy_window"/>
+        <Class IRI="#full_photon_energy_window"/>
+    </DisjointClasses>
     <DisjointClasses>
         <Class IRI="#cascade_of_events_being_detected"/>
         <Class IRI="#detected_cascade_of_events_property"/>
@@ -5724,6 +5809,11 @@ The second definition is chosen for this technique.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#detected_photon_energy_window</IRI>
+        <Literal>Range of detected photon energies that is counted.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#detected_photon_property</IRI>
         <Literal>The interaction between the sample and sample input(s) leads to a cascade of events, the result being photons which properties are being measured.</Literal>
     </AnnotationAssertion>
@@ -5854,6 +5944,11 @@ In addition, experimental techniques are semantically defined by
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#full_photon_energy_window</IRI>
+        <Literal>All detected photons are counted, without selecting a specific emission line.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#grating</IRI>
         <Literal>X-ray beam goes through an absorbing periodic structured material.</Literal>
     </AnnotationAssertion>
@@ -5870,6 +5965,11 @@ In addition, experimental techniques are semantically defined by
 Angular resolution: min(Δ2θ) = 0.001° to 0.005°
 
 Resolving power (Δ2θ/2θ)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#high_detected_photon_energy_resolution</IRI>
+        <Literal>The energy of the detected photons is resolved to the natural linewidth of an emission line or better (typically 1 eV or less). For example with a crystal analyzer, a dispersive crystal or a transition-edge sensor. This is not the energy bandwidth of the incident beam, and it does not select which photons are counted.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6049,8 +6149,18 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#narrow_photon_energy_window</IRI>
+        <Literal>Only photons in a band at or below the core-hole lifetime broadening of one emission line are counted.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#near_edge</IRI>
         <Literal>Incident energy is scanned of a range &lt;200 eV</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#partial_photon_energy_window</IRI>
+        <Literal>Only photons in a part of the emission spectrum are counted, for example one or more emission lines selected with a region of interest.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>

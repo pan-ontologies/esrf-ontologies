@@ -11,6 +11,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - FPDI: new technique without semantic meaning.
 - New `high_angular_resolution` equivalent to deprecated `high_precision_in_Q_space`.
+- New `detected_photon_energy_window` with `full_photon_energy_window`, `partial_photon_energy_window` and `narrow_photon_energy_window`.
+- New `high_detected_photon_energy_resolution`.
+- XES: semantic definition.
 
 ### Changed
 
@@ -26,6 +29,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Typo in `sample_spatial_resolution_achived_on_input`, renamed to `sample_spatial_resolution_achieved_on_input`.
 - `S-XEOL`: preferred label.
 - BioSAXS: add missing skos:prefLabel.
+- TFY-XAS, PFY-XAS and HERFD-XAS are no longer equivalent.
 
 ## [2.1.0]
 
