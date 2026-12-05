@@ -1,4 +1,4 @@
-name: Test, Lint and Format
+name: CI
 
 on:
   push:
@@ -13,176 +13,28 @@ on:
 
 jobs:
   py-test:
-    runs-on: ${{ matrix.os }}
-
-    strategy:
-      matrix:
-        include:
-          - os: ubuntu-24.04
-            python-version: "3.8"
-          - os: ubuntu-24.04
-            python-version: "3.9"
-          - os: ubuntu-latest
-            python-version: "3.10"
-          - os: ubuntu-latest
-            python-version: "3.11"
-          - os: ubuntu-latest
-            python-version: "3.12"
-          - os: ubuntu-latest
-            python-version: "3.13"
-          - os: ubuntu-latest
-            python-version: "3.14"
-          - os: windows-latest
-            python-version: "3.9"
-          - os: windows-latest
-            python-version: "3.10"
-          - os: windows-latest
-            python-version: "3.11"
-          - os: windows-latest
-            python-version: "3.12"
-          - os: windows-latest
-            python-version: "3.13"
-          - os: windows-latest
-            python-version: "3.14"
-          - os: macos-latest
-            python-version: "3.9"
-          - os: macos-latest
-            python-version: "3.10"
-          - os: macos-latest
-            python-version: "3.11"
-          - os: macos-latest
-            python-version: "3.12"
-          - os: macos-latest
-            python-version: "3.13"
-          - os: macos-latest
-            python-version: "3.14"
-
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python ${{ matrix.python-version }}
-        uses: actions/setup-python@v5
-        with:
-          python-version: ${{ matrix.python-version }}
-
-      - name: Upgrade pip
-        run: |
-          python -m pip install --upgrade pip
-
-      - name: Lint and format check with Ruff
-        if: ${{ matrix.python-version == '3.12' }}
-        run: |
-          pip install ruff
-          ruff --version
-          ruff check .
-          ruff format --check .
-
-      - name: Build source distribution
-        run: |
-          pip install build
-          python -m build -s
-
-      - name: Install source distribution
-        run: |
-          pip install --pre "$(ls dist/*.tar.gz)[test]"
-
-      - name: Get distribution name (Linux/macOS)
-        if: runner.os != 'Windows'
-        env:
-          REPO_NAME: ${{ github.event.repository.name }}
-        run: |
-          DISTRO_NAME="${REPO_NAME//-/_}"
-          echo "DISTRO_NAME=${DISTRO_NAME}" >> $GITHUB_ENV
-
-      - name: Get distribution name (Windows)
-        if: runner.os == 'Windows'
-        env:
-          REPO_NAME: ${{ github.event.repository.name }}
-        run: |
-          $DISTRO_NAME = $REPO_NAME -replace '-', '_'
-          echo "DISTRO_NAME=$DISTRO_NAME" | Out-File -Append -FilePath $env:GITHUB_ENV
-        shell: pwsh
-
-      - name: Test source distribution
-        run: |
-          pytest --pyargs ${DISTRO_NAME}
+    uses: ./.github/workflows/python-tests.yml
 
   owl-test:
-    runs-on: ${{ matrix.os }}
-
-    strategy:
-      matrix:
-        os: [ubuntu-latest]
-        python-version: ["3.11"]
-
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python ${{ matrix.python-version }}
-        uses: actions/setup-python@v5
-        with:
-          python-version: ${{ matrix.python-version }}
-
-      - name: Upgrade pip
-        run: |
-          python -m pip install --upgrade pip
-
-      - name: Install transpilation dependencies
-        run: |
-          pip install .[dev]
-
-      - name: Run ontology transpilation
-        run: |
-          python ontologies/parse.py
-
-      - name: Check transpilation did not modify the python project
-        run: |
-          git diff --exit-code
-
-      - name: Check ontology capitalization (X-ray vs X-Ray)
-        run: |
-          FILES="./ontologies/esrfet/ESRFET.owl ./ontologies/esrffair/ESRFFAIR.owl"
-          if grep -nRE "(X-Ray|x-ray)" $FILES | grep -vE 'IRI="#|<IRI>#'; then
-            echo "❌ Found incorrect capitalization 'X-Ray'. Please use 'X-ray'."
-            exit 1
-          else
-            echo "✅ No incorrect capitalization found."
-          fi
-      - name: Check ontology version format
-        run: |
-          python ontologies/check_version.py
-
-      - name: Run pre-commit checks
-        run: |
-          pre-commit run --all-files
+    uses: ./.github/workflows/ontology-checks.yml
 
   doc-test:
-    runs-on: ${{ matrix.os }}
+    uses: ./.github/workflows/docs.yml
 
-    strategy:
-      matrix:
-        os: [ubuntu-latest]
-        python-version: ["3.12"]
+  robot-test:
+    uses: ./.github/workflows/robot.yml
 
+  # Single stable check for branch protection: aggregates all other jobs so
+  # branch protection never needs updating when jobs/matrix entries change.
+  ci-gate:
+    name: CI gate
+    needs: [py-test, owl-test, doc-test, robot-test]
+    if: always()
+    runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python ${{ matrix.python-version }}
-        uses: actions/setup-python@v5
-        with:
-          python-version: ${{ matrix.python-version }}
-
-      - name: Upgrade pip
+      - name: Check all jobs succeeded
         run: |
-          python -m pip install --upgrade pip
-
-      - name: Install transpilation dependencies
-        run: |
-          pip install .[doc]
-
-      - name: Test doc building
-        run: |
-          sphinx-build ./doc ./html
+          if [[ "${{ contains(needs.*.result, 'failure') }}" == "true" || "${{ contains(needs.*.result, 'cancelled') }}" == "true" ]]; then
+            echo "A required job failed or was cancelled"
+            exit 1
+          fi
