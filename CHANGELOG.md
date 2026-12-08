@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - FPDI: new technique without semantic meaning.
+- TEY-XAS: new technique.
+- New `detected_electron_property` with `electron_count`.
 - New `high_angular_resolution` equivalent to deprecated `high_precision_in_Q_space`.
 
 ### Changed
@@ -26,6 +28,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Typo in `sample_spatial_resolution_achived_on_input`, renamed to `sample_spatial_resolution_achieved_on_input`.
 - `S-XEOL`: preferred label.
 - BioSAXS: add missing skos:prefLabel.
+- `total_electrons`: no longer equivalent to `auger_electrons` or `photo_electrons`, it means all emitted electrons together.
 
 ## [2.1.0]
 
