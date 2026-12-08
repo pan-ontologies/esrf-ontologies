@@ -1923,6 +1923,37 @@ The second definition is chosen for this technique.""" ;
      <http://www.w3.org/2004/02/skos/core#prefLabel> "Transmission Electron Microscopy" .
 
 
+###  https://w3id.org/PaN/ESRFET#TEY-XAS
+:TEY-XAS rdf:type owl:Class ;
+         owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
+                                                    [ rdf:type owl:Restriction ;
+                                                      owl:onProperty :measures_as_a_function_of ;
+                                                      owl:someValuesFrom :detection_as_a_function_of_incident_energy
+                                                    ]
+                                                    [ rdf:type owl:Restriction ;
+                                                      owl:onProperty :measures_interaction_result_property ;
+                                                      owl:someValuesFrom :electron_count
+                                                    ]
+                                                    [ rdf:type owl:Restriction ;
+                                                      owl:onProperty :measures_result_of_interaction ;
+                                                      owl:someValuesFrom :atomic_core_excitation
+                                                    ]
+                                                    [ rdf:type owl:Restriction ;
+                                                      owl:onProperty :measures_result_of_interaction ;
+                                                      owl:someValuesFrom :total_electrons
+                                                    ]
+                                                    [ rdf:type owl:Restriction ;
+                                                      owl:onProperty :requires_sample_input ;
+                                                      owl:someValuesFrom :x-ray
+                                                    ]
+                                                  ) ;
+                               rdf:type owl:Class
+                             ] ;
+         rdfs:comment "Total Electron Yield X-ray Absorption Spectroscopy (TEY-XAS) measures the total number of electrons emitted by the sample (photoelectrons, Auger electrons and secondary electrons), usually as the sample drain current, as a function of incident X-ray energy to determine element-specific absorption spectra. It is surface-sensitive." ;
+         rdfs:label "TEY-XAS" ;
+         <http://www.w3.org/2004/02/skos/core#prefLabel> "Total Electron Yield X-ray Absorption Spectroscopy" .
+
+
 ###  https://w3id.org/PaN/ESRFET#TFY-XAS
 :TFY-XAS rdf:type owl:Class ;
          owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
@@ -2911,6 +2942,12 @@ The second definition is chosen for this technique.""" ;
                                      rdfs:comment "The interaction between the sample and sample input(s) leads to a cascade of events, the result has properties which are being detected." .
 
 
+###  https://w3id.org/PaN/ESRFET#detected_electron_property
+:detected_electron_property rdf:type owl:Class ;
+                            rdfs:subClassOf :detected_cascade_of_events_property ;
+                            rdfs:comment "The interaction between the sample and sample input(s) leads to a cascade of events, the result being electrons which properties are being measured." .
+
+
 ###  https://w3id.org/PaN/ESRFET#detected_photon_property
 :detected_photon_property rdf:type owl:Class ;
                           rdfs:subClassOf :detected_cascade_of_events_property ;
@@ -2977,6 +3014,12 @@ The second definition is chosen for this technique.""" ;
 :disperse_incident_energy_in_space rdf:type owl:Class ;
                                    rdfs:subClassOf :sample_input_property ;
                                    rdfs:comment "Disperse incident wave photons in space with a polychromator (e.g. elliptically curved crystal in Bragg or Laue geometry)." .
+
+
+###  https://w3id.org/PaN/ESRFET#electron_count
+:electron_count rdf:type owl:Class ;
+                rdfs:subClassOf :detected_electron_property ;
+                rdfs:comment "The total number of electrons emitted from a sample or detected by a sensor during a measurement interval." .
 
 
 ###  https://w3id.org/PaN/ESRFET#electrons
@@ -3479,13 +3522,8 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
 
 ###  https://w3id.org/PaN/ESRFET#total_electrons
 :total_electrons rdf:type owl:Class ;
-                 owl:equivalentClass [ rdf:type owl:Class ;
-                                       owl:unionOf ( :auger_electrons
-                                                     :photo_electrons
-                                                   )
-                                     ] ;
                  rdfs:subClassOf :cascade_of_events_being_detected ;
-                 rdfs:comment "Detecting electron results after atomic core excitation (photo-electrons or auger-electrons)" .
+                 rdfs:comment "Detecting all electrons emitted after atomic core excitation together (photo-electrons, Auger electrons and secondary electrons)" .
 
 
 ###  https://w3id.org/PaN/ESRFET#transmission
@@ -3669,10 +3707,10 @@ Ultra Large structural features: large aggregates, clusters, and larger pores"""
 [ <http://xmlns.com/foaf/0.1/name> "Giannis Koumoutsos"
 ] .
 
-_:genid851 <http://schema.org/affiliation> _:genid852 ;
+_:genid860 <http://schema.org/affiliation> _:genid861 ;
             <http://xmlns.com/foaf/0.1/name> "Wout De Nolf" .
 
-_:genid852 rdfs:seeAlso "https://ror.org/02550n020"^^xsd:anyURI ;
+_:genid861 rdfs:seeAlso "https://ror.org/02550n020"^^xsd:anyURI ;
             <http://xmlns.com/foaf/0.1/homepage> "http://www.esrf.fr"^^xsd:anyURI ;
             <http://xmlns.com/foaf/0.1/name> "ESRF" .
 
