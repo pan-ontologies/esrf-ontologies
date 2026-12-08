@@ -5,15 +5,12 @@ and a Python package to work with them.
 
 ## Ontologies
 
-The ESRF develops and maintains its own ontologies here. Community ontologies
-they build on are included as copies of their upstream source.
-
-| Ontology | Type | Description | Maintainer | Source |
-|----------|------|-------------|------------|--------|
-| *[ESRFET](https://w3id.org/PaN/ESRFET)* | ESRF | Experimental techniques used at the ESRF, connected to PaNET | [ESRF](https://esrf.fr/) | [this repository](https://github.com/pan-ontologies/esrf-ontologies/tree/main/ontologies/esrfet) |
-| *ESRFFAIR* | ESRF | Experiment participation (work in progress) | [ESRF](https://esrf.fr/) | [this repository](https://github.com/pan-ontologies/esrf-ontologies/tree/main/ontologies/esrffair) |
-| *[PaNET](https://doi.org/10.5281/zenodo.4806026)* | Community | Photon and neutron experimental techniques | [PaN Ontologies](https://github.com/pan-ontologies) (originally ExPaNDS) | copy of https://github.com/pan-ontologies/PaNET |
-| *NeXus Ontology* | Community | NeXus data format definitions | [NIAC](https://www.nexusformat.org/NIAC.html), developed by [FAIRmat](https://www.fairmat-nfdi.eu/) | copy of https://github.com/nexusformat/NeXusOntology |
+| Ontology | Description | Maintainer | Source |
+|----------|-------------|------------|--------|
+| *[ESRFET](https://w3id.org/PaN/ESRFET)* | Experimental techniques used at the ESRF, connected to PaNET | [ESRF](https://esrf.fr/) | [this repository](https://github.com/pan-ontologies/esrf-ontologies/tree/main/ontologies/esrfet) |
+| *ESRFFAIR* | Experiment participation (work in progress) | [ESRF](https://esrf.fr/) | [this repository](https://github.com/pan-ontologies/esrf-ontologies/tree/main/ontologies/esrffair) |
+| *[PaNET](https://doi.org/10.5281/zenodo.4806026)* | Photon and neutron experimental techniques | [PaN Ontologies](https://github.com/pan-ontologies) (originally ExPaNDS) | copy of https://github.com/pan-ontologies/PaNET |
+| *NeXus Ontology* | NeXus data format definitions | [NIAC](https://www.nexusformat.org/NIAC.html), developed by [FAIRmat](https://www.fairmat-nfdi.eu/) | copy of https://github.com/nexusformat/NeXusOntology |
 
 ## Python API
 
