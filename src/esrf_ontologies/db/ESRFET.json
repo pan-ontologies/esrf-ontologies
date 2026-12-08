@@ -851,6 +851,16 @@
     "ontology_version": "v0.1.0"
   },
   {
+    "iri": "https://w3id.org/PaN/ESRFET#TEY-XAS",
+    "names": [
+      "TEY-XAS",
+      "Total Electron Yield X-ray Absorption Spectroscopy"
+    ],
+    "description": "Total Electron Yield X-ray Absorption Spectroscopy (TEY-XAS) measures the total number of electrons emitted by the sample (photoelectrons, Auger electrons and secondary electrons), usually as the sample drain current, as a function of incident X-ray energy to determine element-specific absorption spectra. It is surface-sensitive.",
+    "versioned_iri": "https://w3id.org/PaN/ESRFET/v0.1.0/#TEY-XAS",
+    "ontology_version": "v0.1.0"
+  },
+  {
     "iri": "https://w3id.org/PaN/ESRFET#TFY-XAS",
     "names": [
       "TFY-XAS",
