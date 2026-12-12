@@ -1,0 +1,15 @@
+# # Placeholder Annotation
+#
+# **Problem:** An annotation (comment, label, ...) contains a placeholder such as "???", "TODO" or "not sure".
+#
+# **Solution:** Replace the placeholder with the correct text.
+
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+SELECT DISTINCT ?entity ?property ?value WHERE {
+  ?entity ?property ?value .
+  FILTER (isLiteral(?value))
+  FILTER (regex(str(?value), "\\?\\?|\\bTODO\\b|\\bTBD\\b|\\bFIXME\\b|\\bXXX\\b|not sure", "i"))
+  FILTER (!isBlank(?entity))
+}
+ORDER BY ?entity
