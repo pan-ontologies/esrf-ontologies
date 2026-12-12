@@ -3827,6 +3827,11 @@
         <Literal>Diamond Anvil Cell to apply pressure on the sample</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#DAC</IRI>
+        <Literal>diamond anvil cell</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#DAFS</IRI>
         <Literal>Diffraction Anomalous Fine Structure (DAFS) measures the intensity of Bragg diffraction as a function of X-ray photon energy near an absorption edge. It combines diffraction and XAS to provide element-specific structural information, such as site occupancy, bonding environment, and local distortions in crystals.</Literal>
@@ -3990,6 +3995,11 @@
         <AnnotationProperty abbreviatedIRI="skos:prefLabel"/>
         <IRI>#EM</IRI>
         <Literal>Electron Microscopy</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ESRF</IRI>
+        <Literal>ESRF</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
@@ -5155,6 +5165,11 @@ The second definition is chosen for this technique.</Literal>
         <Literal>Ultra-Small Angle X-ray Scattering</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#UV</IRI>
+        <Literal>ultraviolet</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#VLM</IRI>
         <Literal>Visible Light Microscopy (VLM) captures images of a sample using visible light illumination and optical lenses, providing spatially resolved information about surface morphology, color, and structure at micrometer-scale resolution.</Literal>
@@ -5755,6 +5770,11 @@ The second definition is chosen for this technique.</Literal>
         <Literal>X-ray Speckle Phase-Contrast Tomography</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#absorption</IRI>
+        <Literal>absorption</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#ambient_temperature</IRI>
         <Literal>Reference: 20–25 °C</Literal>
@@ -5765,9 +5785,19 @@ The second definition is chosen for this technique.</Literal>
         <Literal>~300 K</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ambient_temperature</IRI>
+        <Literal>ambient temperature</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#analyzer_crystal</IRI>
         <Literal>Detect photons with an analyzer crystal set at the Bragg diffraction condition which reduces the angular and energy spread of the photons before they reach the detector.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#analyzer_crystal</IRI>
+        <Literal>analyzer crystal</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -5775,9 +5805,19 @@ The second definition is chosen for this technique.</Literal>
         <Literal>Detector that distinguishes the position of the waves (photons or particles) in a 2D plane in space by using an array of pixels which measure the waves independently.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#area_detector</IRI>
+        <Literal>area detector</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#atmospheric_pressure</IRI>
         <Literal>~1 × 10⁵ Pa (101 325 Pa)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#atmospheric_pressure</IRI>
+        <Literal>atmospheric pressure</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -5785,9 +5825,19 @@ The second definition is chosen for this technique.</Literal>
         <Literal>Detecting any of the results after atomic core excitation (fluorescence, photo-electrons or auger-electrons)</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#atomic_core_excitation</IRI>
+        <Literal>atomic core excitation</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#auger_electrons</IRI>
         <Literal>Detecting one result after atomic core excitation (auger electrons)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#auger_electrons</IRI>
+        <Literal>Auger electrons</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -5795,9 +5845,19 @@ The second definition is chosen for this technique.</Literal>
         <Literal>Any material taken from a living organism or made of biological molecules, such as cells, tissues, membranes, proteins, nucleic acid, DNA, or viruses</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#biological_sample</IRI>
+        <Literal>biological sample</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#cascade_of_events_being_detected</IRI>
         <Literal>The interaction between the sample and sample input(s) leads to a cascade of events, the result of which is being detected.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#cascade_of_events_being_detected</IRI>
+        <Literal>cascade of events being detected</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -5805,9 +5865,19 @@ The second definition is chosen for this technique.</Literal>
         <Literal>For example protons or helium ions</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#charged_particles</IRI>
+        <Literal>charged particles</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#chemical_solution</IRI>
         <Literal>A homogeneous mixture of solutes dissolved in a solvent.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#chemical_solution</IRI>
+        <Literal>chemical solution</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -5820,9 +5890,19 @@ The second definition is chosen for this technique.</Literal>
         <Literal>Liquid He (4.2 K), superconductivity, quantum devices</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#cryogenic_temperature</IRI>
+        <Literal>cryogenic temperature</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#detected_cascade_of_events_property</IRI>
         <Literal>The interaction between the sample and sample input(s) leads to a cascade of events, the result has properties which are being detected.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#detected_cascade_of_events_property</IRI>
+        <Literal>detected cascade of events property</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -5830,9 +5910,19 @@ The second definition is chosen for this technique.</Literal>
         <Literal>The interaction between the sample and sample input(s) leads to a cascade of events, the result being electrons which properties are being measured.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#detected_electron_property</IRI>
+        <Literal>detected electron property</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#detected_photon_energy_window</IRI>
         <Literal>Range of detected photon energies that is counted.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#detected_photon_energy_window</IRI>
+        <Literal>detected photon energy window</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -5840,9 +5930,34 @@ The second definition is chosen for this technique.</Literal>
         <Literal>The interaction between the sample and sample input(s) leads to a cascade of events, the result being photons which properties are being measured.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#detected_photon_property</IRI>
+        <Literal>detected photon property</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#detection_as_a_function_of_incident_energy</IRI>
         <Literal>Detect as a function of the incident photon or particle energy</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#detection_as_a_function_of_incident_energy</IRI>
+        <Literal>detection as a function of incident energy</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#detection_as_a_function_of_limited_number_of_incident_energies</IRI>
+        <Literal>detection as a function of limited number of incident energies</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#detection_as_a_function_of_limited_number_of_sample_to_detector_distance</IRI>
+        <Literal>detection as a function of limited number of sample-to-detector distance</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#detection_as_a_function_of_sample_to_detector_distance</IRI>
+        <Literal>detection as a function of sample-to-detector distance</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -5850,9 +5965,19 @@ The second definition is chosen for this technique.</Literal>
         <Literal>Used to describe techniques that involve time-resolved measurements</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#detection_as_a_function_of_time</IRI>
+        <Literal>detection as a function of time</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#detection_resolution</IRI>
         <Literal>The interaction between the sample and sample input(s) leads to a cascade of events, the resolution of the certain result properties are measured.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#detection_resolution</IRI>
+        <Literal>detection resolution</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -5860,9 +5985,24 @@ The second definition is chosen for this technique.</Literal>
         <Literal>The interaction between the sample and sample input(s) leads to a cascade of events, the result has properties which are being detected with a detector that has certain characteristics.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#detector_type</IRI>
+        <Literal>detector type</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#diffraction</IRI>
         <Literal>Detecting interference of elastically scattering photons or particles</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#diffraction</IRI>
+        <Literal>diffraction</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#diffraction_of_elastic_scattering</IRI>
+        <Literal>diffraction of elastic scattering</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -5870,9 +6010,19 @@ The second definition is chosen for this technique.</Literal>
         <Literal>Also referred to as &quot;dark-field&quot;.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#diffusion</IRI>
+        <Literal>diffusion</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#disperse_incident_energy_in_space</IRI>
         <Literal>Disperse incident wave photons in space with a polychromator (e.g. elliptically curved crystal in Bragg or Laue geometry).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#disperse_incident_energy_in_space</IRI>
+        <Literal>disperse incident energy in space</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -5880,9 +6030,24 @@ The second definition is chosen for this technique.</Literal>
         <Literal>The total number of electrons emitted from a sample or detected by a sensor during a measurement interval.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#electron_count</IRI>
+        <Literal>electron count</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#electrons</IRI>
+        <Literal>electrons</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#energy_dispersive_detector</IRI>
         <Literal>Detector that distinguishes the energy of the waves (photons or particles) it measures with a semiconductor material which seperates energies based on the electrical current they generate in the semiconductor material.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#energy_dispersive_detector</IRI>
+        <Literal>energy-dispersive detector</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -5900,9 +6065,19 @@ In addition, experimental techniques are semantically defined by
 - *how* the measurement</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#experimental_technique</IRI>
+        <Literal>experimental technique</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#extended</IRI>
         <Literal>Incident energy is scanned over a range &gt; 200 eV</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#extended</IRI>
+        <Literal>extended</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -5913,6 +6088,11 @@ In addition, experimental techniques are semantically defined by
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#extreme_high_vacuum</IRI>
         <Literal>Used in fundamental physics, surface science</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#extreme_high_vacuum</IRI>
+        <Literal>extreme high vacuum</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
@@ -5930,6 +6110,11 @@ In addition, experimental techniques are semantically defined by
         <Literal>Planetary interiors, shock compression studies</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#extreme_pressure</IRI>
+        <Literal>extreme pressure</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
         <IRI>#extreme_pressure</IRI>
         <Literal>EP</Literal>
@@ -5945,9 +6130,19 @@ In addition, experimental techniques are semantically defined by
         <Literal>Fusion plasmas, stellar photospheres, inertial confinement</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#extreme_temperature</IRI>
+        <Literal>extreme temperature</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#fluorescence</IRI>
         <Literal>Detecting one result after atomic core excitation (fluorescence)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#fluorescence</IRI>
+        <Literal>fluorescence</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -5960,9 +6155,19 @@ In addition, experimental techniques are semantically defined by
         <Literal>Measure sample characteristics in a 2D plane in space by why of detection.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#full-field_imaging</IRI>
+        <Literal>full-field imaging</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#full_photon_energy_window</IRI>
         <Literal>All detected photons are counted, without selecting a specific emission line.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#full_photon_energy_window</IRI>
+        <Literal>full photon energy window</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -5970,14 +6175,34 @@ In addition, experimental techniques are semantically defined by
         <Literal>X-ray beam goes through an absorbing periodic structured material.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#grating</IRI>
+        <Literal>grating</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hard_x-ray</IRI>
+        <Literal>hard X-ray</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#high_angular_resolution</IRI>
         <Literal>Relative angular resolution (Δ2θ/2θ) &lt;= 5e-4. The angle is the scattering angle with respect to the primary beam.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#high_angular_resolution</IRI>
+        <Literal>high angular resolution</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#high_detected_photon_energy_resolution</IRI>
         <Literal>The energy of the detected photons is resolved to the natural linewidth of an emission line or better (typically 1 eV or less). For example with a crystal analyzer, a dispersive crystal or a transition-edge sensor. This is not the energy bandwidth of the incident beam, and it does not select which photons are counted.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#high_detected_photon_energy_resolution</IRI>
+        <Literal>high detected photon energy resolution</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="terms:isReplacedBy"/>
@@ -6014,6 +6239,11 @@ Resolving power (Δ2θ/2θ)</Literal>
         <Literal>geophysics, diamond anvil cells</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#high_pressure</IRI>
+        <Literal>high pressure</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
         <IRI>#high_pressure</IRI>
         <Literal>HP</Literal>
@@ -6029,6 +6259,11 @@ Resolving power (Δ2θ/2θ)</Literal>
         <Literal>Metallurgy, refractory studies</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#high_temperature</IRI>
+        <Literal>high temperature</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#high_vacuum</IRI>
         <Literal>1 × 10⁻⁷ – 1 × 10⁻³ Pa</Literal>
@@ -6039,9 +6274,24 @@ Resolving power (Δ2θ/2θ)</Literal>
         <Literal>Thin film deposition, mass spectrometry</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#high_vacuum</IRI>
+        <Literal>high vacuum</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
         <IRI>#high_vacuum</IRI>
         <Literal>HV</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#horizontal_linear_polarization</IRI>
+        <Literal>horizontal linear polarization</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#imaging</IRI>
+        <Literal>imaging</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6049,9 +6299,24 @@ Resolving power (Δ2θ/2θ)</Literal>
         <Literal>A method of data collection where measuring one sample providse enough data that can be analyzed. You don&apos;t necessarily need many. Although might still do it for static purposes (e.g. measuring several lungs).</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#individual_specimen</IRI>
+        <Literal>individual specimen</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#infrared</IRI>
+        <Literal>infrared</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#laminography</IRI>
         <Literal>Many images of the sample under different orientations from which a 3D volume can be reconstructed. The rotation axis is titled with respect to the primary beam.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#laminography</IRI>
+        <Literal>laminography</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6063,6 +6328,21 @@ Q-Range (Å−1) = 0.01 – 0.1
 Large structural features: supramolecular structures, particle sizes, and shapes</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#large_length_scales</IRI>
+        <Literal>large length scales</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#laser</IRI>
+        <Literal>laser</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#left_circular_polarization</IRI>
+        <Literal>left circular polarization</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#low_overpressure</IRI>
         <Literal>1 × 10⁵ – 1 × 10⁷ Pa</Literal>
@@ -6071,6 +6351,11 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#low_overpressure</IRI>
         <Literal>autoclaves, compressed gases</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#low_overpressure</IRI>
+        <Literal>low overpressure</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
@@ -6088,6 +6373,11 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <Literal>Liquid N₂ (77 K) up to room temperature (~293 K)</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#low_temperature</IRI>
+        <Literal>low temperature</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#low_vacuum</IRI>
         <Literal>100 – 1 × 10⁵ Pa</Literal>
@@ -6096,6 +6386,11 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#low_vacuum</IRI>
         <Literal>Industrial vacuum, rough pumping</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#low_vacuum</IRI>
+        <Literal>low vacuum</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
@@ -6108,6 +6403,16 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <Literal>Sample properties are measured with a resolution in space greater than 100 micron.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#macro_sample_spatial_resolution</IRI>
+        <Literal>macro sample spatial resolution</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#magnetic_field</IRI>
+        <Literal>magnetic field</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#measures_as_a_function_of</IRI>
         <Literal>Example: XAS measures as function of incident X-ray photon energy
@@ -6115,14 +6420,39 @@ Large structural features: supramolecular structures, particle sizes, and shapes
                 Scanning Micro X-ray fluorescence measures as function of sample translation</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#measures_as_a_function_of</IRI>
+        <Literal>measures as a function of</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#measures_interaction_result_property</IRI>
         <Literal>Example: XRF measures photon energy</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#measures_interaction_result_property</IRI>
+        <Literal>measures interaction result property</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#measures_result_of_interaction</IRI>
         <Literal>Example: XRF measures fluorscence</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#measures_result_of_interaction</IRI>
+        <Literal>measures result of interaction</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#measures_transmission_with_detector_type</IRI>
+        <Literal>measures transmission with detector type</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#measures_with_a_detector_type</IRI>
+        <Literal>measures with a detector type</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6135,6 +6465,11 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <Literal>Vacuum furnaces, low-pressure plasma</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#medium_vacuum</IRI>
+        <Literal>medium vacuum</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
         <IRI>#medium_vacuum</IRI>
         <Literal>MV</Literal>
@@ -6143,6 +6478,11 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#micro_sample_spatial_resolution</IRI>
         <Literal>Sample properties are measured with a resolution in space between 0.5 and 500 micron.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#micro_sample_spatial_resolution</IRI>
+        <Literal>micro sample spatial resolution</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6155,9 +6495,19 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <Literal>Industrial heating, some combustion</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#moderately_high_temperature</IRI>
+        <Literal>moderately high temperature</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#monochromatic_beam</IRI>
         <Literal>Photon energy bandwidth is smaller than ???</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#monochromatic_beam</IRI>
+        <Literal>monochromatic beam</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6165,9 +6515,24 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <Literal>Detect at different resolutions.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#multi_sample_spatial_resolution</IRI>
+        <Literal>multi sample spatial resolution</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#named_photon_energy_ranges</IRI>
+        <Literal>named photon energy ranges</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#nano_sample_spatial_resolution</IRI>
         <Literal>Sample properties are measured with a resolution in space between 0.5 and 500 nanometer.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#nano_sample_spatial_resolution</IRI>
+        <Literal>nano sample spatial resolution</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6175,9 +6540,19 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <Literal>Only photons in a band at or below the core-hole lifetime broadening of one emission line are counted.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#narrow_photon_energy_window</IRI>
+        <Literal>narrow photon energy window</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#near_edge</IRI>
         <Literal>Incident energy is scanned of a range &lt;200 eV</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#near_edge</IRI>
+        <Literal>near edge</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6185,9 +6560,24 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <Literal>Only photons in a part of the emission spectrum are counted, for example one or more emission lines selected with a region of interest.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#partial_photon_energy_window</IRI>
+        <Literal>partial photon energy window</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#photo_electrons</IRI>
         <Literal>Detecting one result after atomic core excitation (photo electrons)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#photo_electrons</IRI>
+        <Literal>photoelectrons</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#photon_count</IRI>
+        <Literal>photon count</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6195,9 +6585,24 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <Literal>Not sure we need this. This was XRPD (angular dispersive) vs. ED-XRPD (energy dispersive).</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#photon_direction_with_respect_to_primary_beam</IRI>
+        <Literal>photon direction with respect to primary beam</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#photon_energy</IRI>
         <Literal>Counting photons and their energy by semiconductors</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#photon_energy</IRI>
+        <Literal>photon energy</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#photon_energy_bandwidth</IRI>
+        <Literal>photon energy bandwidth</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6205,9 +6610,24 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <Literal>Photon energy bandwidth is between ???</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#pink_beam</IRI>
+        <Literal>pink beam</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#point_detector</IRI>
         <Literal>Detector that cannot distinguish the position of the waves (photons or particles) in space.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#point_detector</IRI>
+        <Literal>point detector</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#polarization</IRI>
+        <Literal>polarization</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6215,9 +6635,24 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <Literal>A polycrystalline material is composed of many small single crystals (grains) with different orientations joined together.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#polycrystalline_sample</IRI>
+        <Literal>polycrystalline sample</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#powder_sample</IRI>
         <Literal>A powder is a collection of tiny, separate crystalline particles with random orientations.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#powder_sample</IRI>
+        <Literal>powder sample</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#primary_beam_modification</IRI>
+        <Literal>primary beam modification</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6225,9 +6660,19 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <Literal>Lower strain rates (~10^3 to 10^6 s⁻¹)</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ramp_compression</IRI>
+        <Literal>ramp compression</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#reflection</IRI>
         <Literal>Detect waves (photons or particles) which are reflected of the interface between two media.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#reflection</IRI>
+        <Literal>reflection</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
@@ -6240,9 +6685,24 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <Literal>Detect waves (photons or particles) which are redirected as a result of passing from one medium to another.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#refraction</IRI>
+        <Literal>refraction</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#requires_sample_input</IRI>
         <Literal>Example: Soft X-ray Absorption Spectroscopy uses soft X-ray as sample input</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#requires_sample_input</IRI>
+        <Literal>requires sample input</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#requires_sample_input_property</IRI>
+        <Literal>requires sample input property</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6255,9 +6715,29 @@ Large structural features: supramolecular structures, particle sizes, and shapes
                 X-ray powder diffraction (technique) requires &apos;exactly&apos; powder</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#requires_sample_type</IRI>
+        <Literal>requires sample type</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#right_circular_polarization</IRI>
+        <Literal>right circular polarization</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#sample_compression</IRI>
+        <Literal>sample compression</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#sample_incident_angle</IRI>
         <Literal>The angle between the incident wave (photons or particles) and the sample surface.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#sample_incident_angle</IRI>
+        <Literal>sample incident angle</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6265,9 +6745,19 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <Literal>The angle between the incident wave (photons or particles) and the sample surface is below the critical angle for reflection.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#sample_incident_angle_smaller_than_critical_angle</IRI>
+        <Literal>sample incident angle smaller than critical angle</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#sample_input</IRI>
         <Literal>Everything that influences the sample during an experiment.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#sample_input</IRI>
+        <Literal>sample input</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6275,9 +6765,24 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <Literal>Properties of everything that influences the sample during an experiment.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#sample_input_property</IRI>
+        <Literal>sample input property</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#sample_pressure</IRI>
+        <Literal>sample pressure</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#sample_spatial_resolution</IRI>
         <Literal>Sample properties are measured with a resolution in space.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#sample_spatial_resolution</IRI>
+        <Literal>sample spatial resolution</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6296,14 +6801,34 @@ Large structural features: supramolecular structures, particle sizes, and shapes
 and remove this class</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#sample_spatial_resolution_achieved_on_detection</IRI>
+        <Literal>sample spatial resolution achieved on detection</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#sample_spatial_resolution_achieved_on_input</IRI>
         <Literal>Sample properties are measured with a resolution in space determined by the sample input.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#sample_spatial_resolution_achieved_on_input</IRI>
+        <Literal>sample spatial resolution achieved on input</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#sample_temperature</IRI>
+        <Literal>sample temperature</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#sample_type</IRI>
         <Literal>Charateristics of the sample being investigated.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#sample_type</IRI>
+        <Literal>sample type</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6316,9 +6841,19 @@ and remove this class</Literal>
         <Literal>Measure sample characteristics in a 2D plane in space by why of moving the sample.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#scanning_imaging</IRI>
+        <Literal>scanning imaging</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#serial_screening</IRI>
         <Literal>A method of data collection where many samples of the same kind are streaming through the sample input (e.g. X-ray beam), one at a time. Measuring only one does not provide enough data that can be analyzed, you need many.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#serial_screening</IRI>
+        <Literal>serial screening</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6326,14 +6861,29 @@ and remove this class</Literal>
         <Literal>High strain rates (~10^6 to 10^9 s⁻¹).</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#shock_compression</IRI>
+        <Literal>shock compression</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#simultanious_reference</IRI>
         <Literal>Detect a reference compound or primary beam profile at the same time as measuring the actual sample.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#simultanious_reference</IRI>
+        <Literal>simultaneous reference</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#single_crystal_sample</IRI>
         <Literal>A solid material in which the component atoms are arranged in a definite pattern and whose surface regularity reflects its internal symmetry.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#single_crystal_sample</IRI>
+        <Literal>single-crystal sample</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6345,9 +6895,24 @@ Q-Range (Å−1) = 0.1 – 2.5
 Small structural features: Atomic distances, crystal lattice spacings, molecular packing</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#small_length_scales</IRI>
+        <Literal>small length scales</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#soft_x-ray</IRI>
+        <Literal>soft X-ray</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#space_time</IRI>
         <Literal>Things that happen during the experiment as a function of space and time</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#space_time</IRI>
+        <Literal>space-time</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6355,9 +6920,19 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
         <Literal>X-ray beam goes through a structured material (e.g. sandpaper).</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#speckle_pattern</IRI>
+        <Literal>speckle pattern</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#strip_detector</IRI>
         <Literal>Detector that distinguishes the position of the waves (photons or particles) in a 1D strip (line with a certain thickness) in space by using an array of pixels which measure the waves independently.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#strip_detector</IRI>
+        <Literal>strip detector</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6370,6 +6945,11 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
         <Literal>All the ranges of the object properties with experimental technique as domain.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#technique_property</IRI>
+        <Literal>technique property</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#tomography</IRI>
         <Literal>Many images of the sample under different orientations from which a 3D volume can be reconstructed</Literal>
@@ -6380,14 +6960,29 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
         <Literal>Measure sample characteristics is 3D by measuring characteristics in 2D or 1D projection under many orientations.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#tomography</IRI>
+        <Literal>tomography</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#total_electrons</IRI>
         <Literal>Detecting all electrons emitted after atomic core excitation together (photo-electrons, Auger electrons and secondary electrons)</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#total_electrons</IRI>
+        <Literal>total electrons</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#transmission</IRI>
         <Literal>Detect incident photon or particles after passing through the sample without interaction</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#transmission</IRI>
+        <Literal>transmission</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6400,6 +6995,11 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
         <Literal>Dilution refrigerators, quantum experiments</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ultra_cryogenic_temperature</IRI>
+        <Literal>ultra cryogenic temperature</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#ultra_extreme_temperature</IRI>
         <Literal>&gt; 10⁷ K</Literal>
@@ -6410,6 +7010,11 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
         <Literal>Stellar cores, thermonuclear explosions</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ultra_extreme_temperature</IRI>
+        <Literal>ultra extreme temperature</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#ultra_high_vacuum</IRI>
         <Literal>1 × 10⁻¹⁰ – 1 × 10⁻⁷ Pa</Literal>
@@ -6418,6 +7023,11 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#ultra_high_vacuum</IRI>
         <Literal>Particle accelerators, electron microscopy</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ultra_high_vacuum</IRI>
+        <Literal>ultra-high vacuum</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
@@ -6434,6 +7044,21 @@ Q-Range (Å−1) = 0.0001 - 0.01
 Ultra Large structural features: large aggregates, clusters, and larger pores</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ultra_large_length_scales</IRI>
+        <Literal>ultra large length scales</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#unmodified_beam</IRI>
+        <Literal>unmodified beam</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#vertical_linear_polarization</IRI>
+        <Literal>vertical linear polarization</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#very_high_pressure</IRI>
         <Literal>1 × 10⁹ – 1 × 10¹¹ Pa</Literal>
@@ -6442,6 +7067,11 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</L
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#very_high_pressure</IRI>
         <Literal>Deep Earth conditions, mineral physics</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#very_high_pressure</IRI>
+        <Literal>very high pressure</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
@@ -6459,14 +7089,39 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</L
         <Literal>Arc plasmas, re-entry heating</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#very_high_temperature</IRI>
+        <Literal>very high temperature</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#visual_spectrum</IRI>
+        <Literal>visual spectrum</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#wavelength_dispersive_detector</IRI>
         <Literal>Detector that distinguishes the energy of the waves (photons or particles) it measures with a crystal monochromator which separates the energies in space.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#wavelength_dispersive_detector</IRI>
+        <Literal>wavelength-dispersive detector</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#white_beam</IRI>
         <Literal>Photon energy bandwidth is greater than ???</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#white_beam</IRI>
+        <Literal>white beam</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#x-ray</IRI>
+        <Literal>X-ray</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6482,6 +7137,11 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</L
         <AnnotationProperty abbreviatedIRI="skos:prefLabel"/>
         <IRI>#3DXRD</IRI>
         <Literal>3D X-ray Diffraction</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#person/GKoumoutsos</IRI>
+        <Literal>Giannis Koumoutsos</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6534,6 +7194,11 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</L
         <IRI>#ESRF</IRI>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#person/LBroche</IRI>
+        <Literal>Ludovic Broche</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
         <IRI>#person/LBroche</IRI>
         <IRI>https://orcid.org/0000-0001-7704-0762</IRI>
@@ -6552,6 +7217,11 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</L
         <AnnotationProperty abbreviatedIRI="schema:affiliation"/>
         <IRI>#person/MBodin</IRI>
         <IRI>#ESRF</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#person/MBodin</IRI>
+        <Literal>Marjolaine Bodin Ligeon</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
@@ -6574,6 +7244,11 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</L
         <IRI>#ESRF</IRI>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#person/POAutran</IRI>
+        <Literal>Pierre-Olivier Autran</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
         <IRI>#person/POAutran</IRI>
         <IRI>https://orcid.org/0000-0003-4600-6371</IRI>
@@ -6592,6 +7267,11 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</L
         <AnnotationProperty abbreviatedIRI="schema:affiliation"/>
         <IRI>#person/WDeNolf</IRI>
         <IRI>#ESRF</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#person/WDeNolf</IRI>
+        <Literal>Wout De Nolf</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
