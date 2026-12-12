@@ -16,10 +16,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - New `detected_photon_energy_window` with `full_photon_energy_window`, `partial_photon_energy_window` and `narrow_photon_energy_window`.
 - New `high_detected_photon_energy_resolution`.
 - XES: semantic definition.
+- LAUE, LAUE-MX and SMAD: new techniques.
+- New `crystalline_sample`, `data_analysis` with `sad_analysis` and `mad_analysis`, and `analyses_data`.
+- New `polychromatic_beam`, parent of `pink_beam` and `white_beam`.
 
 ### Changed
 
 - HR-XRPD: add `analyzer_crystal` and use `high_angular_resolution` instead of `high_precision_in_Q_space`.
+- MX, SMX, SAD, MAD, TR-MX and TR-SSX: semantic definition.
+- SSX: requires `crystalline_sample`.
+- MAD: description.
 
 ### Removed
 

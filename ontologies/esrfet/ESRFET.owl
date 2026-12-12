@@ -79,6 +79,21 @@
         <Literal>v0.1.0</Literal>
     </Annotation>
     <Declaration>
+        <Class IRI="#LAUE"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#LAUE-MX"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SMAD"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#crystalline_sample"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#data_analysis"/>
+    </Declaration>
+    <Declaration>
         <Class abbreviatedIRI="foaf:Organization"/>
     </Declaration>
     <Declaration>
@@ -208,12 +223,6 @@
         <Class IRI="#KESCT"/>
     </Declaration>
     <Declaration>
-        <Class IRI="#LAUE"/>
-    </Declaration>
-    <Declaration>
-        <Class IRI="#LAUE-MX"/>
-    </Declaration>
-    <Declaration>
         <Class IRI="#LDDS-XAS"/>
     </Declaration>
     <Declaration>
@@ -317,9 +326,6 @@
     </Declaration>
     <Declaration>
         <Class IRI="#SIXES"/>
-    </Declaration>
-    <Declaration>
-        <Class IRI="#SMAD"/>
     </Declaration>
     <Declaration>
         <Class IRI="#SMS"/>
@@ -515,12 +521,6 @@
     </Declaration>
     <Declaration>
         <Class IRI="#cryogenic_temperature"/>
-    </Declaration>
-    <Declaration>
-        <Class IRI="#crystalline_sample"/>
-    </Declaration>
-    <Declaration>
-        <Class IRI="#data_analysis"/>
     </Declaration>
     <Declaration>
         <Class IRI="#detected_cascade_of_events_property"/>
@@ -719,6 +719,9 @@
     </Declaration>
     <Declaration>
         <Class IRI="#polarization"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#polychromatic_beam"/>
     </Declaration>
     <Declaration>
         <Class IRI="#polycrystalline_sample"/>
@@ -1707,7 +1710,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
-                <Class IRI="#white_beam"/>
+                <Class IRI="#polychromatic_beam"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -1719,19 +1722,13 @@
         <Class IRI="#LAUE-MX"/>
         <ObjectIntersectionOf>
             <Class IRI="#experimental_technique"/>
-            <ObjectUnionOf>
-                <ObjectSomeValuesFrom>
-                    <ObjectProperty IRI="#requires_sample_input"/>
-                    <Class IRI="#pink_beam"/>
-                </ObjectSomeValuesFrom>
-                <ObjectSomeValuesFrom>
-                    <ObjectProperty IRI="#requires_sample_input"/>
-                    <Class IRI="#white_beam"/>
-                </ObjectSomeValuesFrom>
-            </ObjectUnionOf>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
                 <Class IRI="#diffraction_of_elastic_scattering"/>
+            </ObjectSomeValuesFrom>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#requires_sample_input"/>
+                <Class IRI="#polychromatic_beam"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -2434,6 +2431,32 @@
         </ObjectIntersectionOf>
     </EquivalentClasses>
     <EquivalentClasses>
+        <Class IRI="#TR-SSX"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#experimental_technique"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#measures_as_a_function_of"/>
+                <Class IRI="#detection_as_a_function_of_time"/>
+            </ObjectSomeValuesFrom>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#measures_as_a_function_of"/>
+                <Class IRI="#serial_screening"/>
+            </ObjectSomeValuesFrom>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#measures_result_of_interaction"/>
+                <Class IRI="#diffraction_of_elastic_scattering"/>
+            </ObjectSomeValuesFrom>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#requires_sample_input"/>
+                <Class IRI="#x-ray"/>
+            </ObjectSomeValuesFrom>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#requires_sample_type"/>
+                <Class IRI="#crystalline_sample"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
         <Class IRI="#TR-XSS"/>
         <ObjectIntersectionOf>
             <Class IRI="#experimental_technique"/>
@@ -3104,32 +3127,6 @@
             </ObjectSomeValuesFrom>
         </ObjectIntersectionOf>
     </EquivalentClasses>
-    <EquivalentClasses>
-        <Class IRI="#TR‑SSX"/>
-        <ObjectIntersectionOf>
-            <Class IRI="#experimental_technique"/>
-            <ObjectSomeValuesFrom>
-                <ObjectProperty IRI="#measures_as_a_function_of"/>
-                <Class IRI="#detection_as_a_function_of_time"/>
-            </ObjectSomeValuesFrom>
-            <ObjectSomeValuesFrom>
-                <ObjectProperty IRI="#measures_as_a_function_of"/>
-                <Class IRI="#serial_screening"/>
-            </ObjectSomeValuesFrom>
-            <ObjectSomeValuesFrom>
-                <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#diffraction_of_elastic_scattering"/>
-            </ObjectSomeValuesFrom>
-            <ObjectSomeValuesFrom>
-                <ObjectProperty IRI="#requires_sample_input"/>
-                <Class IRI="#x-ray"/>
-            </ObjectSomeValuesFrom>
-            <ObjectSomeValuesFrom>
-                <ObjectProperty IRI="#requires_sample_type"/>
-                <Class IRI="#crystalline_sample"/>
-            </ObjectSomeValuesFrom>
-        </ObjectIntersectionOf>
-    </EquivalentClasses>
     <SubClassOf>
         <Class IRI="#ARPES"/>
         <Class IRI="#experimental_technique"/>
@@ -3180,10 +3177,6 @@
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#IXS"/>
-        <Class IRI="#experimental_technique"/>
-    </SubClassOf>
-    <SubClassOf>
-        <Class IRI="#LAUE"/>
         <Class IRI="#experimental_technique"/>
     </SubClassOf>
     <SubClassOf>
@@ -3652,7 +3645,7 @@
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#pink_beam"/>
-        <Class IRI="#photon_energy_bandwidth"/>
+        <Class IRI="#polychromatic_beam"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#point_detector"/>
@@ -3661,6 +3654,10 @@
     <SubClassOf>
         <Class IRI="#polarization"/>
         <Class IRI="#detected_photon_property"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#polychromatic_beam"/>
+        <Class IRI="#photon_energy_bandwidth"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#polycrystalline_sample"/>
@@ -3832,7 +3829,7 @@
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#white_beam"/>
-        <Class IRI="#photon_energy_bandwidth"/>
+        <Class IRI="#polychromatic_beam"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#x-ray"/>
@@ -4637,6 +4634,11 @@
         <Literal>K-edge Subtraction Tomography</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#LAUE</IRI>
+        <Literal>Laue diffraction (LAUE) measures X-ray diffraction from a stationary crystal illuminated with a polychromatic (white or pink) beam, recording many reflections in a single exposure.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#LAUE</IRI>
         <Literal>LAUE</Literal>
@@ -4649,7 +4651,7 @@
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#LAUE-MX</IRI>
-        <Literal>TODO: find out how to combine white+pink ontologically</Literal>
+        <Literal>Laue Macromolecular Crystallography (LAUE-MX) measures X-ray diffraction from crystals of biological macromolecules with a polychromatic (white or pink) beam, recording many reflections in a single short exposure.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -4694,7 +4696,7 @@
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#MACRO-XRF</IRI>
-        <Literal>XRF which provides elemental distributions in a 2D projection of the sample in space. The spatial separation is achieved by moving the sample through a beam with a size greater than 100 micron.</Literal>
+        <Literal>XRF which provides elemental distributions in a 2D projection of the sample in space. The spatial separation is achieved by moving the sample through a beam sized according to macro spacial resolution.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -4749,7 +4751,7 @@
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#MICRO-XRD</IRI>
-        <Literal>XRD which provides small-scale feature or phase distributions in a 2D projection of the sample in space. The spatial separation is achieved by moving the sample through a beam with a size between 0.1 and 100 micron.</Literal>
+        <Literal>XRD which provides small-scale feature or phase distributions in a 2D projection of the sample in space. The spatial separation is achieved by moving the sample through a beam sized according to micro spatial resolution.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -4774,7 +4776,7 @@
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#MICRO-XRF</IRI>
-        <Literal>XRF which provides elemental distributions in a 2D projection of the sample in space. The spatial separation is achieved by moving the sample through a beam with a size between 0.1 and 100 micron.</Literal>
+        <Literal>XRF which provides elemental distributions in a 2D projection of the sample in space. The spatial separation is achieved by moving the sample through a beam sized according to micro spatial resolution.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -4844,7 +4846,7 @@
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#NANO-XRD</IRI>
-        <Literal>XRD which provides small-scale feature or phase distributions in a 2D projection of the sample in space. The spatial separation is achieved by moving the sample through a beam with a size between 0.1 and 100 nanometers.</Literal>
+        <Literal>XRD which provides small-scale feature or phase distributions in a 2D projection of the sample in space. The spatial separation is achieved by moving the sample through a beam sized according to nano spatial resolution.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -4869,7 +4871,7 @@
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#NANO-XRF</IRI>
-        <Literal>XRF which provides elemental distributions in a 2D projection of the sample in space. The spatial separation is achieved by moving the sample through a beam with a size between 0.1 and 100 nanometers.</Literal>
+        <Literal>XRF which provides elemental distributions in a 2D projection of the sample in space. The spatial separation is achieved by moving the sample through a beam sized according to nano sample spatial resolution.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -5278,6 +5280,11 @@ The second definition is chosen for this technique.</Literal>
         <AnnotationProperty abbreviatedIRI="skos:prefLabel"/>
         <IRI>#SIXES</IRI>
         <Literal>Selectively Induced X-ray Emission Spectroscopy</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SMAD</IRI>
+        <Literal>Serial Multi-wavelength Anomalous Dispersion (SMAD) measures diffraction from many small macromolecular crystals at multiple X-ray wavelengths around an absorption edge to use anomalous scattering differences for phase determination.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6507,7 +6514,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#micro_sample_spatial_resolution</IRI>
-        <Literal>Sample properties are measured with a resolution in space between than 0.1 and 100 micron.</Literal>
+        <Literal>Sample properties are measured with a resolution in space between 0.5 and 500 micron.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6532,7 +6539,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#nano_sample_spatial_resolution</IRI>
-        <Literal>Sample properties are measured with a resolution in space between than 0.1 and 100 nanometer.</Literal>
+        <Literal>Sample properties are measured with a resolution in space between 0.5 and 500 nanometer.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6573,6 +6580,11 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#point_detector</IRI>
         <Literal>Detector that cannot distinguish the position of the waves (photons or particles) in space.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#polychromatic_beam</IRI>
+        <Literal>Photon energy bandwidth broad enough to contain multiple wavelengths (pink or white beam).</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6980,32 +6992,32 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</L
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="foaf:name"/>
-        <AnonymousIndividual nodeID="_:genid2147484479"/>
+        <AnonymousIndividual nodeID="_:genid2147485322"/>
         <Literal>Giannis Koumoutsos</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="schema:affiliation"/>
-        <AnonymousIndividual nodeID="_:genid2147484480"/>
-        <AnonymousIndividual nodeID="_:genid2147484481"/>
+        <AnonymousIndividual nodeID="_:genid2147485323"/>
+        <AnonymousIndividual nodeID="_:genid2147485324"/>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="foaf:name"/>
-        <AnonymousIndividual nodeID="_:genid2147484480"/>
+        <AnonymousIndividual nodeID="_:genid2147485323"/>
         <Literal>Wout De Nolf</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
-        <AnonymousIndividual nodeID="_:genid2147484481"/>
+        <AnonymousIndividual nodeID="_:genid2147485324"/>
         <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#anyURI">https://ror.org/02550n020</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="foaf:homepage"/>
-        <AnonymousIndividual nodeID="_:genid2147484481"/>
+        <AnonymousIndividual nodeID="_:genid2147485324"/>
         <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#anyURI">http://www.esrf.fr</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="foaf:name"/>
-        <AnonymousIndividual nodeID="_:genid2147484481"/>
+        <AnonymousIndividual nodeID="_:genid2147485324"/>
         <Literal>ESRF</Literal>
     </AnnotationAssertion>
 </Ontology>
