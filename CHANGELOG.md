@@ -24,7 +24,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Removed
 
 - Unused `sample_spatial_resolution` data property (conflicted with the class of the same name).
-- Unused data properties `sample_spatial_resolution_unit`, `atomic_distance_unit` and `atomic_distance_resolution_unit`.
+- Unused data properties `sample_spatial_resolution_unit`, `atomic_distance_unit`, `atomic_distance_resolution_unit`, `energy_range_value` and `energy_range_unit`.
+- Example individuals `example_photon_count` and `wrong`.
 
 ### Fixed
 

@@ -871,19 +871,7 @@
         <ObjectProperty IRI="#requires_sample_type"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#energy_range_unit"/>
-    </Declaration>
-    <Declaration>
-        <DataProperty IRI="#energy_range_value"/>
-    </Declaration>
-    <Declaration>
         <NamedIndividual IRI="#ESRF"/>
-    </Declaration>
-    <Declaration>
-        <NamedIndividual IRI="#example_photon_count"/>
-    </Declaration>
-    <Declaration>
-        <NamedIndividual IRI="#wrong"/>
     </Declaration>
     <Declaration>
         <NamedIndividual IRI="#person/GKoumoutsos"/>
@@ -2808,25 +2796,6 @@
         <Class IRI="#high_precision_in_Q_space"/>
     </EquivalentClasses>
     <EquivalentClasses>
-        <Class IRI="#soft_x-ray"/>
-        <ObjectIntersectionOf>
-            <Class IRI="#named_photon_energy_ranges"/>
-            <DataSomeValuesFrom>
-                <DataProperty IRI="#energy_range_value"/>
-                <DatatypeRestriction>
-                    <Datatype abbreviatedIRI="xsd:float"/>
-                    <FacetRestriction facet="http://www.w3.org/2001/XMLSchema#minInclusive">
-                        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#float">5.0</Literal>
-                    </FacetRestriction>
-                </DatatypeRestriction>
-            </DataSomeValuesFrom>
-            <DataHasValue>
-                <DataProperty IRI="#energy_range_unit"/>
-                <Literal>eV</Literal>
-            </DataHasValue>
-        </ObjectIntersectionOf>
-    </EquivalentClasses>
-    <EquivalentClasses>
         <Class IRI="#3DXRD"/>
         <ObjectIntersectionOf>
             <Class IRI="#experimental_technique"/>
@@ -3612,10 +3581,6 @@
         <NamedIndividual IRI="#ESRF"/>
     </ClassAssertion>
     <ClassAssertion>
-        <Class IRI="#photon_count"/>
-        <NamedIndividual IRI="#example_photon_count"/>
-    </ClassAssertion>
-    <ClassAssertion>
         <Class abbreviatedIRI="foaf:Person"/>
         <NamedIndividual IRI="#person/GKoumoutsos"/>
     </ClassAssertion>
@@ -3635,11 +3600,6 @@
         <Class abbreviatedIRI="foaf:Person"/>
         <NamedIndividual IRI="#person/WDeNolf"/>
     </ClassAssertion>
-    <ObjectPropertyAssertion>
-        <ObjectProperty IRI="#measures_interaction_result_property"/>
-        <NamedIndividual IRI="#wrong"/>
-        <NamedIndividual IRI="#example_photon_count"/>
-    </ObjectPropertyAssertion>
     <ObjectPropertyDomain>
         <ObjectProperty IRI="#measures_as_a_function_of"/>
         <Class IRI="#experimental_technique"/>
@@ -3704,14 +3664,6 @@
         <ObjectProperty IRI="#requires_sample_type"/>
         <Class IRI="#sample_type"/>
     </ObjectPropertyRange>
-    <DataPropertyRange>
-        <DataProperty IRI="#energy_range_unit"/>
-        <Datatype abbreviatedIRI="xsd:string"/>
-    </DataPropertyRange>
-    <DataPropertyRange>
-        <DataProperty IRI="#energy_range_value"/>
-        <Datatype abbreviatedIRI="xsd:float"/>
-    </DataPropertyRange>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#ARPES</IRI>
@@ -5931,16 +5883,6 @@ The second definition is chosen for this technique.</Literal>
         <Literal>Detector that distinguishes the energy of the waves (photons or particles) it measures with a semiconductor material which seperates energies based on the electrical current they generate in the semiconductor material.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#energy_range_unit</IRI>
-        <Literal>has energy range unit</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#energy_range_value</IRI>
-        <Literal>has energy range value</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#experimental_technique</IRI>
         <Literal>A specific method or procedure used to perform experiments and gather data to investigate scientific questions.</Literal>
@@ -6024,11 +5966,6 @@ In addition, experimental techniques are semantically defined by
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#grating</IRI>
         <Literal>X-ray beam goes through an absorbing periodic structured material.</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#hard_x-ray</IRI>
-        <Literal>Defined using an object property (has_photon_energy_range) to connect to another class (photon_energy_range) that has the data properties (value and unit). It creates a chain where the characteristics of other classes included in the definition define the class. Works with the reasoner!</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6658,36 +6595,6 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</L
         <AnnotationProperty abbreviatedIRI="foaf:name"/>
         <IRI>#person/WDeNolf</IRI>
         <Literal>Wout De Nolf</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="foaf:name"/>
-        <AnonymousIndividual nodeID="_:genid2147485322"/>
-        <Literal>Giannis Koumoutsos</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="schema:affiliation"/>
-        <AnonymousIndividual nodeID="_:genid2147485323"/>
-        <AnonymousIndividual nodeID="_:genid2147485324"/>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="foaf:name"/>
-        <AnonymousIndividual nodeID="_:genid2147485323"/>
-        <Literal>Wout De Nolf</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
-        <AnonymousIndividual nodeID="_:genid2147485324"/>
-        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#anyURI">https://ror.org/02550n020</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="foaf:homepage"/>
-        <AnonymousIndividual nodeID="_:genid2147485324"/>
-        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#anyURI">http://www.esrf.fr</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="foaf:name"/>
-        <AnonymousIndividual nodeID="_:genid2147485324"/>
-        <Literal>ESRF</Literal>
     </AnnotationAssertion>
 </Ontology>
 
