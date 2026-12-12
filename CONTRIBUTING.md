@@ -131,3 +131,26 @@ curl -L -o ontologies/panet/PaNET.owl http://purl.org/pan-science/PaNET/PaNET.ow
    ```bash
    cp NeXusOntology/ontology/NeXusOntology_full_*.owl ontologies/nexus/
    ```
+
+## Reference data for technique definitions (dev_notes/)
+
+`dev_notes/<source>/` has a copy of an external source, to check the definitions of techniques against.
+The sources are:
+
+- `iupac`: IUPAC Gold Book
+- `iucr`: IUCr Online Dictionary of Crystallography
+- `chmo`: CHMO
+- `chameo`: CHAMEO
+
+The downloaded files are in `dev_notes/<source>/generated/`. Git ignores them because of their license.
+Do not edit them and do not commit them.
+
+To download or update the files of a source:
+
+```bash
+dev_notes/iupac/update.sh
+```
+
+- The `iupac` and `iucr` scripts print a link. Download it with a browser, then run the script again.
+- `generated/INFO.md` gives the version, the license and the download date.
+- To add a source, copy the folder of another source.
