@@ -22,7 +22,7 @@ ONTOLOGY_FILES = [
 
 ROBOT_DIR = ONTOLOGIES_DIR / "robot"
 
-# Resolve imports (e.g. PaNET) to local files instead of downloading them.
+# Resolve imports to local files instead of downloading them.
 CATALOG = ROBOT_DIR / "catalog.xml"
 
 # Report rules adapted to our conventions (skos:prefLabel, rdfs:comment, ...).

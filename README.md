@@ -7,7 +7,7 @@ and a Python package to work with them.
 
 | Ontology | Description | Maintainer | Source |
 |----------|-------------|------------|--------|
-| *[ESRFET](https://w3id.org/PaN/ESRFET)* | Experimental techniques used at the ESRF, connected to PaNET | [ESRF](https://esrf.fr/) | [this repository](https://github.com/pan-ontologies/esrf-ontologies/tree/main/ontologies/esrfet) |
+| *[ESRFET](https://w3id.org/PaN/ESRFET)* | Experimental techniques used at the ESRF | [ESRF](https://esrf.fr/) | [this repository](https://github.com/pan-ontologies/esrf-ontologies/tree/main/ontologies/esrfet) |
 | *ESRFFAIR* | Experiment participation (work in progress) | [ESRF](https://esrf.fr/) | [this repository](https://github.com/pan-ontologies/esrf-ontologies/tree/main/ontologies/esrffair) |
 | *[PaNET](https://doi.org/10.5281/zenodo.4806026)* | Photon and neutron experimental techniques | [PaN Ontologies](https://github.com/pan-ontologies) (originally ExPaNDS) | copy of https://github.com/pan-ontologies/PaNET |
 | *NeXus Ontology* | NeXus data format definitions | [NIAC](https://www.nexusformat.org/NIAC.html), developed by [FAIRmat](https://www.fairmat-nfdi.eu/) | copy of https://github.com/nexusformat/NeXusOntology |

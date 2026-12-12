@@ -3,19 +3,26 @@ import os
 from typing import Any
 from typing import Dict
 from typing import List
+from typing import Sequence
 from typing import Set
 
-from owlready2 import get_ontology
+from owlready2 import World
 from owlready2 import sync_reasoner
 from owlready2.entity import ThingClass
 from owlready2.namespace import Ontology
 
 from esrf_ontologies.technique import get_all_techniques
 
+ESRFET_NAME_ANNOTATIONS = ("label", "prefLabel", "altLabel")
+
+# PaNET does not use skos:prefLabel.
+PANET_NAME_ANNOTATIONS = ("label", "altLabel")
+
 
 def load_ontology(*args) -> Ontology:
     owl_file = os.path.join(os.path.dirname(__file__), *args)
-    return get_ontology(owl_file).load()
+    # Separate worlds keep the ontologies independent of each other.
+    return World().get_ontology(owl_file).load()
 
 
 def get_ontology_version(ontology: Ontology) -> str:
@@ -52,20 +59,13 @@ def get_subclass_tree(cls, path: str = None) -> Dict[str, ThingClass]:
     return clsdict
 
 
-def get_names(cls: ThingClass) -> List[str]:
+def get_names(cls: ThingClass, annotations: Sequence[str]) -> List[str]:
     names = []
-    for name in cls.label:
-        name = name.strip()
-        if name not in names:
-            names.append(name)
-    for name in cls.prefLabel:
-        name = name.strip()
-        if name not in names:
-            names.append(name)
-    for name in cls.altLabel:
-        name = name.strip()
-        if name not in names:
-            names.append(name)
+    for annotation in annotations:
+        for name in getattr(cls, annotation):
+            name = name.strip()
+            if name not in names:
+                names.append(name)
     return names
 
 
@@ -86,7 +86,7 @@ def get_esrfet_techniques():
     version = get_ontology_version(ontology)
 
     with ontology:
-        sync_reasoner()
+        sync_reasoner(ontology.world)
 
     experimental_technique_base = ontology.search_one(
         iri=f"{esrfet_prefix}#experimental_technique"
@@ -95,7 +95,7 @@ def get_esrfet_techniques():
     techniques = []
 
     for cls in get_all_subclasses(experimental_technique_base):
-        names = get_names(cls)
+        names = get_names(cls, ESRFET_NAME_ANNOTATIONS)
         description = "\n".join(cls.comment)
         techniques.append(
             {
@@ -130,7 +130,7 @@ def get_panet_techniques():
     techniques = []
 
     for cls in get_all_subclasses(xray_probe_class):
-        names = get_names(cls)
+        names = get_names(cls, PANET_NAME_ANNOTATIONS)
         names = sorted(names, key=len)
         description = "\n".join(cls.comment)
         techniques.append({"iri": cls.iri, "names": names, "description": description})
