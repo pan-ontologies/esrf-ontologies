@@ -82,6 +82,9 @@
         <Class abbreviatedIRI="foaf:Organization"/>
     </Declaration>
     <Declaration>
+        <Class abbreviatedIRI="foaf:Person"/>
+    </Declaration>
+    <Declaration>
         <Class IRI="#ARPES"/>
     </Declaration>
     <Declaration>
@@ -932,6 +935,15 @@
     </Declaration>
     <Declaration>
         <AnnotationProperty abbreviatedIRI="foaf:mbox"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="foaf:homepage"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="foaf:name"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="schema:affiliation"/>
     </Declaration>
     <Declaration>
         <Datatype abbreviatedIRI="xsd:date"/>
