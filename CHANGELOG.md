@@ -13,6 +13,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - TEY-XAS: new technique.
 - New `detected_electron_property` with `electron_count`.
 - New `high_angular_resolution` equivalent to deprecated `high_precision_in_Q_space`.
+- New `detected_photon_energy_window` with `full_photon_energy_window`, `partial_photon_energy_window` and `narrow_photon_energy_window`.
+- New `high_detected_photon_energy_resolution`.
+- XES: semantic definition.
 
 ### Changed
 
@@ -29,6 +32,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `S-XEOL`: preferred label.
 - BioSAXS: add missing skos:prefLabel.
 - `total_electrons`: no longer equivalent to `auger_electrons` or `photo_electrons`, it means all emitted electrons together.
+- TFY-XAS, PFY-XAS and HERFD-XAS are no longer equivalent.
+- SIXES: no longer inferred to be a child of HERFD-XAS.
 
 ## [2.1.0]
 
