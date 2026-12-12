@@ -435,6 +435,26 @@
     "ontology_version": "v0.1.0"
   },
   {
+    "iri": "https://w3id.org/PaN/ESRFET#LAUE",
+    "names": [
+      "LAUE",
+      "Laue diffraction"
+    ],
+    "description": "Laue diffraction (LAUE) measures X-ray diffraction from a stationary crystal illuminated with a polychromatic (white or pink) beam, recording many reflections in a single exposure.",
+    "versioned_iri": "https://w3id.org/PaN/ESRFET/v0.1.0/#LAUE",
+    "ontology_version": "v0.1.0"
+  },
+  {
+    "iri": "https://w3id.org/PaN/ESRFET#LAUE-MX",
+    "names": [
+      "LAUE-MX",
+      "Laue Macromolecular Crystallography"
+    ],
+    "description": "Laue Macromolecular Crystallography (LAUE-MX) measures X-ray diffraction from crystals of biological macromolecules with a polychromatic (white or pink) beam, recording many reflections in a single short exposure.",
+    "versioned_iri": "https://w3id.org/PaN/ESRFET/v0.1.0/#LAUE-MX",
+    "ontology_version": "v0.1.0"
+  },
+  {
     "iri": "https://w3id.org/PaN/ESRFET#LDDS-XAS",
     "names": [
       "LDDC-XAS",
@@ -472,7 +492,7 @@
       "MAD",
       "Multi-wavelength Anomalous Dispersion"
     ],
-    "description": "Multi-wavelength Anomalous Dispersion (MAD) measures diffraction at multiple X-ray wavelengths around an absorption edge to use anomalous scattering differences for more accurate phase determination in crystallography.",
+    "description": "Multi-wavelength Anomalous Dispersion (MAD) measures diffraction at multiple X-ray wavelengths around an absorption edge to use anomalous scattering differences for phase determination in crystallography.",
     "versioned_iri": "https://w3id.org/PaN/ESRFET/v0.1.0/#MAD",
     "ontology_version": "v0.1.0"
   },
@@ -798,6 +818,16 @@
     ],
     "description": "Selectively Induced X-ray Emission Spectroscopy (SIXES) measures element- and state-specific X-ray emission by selectively exciting particular electronic states, recording a limited number of scanning X-ray fluorescence (S-XRF) maps at selected incident energies. This approach provides detailed insights into the electronic structure and chemical environment of complex materials while reducing data volume compared to full XANES mapping.\nTwo definitions seem to exist for SIXES:\nSakurai et al. (1988): XAS with a Si(Li) detector.\nSimionovici et al. (2000): XRF maps at a few incident energies.\nThe second definition is chosen for this technique.",
     "versioned_iri": "https://w3id.org/PaN/ESRFET/v0.1.0/#SIXES",
+    "ontology_version": "v0.1.0"
+  },
+  {
+    "iri": "https://w3id.org/PaN/ESRFET#SMAD",
+    "names": [
+      "SMAD",
+      "Serial Multi-wavelength Anomalous Dispersion"
+    ],
+    "description": "Serial Multi-wavelength Anomalous Dispersion (SMAD) measures diffraction from many small macromolecular crystals at multiple X-ray wavelengths around an absorption edge to use anomalous scattering differences for phase determination.",
+    "versioned_iri": "https://w3id.org/PaN/ESRFET/v0.1.0/#SMAD",
     "ontology_version": "v0.1.0"
   },
   {
