@@ -16,10 +16,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - New `detected_photon_energy_window` with `full_photon_energy_window`, `partial_photon_energy_window` and `narrow_photon_energy_window`.
 - New `high_detected_photon_energy_resolution`.
 - XES: semantic definition.
+- MACRO-, MICRO- and NANO-XAS, -XANES and -EXAFS, and MACRO-XRD: new techniques.
 
 ### Changed
 
 - HR-XRPD: add `analyzer_crystal` and use `high_angular_resolution` instead of `high_precision_in_Q_space`.
+- MACRO-XRF, MICRO-XRF, NANO-XRF, MICRO-XRD and NANO-XRD: labels and descriptions.
 
 ### Removed
 
