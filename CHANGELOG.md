@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - New `detected_photon_energy_window` with `full_photon_energy_window`, `partial_photon_energy_window` and `narrow_photon_energy_window`.
 - New `high_detected_photon_energy_resolution`.
 - XES: semantic definition.
+- `rdfs:label` for all classes, object properties and individuals that had none.
 
 ### Changed
 
