@@ -900,6 +900,9 @@
         <AnnotationProperty abbreviatedIRI="terms:creator"/>
     </Declaration>
     <Declaration>
+        <AnnotationProperty abbreviatedIRI="terms:isReplacedBy"/>
+    </Declaration>
+    <Declaration>
         <AnnotationProperty abbreviatedIRI="terms:license"/>
     </Declaration>
     <Declaration>
@@ -5977,6 +5980,11 @@ In addition, experimental techniques are semantically defined by
         <Literal>The energy of the detected photons is resolved to the natural linewidth of an emission line or better (typically 1 eV or less). For example with a crystal analyzer, a dispersive crystal or a transition-edge sensor. This is not the energy bandwidth of the incident beam, and it does not select which photons are counted.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="terms:isReplacedBy"/>
+        <IRI>#high_precision_in_Q_space</IRI>
+        <IRI>#high_angular_resolution</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#high_precision_in_Q_space</IRI>
         <Literal>Deprecated as a relative resolution in scattering angle is a more common way, in which can we talk about angles and not Q which should be reflected in the name of the property.</Literal>
@@ -5989,6 +5997,11 @@ In addition, experimental techniques are semantically defined by
 Angular resolution: min(Δ2θ) = 0.001° to 0.005°
 
 Resolving power (Δ2θ/2θ)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="owl:deprecated"/>
+        <IRI>#high_precision_in_Q_space</IRI>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
