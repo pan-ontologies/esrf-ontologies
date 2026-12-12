@@ -68,7 +68,7 @@ python ontologies/parse.py
 ## Ontology validation with ROBOT
 
 [ROBOT](https://robot.obolibrary.org/) checks that the ontologies are in the OWL 2 DL profile, are consistent, have no unsatisfiable classes and have no inferred equivalent classes.
-It also produces quality reports for information.
+It also produces quality reports. For ESRFET, a report violation at ERROR level fails the check.
 
 In GitHub, CI runs ROBOT. The reports are uploaded as the `robot-reports` artifact of the workflow run.
 You can also run the "ROBOT ontology validation" workflow manually from the Actions tab.
@@ -86,7 +86,7 @@ Reports are written to `build/robot/`, one set per ontology:
 | --- | --- | --- |
 | `<name>_profile.txt` | OWL 2 DL profile validation | yes |
 | `<name>_reason.txt` | Reasoner errors: inconsistency, unsatisfiable classes, inferred equivalent classes. Empty when there are none. | yes |
-| `<name>_report.html` / `<name>_report.tsv` | Quality report on what is written in the ontology (labels, comments, metadata, ...). HTML to read, TSV to process. | no |
+| `<name>_report.html` / `<name>_report.tsv` | Quality report on what is written in the ontology (labels, comments, metadata, ...). HTML to read, TSV to process. | ESRFET: ERROR level only. ESRFFAIR: no. |
 
 The quality report rules are listed in `ontologies/robot/profile.txt`, with our own SPARQL rules in `ontologies/robot/queries/`.
 
