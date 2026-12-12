@@ -15,10 +15,12 @@ from typing import Optional
 
 ONTOLOGIES_DIR = Path(__file__).parent
 
-ONTOLOGY_FILES = [
-    "esrfet/ESRFET.owl",
-    "esrffair/ESRFFAIR.owl",
-]
+# Ontology file and the quality report level that fails the check.
+# ESRFFAIR is work in progress: its report is for information only.
+ONTOLOGY_FILES = {
+    "esrfet/ESRFET.owl": "ERROR",
+    "esrffair/ESRFFAIR.owl": "none",
+}
 
 ROBOT_DIR = ONTOLOGIES_DIR / "robot"
 
@@ -49,7 +51,9 @@ def run_robot(
     return result.returncode == 0
 
 
-def check_ontology(robot: List[str], owl_file: str, report_dir: Path) -> List[str]:
+def check_ontology(
+    robot: List[str], owl_file: str, report_fail_on: str, report_dir: Path
+) -> List[str]:
     owl_path = str(ONTOLOGIES_DIR / owl_file)
     name = Path(owl_file).stem
     errors = []
@@ -89,9 +93,10 @@ def check_ontology(robot: List[str], owl_file: str, report_dir: Path) -> List[st
             "or inferred equivalent classes"
         )
 
-    # Quality report for information only: HTML to read, TSV to process.
+    # Quality report: HTML to read, TSV to process.
+    report_ok = True
     for extension in ("html", "tsv"):
-        run_robot(
+        report_ok &= run_robot(
             robot,
             [
                 "report",
@@ -100,11 +105,13 @@ def check_ontology(robot: List[str], owl_file: str, report_dir: Path) -> List[st
                 "--profile",
                 str(REPORT_PROFILE),
                 "--fail-on",
-                "none",
+                report_fail_on,
                 "--output",
                 str(report_dir / f"{name}_report.{extension}"),
             ],
         )
+    if not report_ok:
+        errors.append(f"{owl_file}: quality report has {report_fail_on} violations")
 
     return errors
 
@@ -130,8 +137,8 @@ def main(argv=None) -> int:
     report_dir.mkdir(parents=True, exist_ok=True)
 
     all_errors = []
-    for owl_file in ONTOLOGY_FILES:
-        errors = check_ontology(robot, owl_file, report_dir)
+    for owl_file, report_fail_on in ONTOLOGY_FILES.items():
+        errors = check_ontology(robot, owl_file, report_fail_on, report_dir)
         if errors:
             all_errors.extend(errors)
         else:
