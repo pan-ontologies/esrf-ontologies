@@ -1343,6 +1343,14 @@
                     </owl:Restriction>
                     <owl:Restriction>
                         <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_interaction_result_property"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#high_detected_photon_energy_resolution"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_interaction_result_property"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#narrow_photon_energy_window"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_interaction_result_property"/>
                         <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#photon_count"/>
                     </owl:Restriction>
                     <owl:Restriction>
@@ -2123,6 +2131,10 @@
                     </owl:Restriction>
                     <owl:Restriction>
                         <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_interaction_result_property"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#partial_photon_energy_window"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_interaction_result_property"/>
                         <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#photon_count"/>
                     </owl:Restriction>
                     <owl:Restriction>
@@ -2591,6 +2603,10 @@ The second definition is chosen for this technique.</rdfs:comment>
                     <owl:Restriction>
                         <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
                         <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_interaction_result_property"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#full_photon_energy_window"/>
                     </owl:Restriction>
                     <owl:Restriction>
                         <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_interaction_result_property"/>
@@ -3113,7 +3129,33 @@ The second definition is chosen for this technique.</rdfs:comment>
 
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#XES">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#experimental_technique"/>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/PaN/ESRFET#experimental_technique"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_interaction_result_property"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#high_detected_photon_energy_resolution"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_interaction_result_property"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#photon_count"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_interaction_result_property"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#photon_energy"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_result_of_interaction"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#fluorescence"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_input"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#x-ray"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
         <rdfs:comment>X-ray Emission Spectroscopy (XES) measures emitted X-ray photons from electronic transitions after X-ray excitation, revealing detailed information about the electronic structure and chemical state of elements. Unlike XRF, which identifies elemental composition through broad characteristic fluorescence lines, XES uses high energy resolution to resolve fine spectral features—such as valence-to-core transitions—providing deeper insight into the local chemical bonding and electronic environment.</rdfs:comment>
         <rdfs:label>XES</rdfs:label>
         <skos:prefLabel>X-ray Emission Spectroscopy</skos:prefLabel>
@@ -3900,6 +3942,16 @@ The second definition is chosen for this technique.</rdfs:comment>
     
 
 
+    <!-- https://w3id.org/PaN/ESRFET#detected_photon_energy_window -->
+
+
+    <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#detected_photon_energy_window">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detected_photon_property"/>
+        <rdfs:comment>Range of detected photon energies that is counted.</rdfs:comment>
+    </owl:Class>
+    
+
+
     <!-- https://w3id.org/PaN/ESRFET#detected_photon_property -->
 
 
@@ -4049,6 +4101,13 @@ The second definition is chosen for this technique.</rdfs:comment>
 
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#experimental_technique">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_interaction_result_property"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="https://w3id.org/PaN/ESRFET#detected_photon_energy_window"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:comment>A specific method or procedure used to perform experiments and gather data to investigate scientific questions.</rdfs:comment>
         <rdfs:comment>Every technique has a short description that tells what we measure and what you get out of it.
 
@@ -4126,6 +4185,16 @@ In addition, experimental techniques are semantically defined by
     
 
 
+    <!-- https://w3id.org/PaN/ESRFET#full_photon_energy_window -->
+
+
+    <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#full_photon_energy_window">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detected_photon_energy_window"/>
+        <rdfs:comment>All detected photons are counted, without selecting a specific emission line.</rdfs:comment>
+    </owl:Class>
+    
+
+
     <!-- https://w3id.org/PaN/ESRFET#grating -->
 
 
@@ -4157,6 +4226,16 @@ In addition, experimental techniques are semantically defined by
 Angular resolution: min(Δ2θ) = 0.001° to 0.005°
 
 Resolving power (Δ2θ/2θ)</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/PaN/ESRFET#high_detected_photon_energy_resolution -->
+
+
+    <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#high_detected_photon_energy_resolution">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detection_resolution"/>
+        <rdfs:comment>The energy of the detected photons is resolved to the natural linewidth of an emission line or better (typically 1 eV or less). For example with a crystal analyzer, a dispersive crystal or a transition-edge sensor. This is not the energy bandwidth of the incident beam, and it does not select which photons are counted.</rdfs:comment>
     </owl:Class>
     
 
@@ -4412,12 +4491,32 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     
 
 
+    <!-- https://w3id.org/PaN/ESRFET#narrow_photon_energy_window -->
+
+
+    <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#narrow_photon_energy_window">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detected_photon_energy_window"/>
+        <rdfs:comment>Only photons in a band at or below the core-hole lifetime broadening of one emission line are counted.</rdfs:comment>
+    </owl:Class>
+    
+
+
     <!-- https://w3id.org/PaN/ESRFET#near_edge -->
 
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#near_edge">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy"/>
         <rdfs:comment>Incident energy is scanned of a range &lt;200 eV</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/PaN/ESRFET#partial_photon_energy_window -->
+
+
+    <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#partial_photon_energy_window">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detected_photon_energy_window"/>
+        <rdfs:comment>Only photons in a part of the emission spectrum are counted, for example one or more emission lines selected with a region of interest.</rdfs:comment>
     </owl:Class>
     
 
@@ -5118,11 +5217,11 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</r
     <rdf:Description>
         <foaf:name>Giannis Koumoutsos</foaf:name>
     </rdf:Description>
-    <rdf:Description rdf:nodeID="genid860">
-        <schema:affiliation rdf:nodeID="genid861"/>
+    <rdf:Description rdf:nodeID="genid881">
+        <schema:affiliation rdf:nodeID="genid882"/>
         <foaf:name>Wout De Nolf</foaf:name>
     </rdf:Description>
-    <rdf:Description rdf:nodeID="genid861">
+    <rdf:Description rdf:nodeID="genid882">
         <rdfs:seeAlso rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://ror.org/02550n020</rdfs:seeAlso>
         <foaf:homepage rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.esrf.fr</foaf:homepage>
         <foaf:name>ESRF</foaf:name>
@@ -5149,6 +5248,14 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</r
             <rdf:Description rdf:about="https://w3id.org/PaN/ESRFET#sample_input_property"/>
             <rdf:Description rdf:about="https://w3id.org/PaN/ESRFET#sample_type"/>
             <rdf:Description rdf:about="https://w3id.org/PaN/ESRFET#space_time"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://w3id.org/PaN/ESRFET#full_photon_energy_window"/>
+            <rdf:Description rdf:about="https://w3id.org/PaN/ESRFET#narrow_photon_energy_window"/>
+            <rdf:Description rdf:about="https://w3id.org/PaN/ESRFET#partial_photon_energy_window"/>
         </owl:members>
     </rdf:Description>
 </rdf:RDF>

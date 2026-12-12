@@ -989,6 +989,14 @@ xsd:date rdf:type rdfs:Datatype .
                                                       ]
                                                       [ rdf:type owl:Restriction ;
                                                         owl:onProperty :measures_interaction_result_property ;
+                                                        owl:someValuesFrom :high_detected_photon_energy_resolution
+                                                      ]
+                                                      [ rdf:type owl:Restriction ;
+                                                        owl:onProperty :measures_interaction_result_property ;
+                                                        owl:someValuesFrom :narrow_photon_energy_window
+                                                      ]
+                                                      [ rdf:type owl:Restriction ;
+                                                        owl:onProperty :measures_interaction_result_property ;
                                                         owl:someValuesFrom :photon_count
                                                       ]
                                                       [ rdf:type owl:Restriction ;
@@ -1602,6 +1610,10 @@ xsd:date rdf:type rdfs:Datatype .
                                                     ]
                                                     [ rdf:type owl:Restriction ;
                                                       owl:onProperty :measures_interaction_result_property ;
+                                                      owl:someValuesFrom :partial_photon_energy_window
+                                                    ]
+                                                    [ rdf:type owl:Restriction ;
+                                                      owl:onProperty :measures_interaction_result_property ;
                                                       owl:someValuesFrom :photon_count
                                                     ]
                                                     [ rdf:type owl:Restriction ;
@@ -1960,6 +1972,10 @@ The second definition is chosen for this technique.""" ;
                                                     [ rdf:type owl:Restriction ;
                                                       owl:onProperty :measures_as_a_function_of ;
                                                       owl:someValuesFrom :detection_as_a_function_of_incident_energy
+                                                    ]
+                                                    [ rdf:type owl:Restriction ;
+                                                      owl:onProperty :measures_interaction_result_property ;
+                                                      owl:someValuesFrom :full_photon_energy_window
                                                     ]
                                                     [ rdf:type owl:Restriction ;
                                                       owl:onProperty :measures_interaction_result_property ;
@@ -2361,7 +2377,30 @@ The second definition is chosen for this technique.""" ;
 
 ###  https://w3id.org/PaN/ESRFET#XES
 :XES rdf:type owl:Class ;
-     rdfs:subClassOf :experimental_technique ;
+     owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty :measures_interaction_result_property ;
+                                                  owl:someValuesFrom :high_detected_photon_energy_resolution
+                                                ]
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty :measures_interaction_result_property ;
+                                                  owl:someValuesFrom :photon_count
+                                                ]
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty :measures_interaction_result_property ;
+                                                  owl:someValuesFrom :photon_energy
+                                                ]
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty :measures_result_of_interaction ;
+                                                  owl:someValuesFrom :fluorescence
+                                                ]
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty :requires_sample_input ;
+                                                  owl:someValuesFrom :x-ray
+                                                ]
+                                              ) ;
+                           rdf:type owl:Class
+                         ] ;
      rdfs:comment "X-ray Emission Spectroscopy (XES) measures emitted X-ray photons from electronic transitions after X-ray excitation, revealing detailed information about the electronic structure and chemical state of elements. Unlike XRF, which identifies elemental composition through broad characteristic fluorescence lines, XES uses high energy resolution to resolve fine spectral features—such as valence-to-core transitions—providing deeper insight into the local chemical bonding and electronic environment." ;
      rdfs:label "XES" ;
      <http://www.w3.org/2004/02/skos/core#prefLabel> "X-ray Emission Spectroscopy" .
@@ -2948,6 +2987,12 @@ The second definition is chosen for this technique.""" ;
                             rdfs:comment "The interaction between the sample and sample input(s) leads to a cascade of events, the result being electrons which properties are being measured." .
 
 
+###  https://w3id.org/PaN/ESRFET#detected_photon_energy_window
+:detected_photon_energy_window rdf:type owl:Class ;
+                               rdfs:subClassOf :detected_photon_property ;
+                               rdfs:comment "Range of detected photon energies that is counted." .
+
+
 ###  https://w3id.org/PaN/ESRFET#detected_photon_property
 :detected_photon_property rdf:type owl:Class ;
                           rdfs:subClassOf :detected_cascade_of_events_property ;
@@ -3035,6 +3080,11 @@ The second definition is chosen for this technique.""" ;
 
 ###  https://w3id.org/PaN/ESRFET#experimental_technique
 :experimental_technique rdf:type owl:Class ;
+                        rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                          owl:onProperty :measures_interaction_result_property ;
+                                          owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                          owl:onClass :detected_photon_energy_window
+                                        ] ;
                         rdfs:comment "A specific method or procedure used to perform experiments and gather data to investigate scientific questions." ,
                                      """Every technique has a short description that tells what we measure and what you get out of it.
 
@@ -3086,6 +3136,12 @@ In addition, experimental techniques are semantically defined by
                                  "Measure sample characteristics in a 2D plane in space by why of detection." .
 
 
+###  https://w3id.org/PaN/ESRFET#full_photon_energy_window
+:full_photon_energy_window rdf:type owl:Class ;
+                           rdfs:subClassOf :detected_photon_energy_window ;
+                           rdfs:comment "All detected photons are counted, without selecting a specific emission line." .
+
+
 ###  https://w3id.org/PaN/ESRFET#grating
 :grating rdf:type owl:Class ;
          rdfs:subClassOf :primary_beam_modification ;
@@ -3107,6 +3163,12 @@ In addition, experimental techniques are semantically defined by
 Angular resolution: min(Δ2θ) = 0.001° to 0.005°
 
 Resolving power (Δ2θ/2θ)""" .
+
+
+###  https://w3id.org/PaN/ESRFET#high_detected_photon_energy_resolution
+:high_detected_photon_energy_resolution rdf:type owl:Class ;
+                                        rdfs:subClassOf :detection_resolution ;
+                                        rdfs:comment "The energy of the detected photons is resolved to the natural linewidth of an emission line or better (typically 1 eV or less). For example with a crystal analyzer, a dispersive crystal or a transition-edge sensor. This is not the energy bandwidth of the incident beam, and it does not select which photons are counted." .
 
 
 ###  https://w3id.org/PaN/ESRFET#high_precision_in_Q_space
@@ -3264,10 +3326,22 @@ Large structural features: supramolecular structures, particle sizes, and shapes
                                 rdfs:comment "Sample properties are measured with a resolution in space between 0.5 and 500 nanometer." .
 
 
+###  https://w3id.org/PaN/ESRFET#narrow_photon_energy_window
+:narrow_photon_energy_window rdf:type owl:Class ;
+                             rdfs:subClassOf :detected_photon_energy_window ;
+                             rdfs:comment "Only photons in a band at or below the core-hole lifetime broadening of one emission line are counted." .
+
+
 ###  https://w3id.org/PaN/ESRFET#near_edge
 :near_edge rdf:type owl:Class ;
            rdfs:subClassOf :detection_as_a_function_of_incident_energy ;
            rdfs:comment "Incident energy is scanned of a range <200 eV" .
+
+
+###  https://w3id.org/PaN/ESRFET#partial_photon_energy_window
+:partial_photon_energy_window rdf:type owl:Class ;
+                              rdfs:subClassOf :detected_photon_energy_window ;
+                              rdfs:comment "Only photons in a part of the emission spectrum are counted, for example one or more emission lines selected with a region of interest." .
 
 
 ###  https://w3id.org/PaN/ESRFET#photo_electrons
@@ -3707,10 +3781,10 @@ Ultra Large structural features: large aggregates, clusters, and larger pores"""
 [ <http://xmlns.com/foaf/0.1/name> "Giannis Koumoutsos"
 ] .
 
-_:genid860 <http://schema.org/affiliation> _:genid861 ;
+_:genid881 <http://schema.org/affiliation> _:genid882 ;
             <http://xmlns.com/foaf/0.1/name> "Wout De Nolf" .
 
-_:genid861 rdfs:seeAlso "https://ror.org/02550n020"^^xsd:anyURI ;
+_:genid882 rdfs:seeAlso "https://ror.org/02550n020"^^xsd:anyURI ;
             <http://xmlns.com/foaf/0.1/homepage> "http://www.esrf.fr"^^xsd:anyURI ;
             <http://xmlns.com/foaf/0.1/name> "ESRF" .
 
@@ -3728,6 +3802,14 @@ _:genid861 rdfs:seeAlso "https://ror.org/02550n020"^^xsd:anyURI ;
                  :space_time
                )
  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :full_photon_energy_window
+                :narrow_photon_energy_window
+                :partial_photon_energy_window
+              )
+] .
 
 
 ###  Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/
