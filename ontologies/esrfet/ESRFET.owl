@@ -792,6 +792,9 @@
         <Class IRI="#technique_property"/>
     </Declaration>
     <Declaration>
+        <Class IRI="#tender_x-ray"/>
+    </Declaration>
+    <Declaration>
         <Class IRI="#tomography"/>
     </Declaration>
     <Declaration>
@@ -3492,6 +3495,10 @@
     <SubClassOf>
         <Class IRI="#strip_detector"/>
         <Class IRI="#detector_type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#tender_x-ray"/>
+        <Class IRI="#named_photon_energy_ranges"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#tomography"/>
@@ -7083,6 +7090,16 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#technique_property</IRI>
         <Literal>technique property</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#tender_x-ray</IRI>
+        <Literal>X-ray photons with energies of approximately 2 keV to 5 keV, between soft and hard X-rays. The boundaries differ between facilities.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#tender_x-ray</IRI>
+        <Literal>tender X-ray</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
