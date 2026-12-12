@@ -5969,11 +5969,7 @@ In addition, experimental techniques are semantically defined by
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#high_angular_resolution</IRI>
-        <Literal>For example min(ΔQ) = 1e-4 Å-1 to 5e-4 Å-1
-
-Angular resolution: min(Δ2θ) = 0.001° to 0.005°
-
-Resolving power (Δ2θ/2θ)</Literal>
+        <Literal>Relative angular resolution (Δ2θ/2θ) &lt;= 5e-4. The angle is the scattering angle with respect to the primary beam.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -5988,7 +5984,11 @@ Resolving power (Δ2θ/2θ)</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#high_precision_in_Q_space</IRI>
-        <Literal>Relative angular resolution (Δ2θ/2θ) &lt;= 5e-4. The angle is the scattering angle with respect to the primary beam.</Literal>
+        <Literal>For example min(ΔQ) = 1e-4 Å-1 to 5e-4 Å-1
+
+Angular resolution: min(Δ2θ) = 0.001° to 0.005°
+
+Resolving power (Δ2θ/2θ)</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
