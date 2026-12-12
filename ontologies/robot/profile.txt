@@ -18,4 +18,5 @@ ERROR	multiple_labels
 ERROR	file:./queries/duplicate_pref_label.rq
 ERROR	file:./queries/missing_comment.rq
 ERROR	file:./queries/missing_ontology_description.rq
+ERROR	file:./queries/placeholder_annotation.rq
 WARN	file:./queries/missing_pref_label.rq
