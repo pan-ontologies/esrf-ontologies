@@ -6092,7 +6092,7 @@ In addition, experimental techniques are semantically defined by
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#extreme_high_vacuum</IRI>
-        <Literal>extreme high vacuum</Literal>
+        <Literal>extreme-high vacuum</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
@@ -6997,7 +6997,7 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#ultra_cryogenic_temperature</IRI>
-        <Literal>ultra cryogenic temperature</Literal>
+        <Literal>ultra-cryogenic temperature</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -7012,7 +7012,7 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#ultra_extreme_temperature</IRI>
-        <Literal>ultra extreme temperature</Literal>
+        <Literal>ultra-extreme temperature</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -7046,7 +7046,7 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</L
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#ultra_large_length_scales</IRI>
-        <Literal>ultra large length scales</Literal>
+        <Literal>ultra-large length scales</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
