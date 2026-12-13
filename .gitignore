@@ -26,5 +26,5 @@ ESRFET.properties
 
 .esrf-ontologies/
 
-# Downloaded reference data: not redistributed (license), see dev_notes/*/README.md
-/dev_notes/*/generated/
+# Downloaded reference data: not redistributed (license), see reference_data/*/README.md
+/reference_data/*/generated/
