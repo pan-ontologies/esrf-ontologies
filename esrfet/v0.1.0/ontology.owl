@@ -195,6 +195,7 @@
         <rdfs:comment>Example: XAS measures as function of incident X-ray photon energy
                 X-ray absorption tomography measures as function of sample orientation
                 Scanning Micro X-ray fluorescence measures as function of sample translation</rdfs:comment>
+        <rdfs:label>measures as a function of</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -206,6 +207,7 @@
         <rdfs:domain rdf:resource="https://w3id.org/PaN/ESRFET#experimental_technique"/>
         <rdfs:range rdf:resource="https://w3id.org/PaN/ESRFET#detected_cascade_of_events_property"/>
         <rdfs:comment>Example: XRF measures photon energy</rdfs:comment>
+        <rdfs:label>measures interaction result property</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -217,6 +219,7 @@
         <rdfs:domain rdf:resource="https://w3id.org/PaN/ESRFET#experimental_technique"/>
         <rdfs:range rdf:resource="https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected"/>
         <rdfs:comment>Example: XRF measures fluorscence</rdfs:comment>
+        <rdfs:label>measures result of interaction</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -227,6 +230,7 @@
     <owl:ObjectProperty rdf:about="https://w3id.org/PaN/ESRFET#measures_transmission_with_detector_type">
         <rdfs:domain rdf:resource="https://w3id.org/PaN/ESRFET#transmission"/>
         <rdfs:range rdf:resource="https://w3id.org/PaN/ESRFET#detector_type"/>
+        <rdfs:label>measures transmission with detector type</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -237,6 +241,7 @@
     <owl:ObjectProperty rdf:about="https://w3id.org/PaN/ESRFET#measures_with_a_detector_type">
         <rdfs:domain rdf:resource="https://w3id.org/PaN/ESRFET#experimental_technique"/>
         <rdfs:range rdf:resource="https://w3id.org/PaN/ESRFET#detector_type"/>
+        <rdfs:label>measures with a detector type</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -248,6 +253,7 @@
         <rdfs:domain rdf:resource="https://w3id.org/PaN/ESRFET#experimental_technique"/>
         <rdfs:range rdf:resource="https://w3id.org/PaN/ESRFET#sample_input"/>
         <rdfs:comment>Example: Soft X-ray Absorption Spectroscopy uses soft X-ray as sample input</rdfs:comment>
+        <rdfs:label>requires sample input</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -258,6 +264,7 @@
     <owl:ObjectProperty rdf:about="https://w3id.org/PaN/ESRFET#requires_sample_input_property">
         <rdfs:domain rdf:resource="https://w3id.org/PaN/ESRFET#experimental_technique"/>
         <rdfs:range rdf:resource="https://w3id.org/PaN/ESRFET#sample_input_property"/>
+        <rdfs:label>requires sample input property</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -274,6 +281,7 @@
                 Another way of looking at it:
                 diffraction (cascade of events being detected) requires &apos;any of&apos; single crystal, powder, fiber
                 X-ray powder diffraction (technique) requires &apos;exactly&apos; powder</rdfs:comment>
+        <rdfs:label>requires sample type</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -522,6 +530,7 @@
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#DAC">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_input"/>
         <rdfs:comment>Diamond Anvil Cell to apply pressure on the sample</rdfs:comment>
+        <rdfs:label>diamond anvil cell</rdfs:label>
     </owl:Class>
     
 
@@ -2801,6 +2810,7 @@ The second definition is chosen for this technique.</rdfs:comment>
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#UV">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#named_photon_energy_ranges"/>
+        <rdfs:label>ultraviolet</rdfs:label>
     </owl:Class>
     
 
@@ -3806,6 +3816,7 @@ The second definition is chosen for this technique.</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#absorption">
         <owl:equivalentClass rdf:resource="https://w3id.org/PaN/ESRFET#atomic_core_excitation"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected"/>
+        <rdfs:label>absorption</rdfs:label>
     </owl:Class>
     
 
@@ -3817,6 +3828,7 @@ The second definition is chosen for this technique.</rdfs:comment>
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_temperature"/>
         <rdfs:comment>Reference: 20–25 °C</rdfs:comment>
         <rdfs:comment>~300 K</rdfs:comment>
+        <rdfs:label>ambient temperature</rdfs:label>
     </owl:Class>
     
 
@@ -3827,6 +3839,7 @@ The second definition is chosen for this technique.</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#analyzer_crystal">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detector_type"/>
         <rdfs:comment>Detect photons with an analyzer crystal set at the Bragg diffraction condition which reduces the angular and energy spread of the photons before they reach the detector.</rdfs:comment>
+        <rdfs:label>analyzer crystal</rdfs:label>
     </owl:Class>
     
 
@@ -3837,6 +3850,7 @@ The second definition is chosen for this technique.</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#area_detector">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detector_type"/>
         <rdfs:comment>Detector that distinguishes the position of the waves (photons or particles) in a 2D plane in space by using an array of pixels which measure the waves independently.</rdfs:comment>
+        <rdfs:label>area detector</rdfs:label>
     </owl:Class>
     
 
@@ -3847,6 +3861,7 @@ The second definition is chosen for this technique.</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#atmospheric_pressure">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_pressure"/>
         <rdfs:comment>~1 × 10⁵ Pa (101 325 Pa)</rdfs:comment>
+        <rdfs:label>atmospheric pressure</rdfs:label>
     </owl:Class>
     
 
@@ -3857,6 +3872,7 @@ The second definition is chosen for this technique.</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#atomic_core_excitation">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected"/>
         <rdfs:comment>Detecting any of the results after atomic core excitation (fluorescence, photo-electrons or auger-electrons)</rdfs:comment>
+        <rdfs:label>atomic core excitation</rdfs:label>
     </owl:Class>
     
 
@@ -3867,6 +3883,7 @@ The second definition is chosen for this technique.</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#auger_electrons">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected"/>
         <rdfs:comment>Detecting one result after atomic core excitation (auger electrons)</rdfs:comment>
+        <rdfs:label>Auger electrons</rdfs:label>
     </owl:Class>
     
 
@@ -3877,6 +3894,7 @@ The second definition is chosen for this technique.</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#biological_sample">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_type"/>
         <rdfs:comment>Any material taken from a living organism or made of biological molecules, such as cells, tissues, membranes, proteins, nucleic acid, DNA, or viruses</rdfs:comment>
+        <rdfs:label>biological sample</rdfs:label>
     </owl:Class>
     
 
@@ -3887,6 +3905,7 @@ The second definition is chosen for this technique.</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#technique_property"/>
         <rdfs:comment>The interaction between the sample and sample input(s) leads to a cascade of events, the result of which is being detected.</rdfs:comment>
+        <rdfs:label>cascade of events being detected</rdfs:label>
     </owl:Class>
     
 
@@ -3897,6 +3916,7 @@ The second definition is chosen for this technique.</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#charged_particles">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_input"/>
         <rdfs:comment>For example protons or helium ions</rdfs:comment>
+        <rdfs:label>charged particles</rdfs:label>
     </owl:Class>
     
 
@@ -3907,6 +3927,7 @@ The second definition is chosen for this technique.</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#chemical_solution">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_type"/>
         <rdfs:comment>A homogeneous mixture of solutes dissolved in a solvent.</rdfs:comment>
+        <rdfs:label>chemical solution</rdfs:label>
     </owl:Class>
     
 
@@ -3918,6 +3939,7 @@ The second definition is chosen for this technique.</rdfs:comment>
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_temperature"/>
         <rdfs:comment>1 - 77 K</rdfs:comment>
         <rdfs:comment>Liquid He (4.2 K), superconductivity, quantum devices</rdfs:comment>
+        <rdfs:label>cryogenic temperature</rdfs:label>
     </owl:Class>
     
 
@@ -3928,6 +3950,7 @@ The second definition is chosen for this technique.</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#detected_cascade_of_events_property">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#technique_property"/>
         <rdfs:comment>The interaction between the sample and sample input(s) leads to a cascade of events, the result has properties which are being detected.</rdfs:comment>
+        <rdfs:label>detected cascade of events property</rdfs:label>
     </owl:Class>
     
 
@@ -3938,6 +3961,7 @@ The second definition is chosen for this technique.</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#detected_electron_property">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detected_cascade_of_events_property"/>
         <rdfs:comment>The interaction between the sample and sample input(s) leads to a cascade of events, the result being electrons which properties are being measured.</rdfs:comment>
+        <rdfs:label>detected electron property</rdfs:label>
     </owl:Class>
     
 
@@ -3948,6 +3972,7 @@ The second definition is chosen for this technique.</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#detected_photon_energy_window">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detected_photon_property"/>
         <rdfs:comment>Range of detected photon energies that is counted.</rdfs:comment>
+        <rdfs:label>detected photon energy window</rdfs:label>
     </owl:Class>
     
 
@@ -3958,6 +3983,7 @@ The second definition is chosen for this technique.</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#detected_photon_property">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detected_cascade_of_events_property"/>
         <rdfs:comment>The interaction between the sample and sample input(s) leads to a cascade of events, the result being photons which properties are being measured.</rdfs:comment>
+        <rdfs:label>detected photon property</rdfs:label>
     </owl:Class>
     
 
@@ -3968,6 +3994,7 @@ The second definition is chosen for this technique.</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#space_time"/>
         <rdfs:comment>Detect as a function of the incident photon or particle energy</rdfs:comment>
+        <rdfs:label>detection as a function of incident energy</rdfs:label>
     </owl:Class>
     
 
@@ -3977,6 +4004,7 @@ The second definition is chosen for this technique.</rdfs:comment>
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_incident_energies">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy"/>
+        <rdfs:label>detection as a function of limited number of incident energies</rdfs:label>
     </owl:Class>
     
 
@@ -3986,6 +4014,7 @@ The second definition is chosen for this technique.</rdfs:comment>
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_sample_to_detector_distance">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detection_as_a_function_of_sample_to_detector_distance"/>
+        <rdfs:label>detection as a function of limited number of sample-to-detector distance</rdfs:label>
     </owl:Class>
     
 
@@ -3995,6 +4024,7 @@ The second definition is chosen for this technique.</rdfs:comment>
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#detection_as_a_function_of_sample_to_detector_distance">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#space_time"/>
+        <rdfs:label>detection as a function of sample-to-detector distance</rdfs:label>
     </owl:Class>
     
 
@@ -4005,6 +4035,7 @@ The second definition is chosen for this technique.</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#detection_as_a_function_of_time">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#space_time"/>
         <rdfs:comment>Used to describe techniques that involve time-resolved measurements</rdfs:comment>
+        <rdfs:label>detection as a function of time</rdfs:label>
     </owl:Class>
     
 
@@ -4015,6 +4046,7 @@ The second definition is chosen for this technique.</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#detection_resolution">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detected_cascade_of_events_property"/>
         <rdfs:comment>The interaction between the sample and sample input(s) leads to a cascade of events, the resolution of the certain result properties are measured.</rdfs:comment>
+        <rdfs:label>detection resolution</rdfs:label>
     </owl:Class>
     
 
@@ -4025,6 +4057,7 @@ The second definition is chosen for this technique.</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#detector_type">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#technique_property"/>
         <rdfs:comment>The interaction between the sample and sample input(s) leads to a cascade of events, the result has properties which are being detected with a detector that has certain characteristics.</rdfs:comment>
+        <rdfs:label>detector type</rdfs:label>
     </owl:Class>
     
 
@@ -4035,6 +4068,7 @@ The second definition is chosen for this technique.</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#diffraction">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected"/>
         <rdfs:comment>Detecting interference of elastically scattering photons or particles</rdfs:comment>
+        <rdfs:label>diffraction</rdfs:label>
     </owl:Class>
     
 
@@ -4044,6 +4078,7 @@ The second definition is chosen for this technique.</rdfs:comment>
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#diffraction"/>
+        <rdfs:label>diffraction of elastic scattering</rdfs:label>
     </owl:Class>
     
 
@@ -4054,6 +4089,7 @@ The second definition is chosen for this technique.</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#diffusion">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected"/>
         <rdfs:comment>Also referred to as &quot;dark-field&quot;.</rdfs:comment>
+        <rdfs:label>diffusion</rdfs:label>
     </owl:Class>
     
 
@@ -4064,6 +4100,7 @@ The second definition is chosen for this technique.</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#disperse_incident_energy_in_space">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_input_property"/>
         <rdfs:comment>Disperse incident wave photons in space with a polychromator (e.g. elliptically curved crystal in Bragg or Laue geometry).</rdfs:comment>
+        <rdfs:label>disperse incident energy in space</rdfs:label>
     </owl:Class>
     
 
@@ -4074,6 +4111,7 @@ The second definition is chosen for this technique.</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#electron_count">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detected_electron_property"/>
         <rdfs:comment>The total number of electrons emitted from a sample or detected by a sensor during a measurement interval.</rdfs:comment>
+        <rdfs:label>electron count</rdfs:label>
     </owl:Class>
     
 
@@ -4083,6 +4121,7 @@ The second definition is chosen for this technique.</rdfs:comment>
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#electrons">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_input"/>
+        <rdfs:label>electrons</rdfs:label>
     </owl:Class>
     
 
@@ -4093,6 +4132,7 @@ The second definition is chosen for this technique.</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#energy_dispersive_detector">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detector_type"/>
         <rdfs:comment>Detector that distinguishes the energy of the waves (photons or particles) it measures with a semiconductor material which seperates energies based on the electrical current they generate in the semiconductor material.</rdfs:comment>
+        <rdfs:label>energy-dispersive detector</rdfs:label>
     </owl:Class>
     
 
@@ -4115,6 +4155,7 @@ In addition, experimental techniques are semantically defined by
 - *what* a technique measures
 - *what* inputs it requires
 - *how* the measurement</rdfs:comment>
+        <rdfs:label>experimental technique</rdfs:label>
     </owl:Class>
     
 
@@ -4125,6 +4166,7 @@ In addition, experimental techniques are semantically defined by
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#extended">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy"/>
         <rdfs:comment>Incident energy is scanned over a range &gt; 200 eV</rdfs:comment>
+        <rdfs:label>extended</rdfs:label>
     </owl:Class>
     
 
@@ -4136,6 +4178,7 @@ In addition, experimental techniques are semantically defined by
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_pressure"/>
         <rdfs:comment>&lt; 1 × 10⁻¹⁰ Pa</rdfs:comment>
         <rdfs:comment>Used in fundamental physics, surface science</rdfs:comment>
+        <rdfs:label>extreme-high vacuum</rdfs:label>
         <skos:altLabel>XHV</skos:altLabel>
     </owl:Class>
     
@@ -4148,6 +4191,7 @@ In addition, experimental techniques are semantically defined by
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_pressure"/>
         <rdfs:comment>&gt; 1 × 10¹¹ Pa</rdfs:comment>
         <rdfs:comment>Planetary interiors, shock compression studies</rdfs:comment>
+        <rdfs:label>extreme pressure</rdfs:label>
         <skos:altLabel>EP</skos:altLabel>
     </owl:Class>
     
@@ -4160,6 +4204,7 @@ In addition, experimental techniques are semantically defined by
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_temperature"/>
         <rdfs:comment>5,000 – 10⁷ K</rdfs:comment>
         <rdfs:comment>Fusion plasmas, stellar photospheres, inertial confinement</rdfs:comment>
+        <rdfs:label>extreme temperature</rdfs:label>
     </owl:Class>
     
 
@@ -4170,6 +4215,7 @@ In addition, experimental techniques are semantically defined by
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#fluorescence">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected"/>
         <rdfs:comment>Detecting one result after atomic core excitation (fluorescence)</rdfs:comment>
+        <rdfs:label>fluorescence</rdfs:label>
     </owl:Class>
     
 
@@ -4181,6 +4227,7 @@ In addition, experimental techniques are semantically defined by
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#imaging"/>
         <rdfs:comment>Image of the sample in a single measurement (no motion of beam, sample or detector)</rdfs:comment>
         <rdfs:comment>Measure sample characteristics in a 2D plane in space by why of detection.</rdfs:comment>
+        <rdfs:label>full-field imaging</rdfs:label>
     </owl:Class>
     
 
@@ -4191,6 +4238,7 @@ In addition, experimental techniques are semantically defined by
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#full_photon_energy_window">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detected_photon_energy_window"/>
         <rdfs:comment>All detected photons are counted, without selecting a specific emission line.</rdfs:comment>
+        <rdfs:label>full photon energy window</rdfs:label>
     </owl:Class>
     
 
@@ -4201,6 +4249,7 @@ In addition, experimental techniques are semantically defined by
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#grating">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#primary_beam_modification"/>
         <rdfs:comment>X-ray beam goes through an absorbing periodic structured material.</rdfs:comment>
+        <rdfs:label>grating</rdfs:label>
     </owl:Class>
     
 
@@ -4210,6 +4259,7 @@ In addition, experimental techniques are semantically defined by
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#hard_x-ray">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#named_photon_energy_ranges"/>
+        <rdfs:label>hard X-ray</rdfs:label>
     </owl:Class>
     
 
@@ -4221,6 +4271,7 @@ In addition, experimental techniques are semantically defined by
         <owl:equivalentClass rdf:resource="https://w3id.org/PaN/ESRFET#high_precision_in_Q_space"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detection_resolution"/>
         <rdfs:comment>Relative angular resolution (Δ2θ/2θ) &lt;= 5e-4. The angle is the scattering angle with respect to the primary beam.</rdfs:comment>
+        <rdfs:label>high angular resolution</rdfs:label>
     </owl:Class>
     
 
@@ -4231,6 +4282,7 @@ In addition, experimental techniques are semantically defined by
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#high_detected_photon_energy_resolution">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detection_resolution"/>
         <rdfs:comment>The energy of the detected photons is resolved to the natural linewidth of an emission line or better (typically 1 eV or less). For example with a crystal analyzer, a dispersive crystal or a transition-edge sensor. This is not the energy bandwidth of the incident beam, and it does not select which photons are counted.</rdfs:comment>
+        <rdfs:label>high detected photon energy resolution</rdfs:label>
     </owl:Class>
     
 
@@ -4259,6 +4311,7 @@ Resolving power (Δ2θ/2θ)</rdfs:comment>
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_pressure"/>
         <rdfs:comment>1 × 10⁷ – 1 × 10⁹ Pa</rdfs:comment>
         <rdfs:comment>geophysics, diamond anvil cells</rdfs:comment>
+        <rdfs:label>high pressure</rdfs:label>
         <skos:altLabel>HP</skos:altLabel>
     </owl:Class>
     
@@ -4271,6 +4324,7 @@ Resolving power (Δ2θ/2θ)</rdfs:comment>
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_temperature"/>
         <rdfs:comment>1,000 – 2,000 K</rdfs:comment>
         <rdfs:comment>Metallurgy, refractory studies</rdfs:comment>
+        <rdfs:label>high temperature</rdfs:label>
     </owl:Class>
     
 
@@ -4282,6 +4336,7 @@ Resolving power (Δ2θ/2θ)</rdfs:comment>
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_pressure"/>
         <rdfs:comment>1 × 10⁻⁷ – 1 × 10⁻³ Pa</rdfs:comment>
         <rdfs:comment>Thin film deposition, mass spectrometry</rdfs:comment>
+        <rdfs:label>high vacuum</rdfs:label>
         <skos:altLabel>HV</skos:altLabel>
     </owl:Class>
     
@@ -4292,6 +4347,7 @@ Resolving power (Δ2θ/2θ)</rdfs:comment>
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#horizontal_linear_polarization">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#polarization"/>
+        <rdfs:label>horizontal linear polarization</rdfs:label>
     </owl:Class>
     
 
@@ -4301,6 +4357,7 @@ Resolving power (Δ2θ/2θ)</rdfs:comment>
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#imaging">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#space_time"/>
+        <rdfs:label>imaging</rdfs:label>
     </owl:Class>
     
 
@@ -4311,6 +4368,7 @@ Resolving power (Δ2θ/2θ)</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#individual_specimen">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#space_time"/>
         <rdfs:comment>A method of data collection where measuring one sample providse enough data that can be analyzed. You don&apos;t necessarily need many. Although might still do it for static purposes (e.g. measuring several lungs).</rdfs:comment>
+        <rdfs:label>individual specimen</rdfs:label>
     </owl:Class>
     
 
@@ -4320,6 +4378,7 @@ Resolving power (Δ2θ/2θ)</rdfs:comment>
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#infrared">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#named_photon_energy_ranges"/>
+        <rdfs:label>infrared</rdfs:label>
     </owl:Class>
     
 
@@ -4330,6 +4389,7 @@ Resolving power (Δ2θ/2θ)</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#laminography">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#tomography"/>
         <rdfs:comment>Many images of the sample under different orientations from which a 3D volume can be reconstructed. The rotation axis is titled with respect to the primary beam.</rdfs:comment>
+        <rdfs:label>laminography</rdfs:label>
     </owl:Class>
     
 
@@ -4344,6 +4404,7 @@ Resolving power (Δ2θ/2θ)</rdfs:comment>
 Q-Range (Å−1) = 0.01 – 0.1
 
 Large structural features: supramolecular structures, particle sizes, and shapes</rdfs:comment>
+        <rdfs:label>large length scales</rdfs:label>
     </owl:Class>
     
 
@@ -4353,6 +4414,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#laser">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_input"/>
+        <rdfs:label>laser</rdfs:label>
     </owl:Class>
     
 
@@ -4362,6 +4424,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#left_circular_polarization">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#polarization"/>
+        <rdfs:label>left circular polarization</rdfs:label>
     </owl:Class>
     
 
@@ -4373,6 +4436,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_pressure"/>
         <rdfs:comment>1 × 10⁵ – 1 × 10⁷ Pa</rdfs:comment>
         <rdfs:comment>autoclaves, compressed gases</rdfs:comment>
+        <rdfs:label>low overpressure</rdfs:label>
         <skos:altLabel>LOP</skos:altLabel>
     </owl:Class>
     
@@ -4385,6 +4449,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_temperature"/>
         <rdfs:comment>77 – 300 K</rdfs:comment>
         <rdfs:comment>Liquid N₂ (77 K) up to room temperature (~293 K)</rdfs:comment>
+        <rdfs:label>low temperature</rdfs:label>
     </owl:Class>
     
 
@@ -4396,6 +4461,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_pressure"/>
         <rdfs:comment>100 – 1 × 10⁵ Pa</rdfs:comment>
         <rdfs:comment>Industrial vacuum, rough pumping</rdfs:comment>
+        <rdfs:label>low vacuum</rdfs:label>
         <skos:altLabel>LV</skos:altLabel>
     </owl:Class>
     
@@ -4407,6 +4473,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#macro_sample_spatial_resolution">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_spatial_resolution"/>
         <rdfs:comment>Sample properties are measured with a resolution in space greater than 100 micron.</rdfs:comment>
+        <rdfs:label>macro sample spatial resolution</rdfs:label>
     </owl:Class>
     
 
@@ -4416,6 +4483,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#magnetic_field">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_input"/>
+        <rdfs:label>magnetic field</rdfs:label>
     </owl:Class>
     
 
@@ -4427,6 +4495,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_pressure"/>
         <rdfs:comment>1 × 10⁻³ – 100 Pa</rdfs:comment>
         <rdfs:comment>Vacuum furnaces, low-pressure plasma</rdfs:comment>
+        <rdfs:label>medium vacuum</rdfs:label>
         <skos:altLabel>MV</skos:altLabel>
     </owl:Class>
     
@@ -4438,6 +4507,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#micro_sample_spatial_resolution">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_spatial_resolution"/>
         <rdfs:comment>Sample properties are measured with a resolution in space between 0.5 and 500 micron.</rdfs:comment>
+        <rdfs:label>micro sample spatial resolution</rdfs:label>
     </owl:Class>
     
 
@@ -4449,6 +4519,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_temperature"/>
         <rdfs:comment>300 – 1,000 K</rdfs:comment>
         <rdfs:comment>Industrial heating, some combustion</rdfs:comment>
+        <rdfs:label>moderately high temperature</rdfs:label>
     </owl:Class>
     
 
@@ -4459,6 +4530,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#monochromatic_beam">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#photon_energy_bandwidth"/>
         <rdfs:comment>Photon energy bandwidth is smaller than ???</rdfs:comment>
+        <rdfs:label>monochromatic beam</rdfs:label>
     </owl:Class>
     
 
@@ -4469,6 +4541,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#multi_sample_spatial_resolution">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_spatial_resolution"/>
         <rdfs:comment>Detect at different resolutions.</rdfs:comment>
+        <rdfs:label>multi sample spatial resolution</rdfs:label>
     </owl:Class>
     
 
@@ -4478,6 +4551,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#named_photon_energy_ranges">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_input"/>
+        <rdfs:label>named photon energy ranges</rdfs:label>
     </owl:Class>
     
 
@@ -4488,6 +4562,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#nano_sample_spatial_resolution">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_spatial_resolution"/>
         <rdfs:comment>Sample properties are measured with a resolution in space between 0.5 and 500 nanometer.</rdfs:comment>
+        <rdfs:label>nano sample spatial resolution</rdfs:label>
     </owl:Class>
     
 
@@ -4498,6 +4573,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#narrow_photon_energy_window">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detected_photon_energy_window"/>
         <rdfs:comment>Only photons in a band at or below the core-hole lifetime broadening of one emission line are counted.</rdfs:comment>
+        <rdfs:label>narrow photon energy window</rdfs:label>
     </owl:Class>
     
 
@@ -4508,6 +4584,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#near_edge">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy"/>
         <rdfs:comment>Incident energy is scanned of a range &lt;200 eV</rdfs:comment>
+        <rdfs:label>near edge</rdfs:label>
     </owl:Class>
     
 
@@ -4518,6 +4595,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#partial_photon_energy_window">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detected_photon_energy_window"/>
         <rdfs:comment>Only photons in a part of the emission spectrum are counted, for example one or more emission lines selected with a region of interest.</rdfs:comment>
+        <rdfs:label>partial photon energy window</rdfs:label>
     </owl:Class>
     
 
@@ -4528,6 +4606,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#photo_electrons">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected"/>
         <rdfs:comment>Detecting one result after atomic core excitation (photo electrons)</rdfs:comment>
+        <rdfs:label>photoelectrons</rdfs:label>
     </owl:Class>
     
 
@@ -4537,6 +4616,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#photon_count">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detected_photon_property"/>
+        <rdfs:label>photon count</rdfs:label>
     </owl:Class>
     
 
@@ -4547,6 +4627,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#photon_direction_with_respect_to_primary_beam">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detected_photon_property"/>
         <rdfs:comment>Not sure we need this. This was XRPD (angular dispersive) vs. ED-XRPD (energy dispersive).</rdfs:comment>
+        <rdfs:label>photon direction with respect to primary beam</rdfs:label>
     </owl:Class>
     
 
@@ -4557,6 +4638,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#photon_energy">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detected_photon_property"/>
         <rdfs:comment>Counting photons and their energy by semiconductors</rdfs:comment>
+        <rdfs:label>photon energy</rdfs:label>
     </owl:Class>
     
 
@@ -4566,6 +4648,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#photon_energy_bandwidth">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_input"/>
+        <rdfs:label>photon energy bandwidth</rdfs:label>
     </owl:Class>
     
 
@@ -4576,6 +4659,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#pink_beam">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#photon_energy_bandwidth"/>
         <rdfs:comment>Photon energy bandwidth is between ???</rdfs:comment>
+        <rdfs:label>pink beam</rdfs:label>
     </owl:Class>
     
 
@@ -4586,6 +4670,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#point_detector">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detector_type"/>
         <rdfs:comment>Detector that cannot distinguish the position of the waves (photons or particles) in space.</rdfs:comment>
+        <rdfs:label>point detector</rdfs:label>
     </owl:Class>
     
 
@@ -4595,6 +4680,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#polarization">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detected_photon_property"/>
+        <rdfs:label>polarization</rdfs:label>
     </owl:Class>
     
 
@@ -4605,6 +4691,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#polycrystalline_sample">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_type"/>
         <rdfs:comment>A polycrystalline material is composed of many small single crystals (grains) with different orientations joined together.</rdfs:comment>
+        <rdfs:label>polycrystalline sample</rdfs:label>
     </owl:Class>
     
 
@@ -4615,6 +4702,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#powder_sample">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_type"/>
         <rdfs:comment>A powder is a collection of tiny, separate crystalline particles with random orientations.</rdfs:comment>
+        <rdfs:label>powder sample</rdfs:label>
     </owl:Class>
     
 
@@ -4624,6 +4712,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#primary_beam_modification">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_input_property"/>
+        <rdfs:label>primary beam modification</rdfs:label>
     </owl:Class>
     
 
@@ -4634,6 +4723,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#ramp_compression">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_compression"/>
         <rdfs:comment>Lower strain rates (~10^3 to 10^6 s⁻¹)</rdfs:comment>
+        <rdfs:label>ramp compression</rdfs:label>
     </owl:Class>
     
 
@@ -4644,6 +4734,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#reflection">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected"/>
         <rdfs:comment>Detect waves (photons or particles) which are reflected of the interface between two media.</rdfs:comment>
+        <rdfs:label>reflection</rdfs:label>
         <skos:altLabel>total reflection</skos:altLabel>
     </owl:Class>
     
@@ -4655,6 +4746,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#refraction">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected"/>
         <rdfs:comment>Detect waves (photons or particles) which are redirected as a result of passing from one medium to another.</rdfs:comment>
+        <rdfs:label>refraction</rdfs:label>
     </owl:Class>
     
 
@@ -4664,6 +4756,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#right_circular_polarization">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#polarization"/>
+        <rdfs:label>right circular polarization</rdfs:label>
     </owl:Class>
     
 
@@ -4673,6 +4766,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#sample_compression">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#space_time"/>
+        <rdfs:label>sample compression</rdfs:label>
     </owl:Class>
     
 
@@ -4683,6 +4777,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#sample_incident_angle">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_input_property"/>
         <rdfs:comment>The angle between the incident wave (photons or particles) and the sample surface.</rdfs:comment>
+        <rdfs:label>sample incident angle</rdfs:label>
     </owl:Class>
     
 
@@ -4693,6 +4788,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#sample_incident_angle_smaller_than_critical_angle">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_incident_angle"/>
         <rdfs:comment>The angle between the incident wave (photons or particles) and the sample surface is below the critical angle for reflection.</rdfs:comment>
+        <rdfs:label>sample incident angle smaller than critical angle</rdfs:label>
     </owl:Class>
     
 
@@ -4703,6 +4799,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#sample_input">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#technique_property"/>
         <rdfs:comment>Everything that influences the sample during an experiment.</rdfs:comment>
+        <rdfs:label>sample input</rdfs:label>
     </owl:Class>
     
 
@@ -4713,6 +4810,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#sample_input_property">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#technique_property"/>
         <rdfs:comment>Properties of everything that influences the sample during an experiment.</rdfs:comment>
+        <rdfs:label>sample input property</rdfs:label>
     </owl:Class>
     
 
@@ -4722,6 +4820,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#sample_pressure">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_input_property"/>
+        <rdfs:label>sample pressure</rdfs:label>
     </owl:Class>
     
 
@@ -4732,6 +4831,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#sample_spatial_resolution">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#space_time"/>
         <rdfs:comment>Sample properties are measured with a resolution in space.</rdfs:comment>
+        <rdfs:label>sample spatial resolution</rdfs:label>
     </owl:Class>
     
 
@@ -4749,6 +4849,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
 &quot;detection&quot;
 
 and remove this class</rdfs:comment>
+        <rdfs:label>sample spatial resolution achieved on detection</rdfs:label>
     </owl:Class>
     
 
@@ -4759,6 +4860,7 @@ and remove this class</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#sample_spatial_resolution_achieved_on_input">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_spatial_resolution"/>
         <rdfs:comment>Sample properties are measured with a resolution in space determined by the sample input.</rdfs:comment>
+        <rdfs:label>sample spatial resolution achieved on input</rdfs:label>
     </owl:Class>
     
 
@@ -4768,6 +4870,7 @@ and remove this class</rdfs:comment>
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#sample_temperature">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_input_property"/>
+        <rdfs:label>sample temperature</rdfs:label>
     </owl:Class>
     
 
@@ -4778,6 +4881,7 @@ and remove this class</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#sample_type">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#technique_property"/>
         <rdfs:comment>Charateristics of the sample being investigated.</rdfs:comment>
+        <rdfs:label>sample type</rdfs:label>
     </owl:Class>
     
 
@@ -4789,6 +4893,7 @@ and remove this class</rdfs:comment>
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#imaging"/>
         <rdfs:comment>Image of the sample build up by many measurements (motion of beam, sample or detector)</rdfs:comment>
         <rdfs:comment>Measure sample characteristics in a 2D plane in space by why of moving the sample.</rdfs:comment>
+        <rdfs:label>scanning imaging</rdfs:label>
     </owl:Class>
     
 
@@ -4799,6 +4904,7 @@ and remove this class</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#serial_screening">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#space_time"/>
         <rdfs:comment>A method of data collection where many samples of the same kind are streaming through the sample input (e.g. X-ray beam), one at a time. Measuring only one does not provide enough data that can be analyzed, you need many.</rdfs:comment>
+        <rdfs:label>serial screening</rdfs:label>
     </owl:Class>
     
 
@@ -4809,6 +4915,7 @@ and remove this class</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#shock_compression">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_compression"/>
         <rdfs:comment>High strain rates (~10^6 to 10^9 s⁻¹).</rdfs:comment>
+        <rdfs:label>shock compression</rdfs:label>
     </owl:Class>
     
 
@@ -4819,6 +4926,7 @@ and remove this class</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#simultanious_reference">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#space_time"/>
         <rdfs:comment>Detect a reference compound or primary beam profile at the same time as measuring the actual sample.</rdfs:comment>
+        <rdfs:label>simultaneous reference</rdfs:label>
     </owl:Class>
     
 
@@ -4829,6 +4937,7 @@ and remove this class</rdfs:comment>
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#single_crystal_sample">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_type"/>
         <rdfs:comment>A solid material in which the component atoms are arranged in a definite pattern and whose surface regularity reflects its internal symmetry.</rdfs:comment>
+        <rdfs:label>single-crystal sample</rdfs:label>
     </owl:Class>
     
 
@@ -4843,6 +4952,7 @@ and remove this class</rdfs:comment>
 Q-Range (Å−1) = 0.1 – 2.5
 
 Small structural features: Atomic distances, crystal lattice spacings, molecular packing</rdfs:comment>
+        <rdfs:label>small length scales</rdfs:label>
     </owl:Class>
     
 
@@ -4852,6 +4962,7 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#soft_x-ray">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#named_photon_energy_ranges"/>
+        <rdfs:label>soft X-ray</rdfs:label>
     </owl:Class>
     
 
@@ -4862,6 +4973,7 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#space_time">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#technique_property"/>
         <rdfs:comment>Things that happen during the experiment as a function of space and time</rdfs:comment>
+        <rdfs:label>space-time</rdfs:label>
     </owl:Class>
     
 
@@ -4872,6 +4984,7 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#speckle_pattern">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#primary_beam_modification"/>
         <rdfs:comment>X-ray beam goes through a structured material (e.g. sandpaper).</rdfs:comment>
+        <rdfs:label>speckle pattern</rdfs:label>
     </owl:Class>
     
 
@@ -4882,6 +4995,7 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#strip_detector">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detector_type"/>
         <rdfs:comment>Detector that distinguishes the position of the waves (photons or particles) in a 1D strip (line with a certain thickness) in space by using an array of pixels which measure the waves independently.</rdfs:comment>
+        <rdfs:label>strip detector</rdfs:label>
     </owl:Class>
     
 
@@ -4892,6 +5006,7 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#technique_property">
         <rdfs:comment>A characteristic or feature that describes what an experimental technique can do, how it works, or what kind of information it provides (like resolution, sensitivity, or the type of data it collects).</rdfs:comment>
         <rdfs:comment>All the ranges of the object properties with experimental technique as domain.</rdfs:comment>
+        <rdfs:label>technique property</rdfs:label>
     </owl:Class>
     
 
@@ -4903,6 +5018,7 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#space_time"/>
         <rdfs:comment>Many images of the sample under different orientations from which a 3D volume can be reconstructed</rdfs:comment>
         <rdfs:comment>Measure sample characteristics is 3D by measuring characteristics in 2D or 1D projection under many orientations.</rdfs:comment>
+        <rdfs:label>tomography</rdfs:label>
     </owl:Class>
     
 
@@ -4913,6 +5029,7 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#total_electrons">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected"/>
         <rdfs:comment>Detecting all electrons emitted after atomic core excitation together (photo-electrons, Auger electrons and secondary electrons)</rdfs:comment>
+        <rdfs:label>total electrons</rdfs:label>
     </owl:Class>
     
 
@@ -4923,6 +5040,7 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#transmission">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected"/>
         <rdfs:comment>Detect incident photon or particles after passing through the sample without interaction</rdfs:comment>
+        <rdfs:label>transmission</rdfs:label>
     </owl:Class>
     
 
@@ -4934,6 +5052,7 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_temperature"/>
         <rdfs:comment>&lt; 1 K</rdfs:comment>
         <rdfs:comment>Dilution refrigerators, quantum experiments</rdfs:comment>
+        <rdfs:label>ultra-cryogenic temperature</rdfs:label>
     </owl:Class>
     
 
@@ -4945,6 +5064,7 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_temperature"/>
         <rdfs:comment>&gt; 10⁷ K</rdfs:comment>
         <rdfs:comment>Stellar cores, thermonuclear explosions</rdfs:comment>
+        <rdfs:label>ultra-extreme temperature</rdfs:label>
     </owl:Class>
     
 
@@ -4956,6 +5076,7 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_pressure"/>
         <rdfs:comment>1 × 10⁻¹⁰ – 1 × 10⁻⁷ Pa</rdfs:comment>
         <rdfs:comment>Particle accelerators, electron microscopy</rdfs:comment>
+        <rdfs:label>ultra-high vacuum</rdfs:label>
         <skos:altLabel>UHV</skos:altLabel>
     </owl:Class>
     
@@ -4971,6 +5092,7 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
 Q-Range (Å−1) = 0.0001 - 0.01
 
 Ultra Large structural features: large aggregates, clusters, and larger pores</rdfs:comment>
+        <rdfs:label>ultra-large length scales</rdfs:label>
     </owl:Class>
     
 
@@ -4980,6 +5102,7 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</r
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#unmodified_beam">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#primary_beam_modification"/>
+        <rdfs:label>unmodified beam</rdfs:label>
     </owl:Class>
     
 
@@ -4989,6 +5112,7 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</r
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#vertical_linear_polarization">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#polarization"/>
+        <rdfs:label>vertical linear polarization</rdfs:label>
     </owl:Class>
     
 
@@ -5000,6 +5124,7 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</r
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_pressure"/>
         <rdfs:comment>1 × 10⁹ – 1 × 10¹¹ Pa</rdfs:comment>
         <rdfs:comment>Deep Earth conditions, mineral physics</rdfs:comment>
+        <rdfs:label>very high pressure</rdfs:label>
         <skos:altLabel>VHP</skos:altLabel>
     </owl:Class>
     
@@ -5012,6 +5137,7 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</r
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_temperature"/>
         <rdfs:comment>2,000 – 5,000 K</rdfs:comment>
         <rdfs:comment>Arc plasmas, re-entry heating</rdfs:comment>
+        <rdfs:label>very high temperature</rdfs:label>
     </owl:Class>
     
 
@@ -5021,6 +5147,7 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</r
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#visual_spectrum">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#named_photon_energy_ranges"/>
+        <rdfs:label>visual spectrum</rdfs:label>
     </owl:Class>
     
 
@@ -5031,6 +5158,7 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</r
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#wavelength_dispersive_detector">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detector_type"/>
         <rdfs:comment>Detector that distinguishes the energy of the waves (photons or particles) it measures with a crystal monochromator which separates the energies in space.</rdfs:comment>
+        <rdfs:label>wavelength-dispersive detector</rdfs:label>
     </owl:Class>
     
 
@@ -5041,6 +5169,7 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</r
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#white_beam">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#photon_energy_bandwidth"/>
         <rdfs:comment>Photon energy bandwidth is greater than ???</rdfs:comment>
+        <rdfs:label>white beam</rdfs:label>
     </owl:Class>
     
 
@@ -5050,6 +5179,7 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</r
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#x-ray">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#named_photon_energy_ranges"/>
+        <rdfs:label>X-ray</rdfs:label>
     </owl:Class>
     
 
@@ -5105,6 +5235,7 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</r
 
     <owl:NamedIndividual rdf:about="https://w3id.org/PaN/ESRFET#ESRF">
         <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Organization"/>
+        <rdfs:label>ESRF</rdfs:label>
         <rdfs:seeAlso rdf:resource="https://ror.org/02550n020"/>
         <foaf:homepage rdf:resource="http://www.esrf.fr"/>
         <foaf:name>ESRF</foaf:name>
@@ -5117,6 +5248,7 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</r
 
     <owl:NamedIndividual rdf:about="https://w3id.org/PaN/ESRFET#person/GKoumoutsos">
         <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <rdfs:label>Giannis Koumoutsos</rdfs:label>
         <rdfs:seeAlso rdf:resource="https://orcid.org/0009-0000-6215-8493"/>
         <foaf:mbox rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">koumoutsosgian@yahoo.gr</foaf:mbox>
         <foaf:name>Giannis Koumoutsos</foaf:name>
@@ -5130,6 +5262,7 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</r
     <owl:NamedIndividual rdf:about="https://w3id.org/PaN/ESRFET#person/LBroche">
         <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
         <schema:affiliation rdf:resource="https://w3id.org/PaN/ESRFET#ESRF"/>
+        <rdfs:label>Ludovic Broche</rdfs:label>
         <rdfs:seeAlso rdf:resource="https://orcid.org/0000-0001-7704-0762"/>
         <foaf:mbox>dau-pydev@esrf.fr</foaf:mbox>
         <foaf:name>Ludovic Broche</foaf:name>
@@ -5143,6 +5276,7 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</r
     <owl:NamedIndividual rdf:about="https://w3id.org/PaN/ESRFET#person/MBodin">
         <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
         <schema:affiliation rdf:resource="https://w3id.org/PaN/ESRFET#ESRF"/>
+        <rdfs:label>Marjolaine Bodin Ligeon</rdfs:label>
         <rdfs:seeAlso rdf:resource="https://orcid.org/0000-0003-0321-3952"/>
         <foaf:mbox>dau-pydev@esrf.fr</foaf:mbox>
         <foaf:name>Marjolaine Bodin Ligeon</foaf:name>
@@ -5156,6 +5290,7 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</r
     <owl:NamedIndividual rdf:about="https://w3id.org/PaN/ESRFET#person/POAutran">
         <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
         <schema:affiliation rdf:resource="https://w3id.org/PaN/ESRFET#ESRF"/>
+        <rdfs:label>Pierre-Olivier Autran</rdfs:label>
         <rdfs:seeAlso rdf:resource="https://orcid.org/0000-0003-4600-6371"/>
         <foaf:mbox>dau-pydev@esrf.fr</foaf:mbox>
         <foaf:name>Pierre-Olivier Autran</foaf:name>
@@ -5169,6 +5304,7 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</r
     <owl:NamedIndividual rdf:about="https://w3id.org/PaN/ESRFET#person/WDeNolf">
         <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
         <schema:affiliation rdf:resource="https://w3id.org/PaN/ESRFET#ESRF"/>
+        <rdfs:label>Wout De Nolf</rdfs:label>
         <rdfs:seeAlso rdf:resource="https://orcid.org/0000-0003-2258-9402"/>
         <foaf:mbox rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">dau-pydev@esrf.fr</foaf:mbox>
         <foaf:name>Wout De Nolf</foaf:name>

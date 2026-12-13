@@ -109,46 +109,53 @@ xsd:date rdf:type rdfs:Datatype .
                            rdfs:range :space_time ;
                            rdfs:comment """Example: XAS measures as function of incident X-ray photon energy
                 X-ray absorption tomography measures as function of sample orientation
-                Scanning Micro X-ray fluorescence measures as function of sample translation""" .
+                Scanning Micro X-ray fluorescence measures as function of sample translation""" ;
+                           rdfs:label "measures as a function of" .
 
 
 ###  https://w3id.org/PaN/ESRFET#measures_interaction_result_property
 :measures_interaction_result_property rdf:type owl:ObjectProperty ;
                                       rdfs:domain :experimental_technique ;
                                       rdfs:range :detected_cascade_of_events_property ;
-                                      rdfs:comment "Example: XRF measures photon energy" .
+                                      rdfs:comment "Example: XRF measures photon energy" ;
+                                      rdfs:label "measures interaction result property" .
 
 
 ###  https://w3id.org/PaN/ESRFET#measures_result_of_interaction
 :measures_result_of_interaction rdf:type owl:ObjectProperty ;
                                 rdfs:domain :experimental_technique ;
                                 rdfs:range :cascade_of_events_being_detected ;
-                                rdfs:comment "Example: XRF measures fluorscence" .
+                                rdfs:comment "Example: XRF measures fluorscence" ;
+                                rdfs:label "measures result of interaction" .
 
 
 ###  https://w3id.org/PaN/ESRFET#measures_transmission_with_detector_type
 :measures_transmission_with_detector_type rdf:type owl:ObjectProperty ;
                                           rdfs:domain :transmission ;
-                                          rdfs:range :detector_type .
+                                          rdfs:range :detector_type ;
+                                          rdfs:label "measures transmission with detector type" .
 
 
 ###  https://w3id.org/PaN/ESRFET#measures_with_a_detector_type
 :measures_with_a_detector_type rdf:type owl:ObjectProperty ;
                                rdfs:domain :experimental_technique ;
-                               rdfs:range :detector_type .
+                               rdfs:range :detector_type ;
+                               rdfs:label "measures with a detector type" .
 
 
 ###  https://w3id.org/PaN/ESRFET#requires_sample_input
 :requires_sample_input rdf:type owl:ObjectProperty ;
                        rdfs:domain :experimental_technique ;
                        rdfs:range :sample_input ;
-                       rdfs:comment "Example: Soft X-ray Absorption Spectroscopy uses soft X-ray as sample input" .
+                       rdfs:comment "Example: Soft X-ray Absorption Spectroscopy uses soft X-ray as sample input" ;
+                       rdfs:label "requires sample input" .
 
 
 ###  https://w3id.org/PaN/ESRFET#requires_sample_input_property
 :requires_sample_input_property rdf:type owl:ObjectProperty ;
                                 rdfs:domain :experimental_technique ;
-                                rdfs:range :sample_input_property .
+                                rdfs:range :sample_input_property ;
+                                rdfs:label "requires sample input property" .
 
 
 ###  https://w3id.org/PaN/ESRFET#requires_sample_type
@@ -160,7 +167,8 @@ xsd:date rdf:type rdfs:Datatype .
 
                 Another way of looking at it:
                 diffraction (cascade of events being detected) requires 'any of' single crystal, powder, fiber
-                X-ray powder diffraction (technique) requires 'exactly' powder""" .
+                X-ray powder diffraction (technique) requires 'exactly' powder""" ;
+                      rdfs:label "requires sample type" .
 
 
 #################################################################
@@ -342,7 +350,8 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://w3id.org/PaN/ESRFET#DAC
 :DAC rdf:type owl:Class ;
      rdfs:subClassOf :sample_input ;
-     rdfs:comment "Diamond Anvil Cell to apply pressure on the sample" .
+     rdfs:comment "Diamond Anvil Cell to apply pressure on the sample" ;
+     rdfs:label "diamond anvil cell" .
 
 
 ###  https://w3id.org/PaN/ESRFET#DAFS
@@ -2127,7 +2136,8 @@ The second definition is chosen for this technique.""" ;
 
 ###  https://w3id.org/PaN/ESRFET#UV
 :UV rdf:type owl:Class ;
-    rdfs:subClassOf :named_photon_energy_ranges .
+    rdfs:subClassOf :named_photon_energy_ranges ;
+    rdfs:label "ultraviolet" .
 
 
 ###  https://w3id.org/PaN/ESRFET#VLM
@@ -2907,178 +2917,208 @@ The second definition is chosen for this technique.""" ;
 ###  https://w3id.org/PaN/ESRFET#absorption
 :absorption rdf:type owl:Class ;
             owl:equivalentClass :atomic_core_excitation ;
-            rdfs:subClassOf :cascade_of_events_being_detected .
+            rdfs:subClassOf :cascade_of_events_being_detected ;
+            rdfs:label "absorption" .
 
 
 ###  https://w3id.org/PaN/ESRFET#ambient_temperature
 :ambient_temperature rdf:type owl:Class ;
                      rdfs:subClassOf :sample_temperature ;
                      rdfs:comment "Reference: 20–25 °C" ,
-                                  "~300 K" .
+                                  "~300 K" ;
+                     rdfs:label "ambient temperature" .
 
 
 ###  https://w3id.org/PaN/ESRFET#analyzer_crystal
 :analyzer_crystal rdf:type owl:Class ;
                   rdfs:subClassOf :detector_type ;
-                  rdfs:comment "Detect photons with an analyzer crystal set at the Bragg diffraction condition which reduces the angular and energy spread of the photons before they reach the detector." .
+                  rdfs:comment "Detect photons with an analyzer crystal set at the Bragg diffraction condition which reduces the angular and energy spread of the photons before they reach the detector." ;
+                  rdfs:label "analyzer crystal" .
 
 
 ###  https://w3id.org/PaN/ESRFET#area_detector
 :area_detector rdf:type owl:Class ;
                rdfs:subClassOf :detector_type ;
-               rdfs:comment "Detector that distinguishes the position of the waves (photons or particles) in a 2D plane in space by using an array of pixels which measure the waves independently." .
+               rdfs:comment "Detector that distinguishes the position of the waves (photons or particles) in a 2D plane in space by using an array of pixels which measure the waves independently." ;
+               rdfs:label "area detector" .
 
 
 ###  https://w3id.org/PaN/ESRFET#atmospheric_pressure
 :atmospheric_pressure rdf:type owl:Class ;
                       rdfs:subClassOf :sample_pressure ;
-                      rdfs:comment "~1 × 10⁵ Pa (101 325 Pa)" .
+                      rdfs:comment "~1 × 10⁵ Pa (101 325 Pa)" ;
+                      rdfs:label "atmospheric pressure" .
 
 
 ###  https://w3id.org/PaN/ESRFET#atomic_core_excitation
 :atomic_core_excitation rdf:type owl:Class ;
                         rdfs:subClassOf :cascade_of_events_being_detected ;
-                        rdfs:comment "Detecting any of the results after atomic core excitation (fluorescence, photo-electrons or auger-electrons)" .
+                        rdfs:comment "Detecting any of the results after atomic core excitation (fluorescence, photo-electrons or auger-electrons)" ;
+                        rdfs:label "atomic core excitation" .
 
 
 ###  https://w3id.org/PaN/ESRFET#auger_electrons
 :auger_electrons rdf:type owl:Class ;
                  rdfs:subClassOf :cascade_of_events_being_detected ;
-                 rdfs:comment "Detecting one result after atomic core excitation (auger electrons)" .
+                 rdfs:comment "Detecting one result after atomic core excitation (auger electrons)" ;
+                 rdfs:label "Auger electrons" .
 
 
 ###  https://w3id.org/PaN/ESRFET#biological_sample
 :biological_sample rdf:type owl:Class ;
                    rdfs:subClassOf :sample_type ;
-                   rdfs:comment "Any material taken from a living organism or made of biological molecules, such as cells, tissues, membranes, proteins, nucleic acid, DNA, or viruses" .
+                   rdfs:comment "Any material taken from a living organism or made of biological molecules, such as cells, tissues, membranes, proteins, nucleic acid, DNA, or viruses" ;
+                   rdfs:label "biological sample" .
 
 
 ###  https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected
 :cascade_of_events_being_detected rdf:type owl:Class ;
                                   rdfs:subClassOf :technique_property ;
-                                  rdfs:comment "The interaction between the sample and sample input(s) leads to a cascade of events, the result of which is being detected." .
+                                  rdfs:comment "The interaction between the sample and sample input(s) leads to a cascade of events, the result of which is being detected." ;
+                                  rdfs:label "cascade of events being detected" .
 
 
 ###  https://w3id.org/PaN/ESRFET#charged_particles
 :charged_particles rdf:type owl:Class ;
                    rdfs:subClassOf :sample_input ;
-                   rdfs:comment "For example protons or helium ions" .
+                   rdfs:comment "For example protons or helium ions" ;
+                   rdfs:label "charged particles" .
 
 
 ###  https://w3id.org/PaN/ESRFET#chemical_solution
 :chemical_solution rdf:type owl:Class ;
                    rdfs:subClassOf :sample_type ;
-                   rdfs:comment "A homogeneous mixture of solutes dissolved in a solvent." .
+                   rdfs:comment "A homogeneous mixture of solutes dissolved in a solvent." ;
+                   rdfs:label "chemical solution" .
 
 
 ###  https://w3id.org/PaN/ESRFET#cryogenic_temperature
 :cryogenic_temperature rdf:type owl:Class ;
                        rdfs:subClassOf :sample_temperature ;
                        rdfs:comment "1 - 77 K" ,
-                                    "Liquid He (4.2 K), superconductivity, quantum devices" .
+                                    "Liquid He (4.2 K), superconductivity, quantum devices" ;
+                       rdfs:label "cryogenic temperature" .
 
 
 ###  https://w3id.org/PaN/ESRFET#detected_cascade_of_events_property
 :detected_cascade_of_events_property rdf:type owl:Class ;
                                      rdfs:subClassOf :technique_property ;
-                                     rdfs:comment "The interaction between the sample and sample input(s) leads to a cascade of events, the result has properties which are being detected." .
+                                     rdfs:comment "The interaction between the sample and sample input(s) leads to a cascade of events, the result has properties which are being detected." ;
+                                     rdfs:label "detected cascade of events property" .
 
 
 ###  https://w3id.org/PaN/ESRFET#detected_electron_property
 :detected_electron_property rdf:type owl:Class ;
                             rdfs:subClassOf :detected_cascade_of_events_property ;
-                            rdfs:comment "The interaction between the sample and sample input(s) leads to a cascade of events, the result being electrons which properties are being measured." .
+                            rdfs:comment "The interaction between the sample and sample input(s) leads to a cascade of events, the result being electrons which properties are being measured." ;
+                            rdfs:label "detected electron property" .
 
 
 ###  https://w3id.org/PaN/ESRFET#detected_photon_energy_window
 :detected_photon_energy_window rdf:type owl:Class ;
                                rdfs:subClassOf :detected_photon_property ;
-                               rdfs:comment "Range of detected photon energies that is counted." .
+                               rdfs:comment "Range of detected photon energies that is counted." ;
+                               rdfs:label "detected photon energy window" .
 
 
 ###  https://w3id.org/PaN/ESRFET#detected_photon_property
 :detected_photon_property rdf:type owl:Class ;
                           rdfs:subClassOf :detected_cascade_of_events_property ;
-                          rdfs:comment "The interaction between the sample and sample input(s) leads to a cascade of events, the result being photons which properties are being measured." .
+                          rdfs:comment "The interaction between the sample and sample input(s) leads to a cascade of events, the result being photons which properties are being measured." ;
+                          rdfs:label "detected photon property" .
 
 
 ###  https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy
 :detection_as_a_function_of_incident_energy rdf:type owl:Class ;
                                             rdfs:subClassOf :space_time ;
-                                            rdfs:comment "Detect as a function of the incident photon or particle energy" .
+                                            rdfs:comment "Detect as a function of the incident photon or particle energy" ;
+                                            rdfs:label "detection as a function of incident energy" .
 
 
 ###  https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_incident_energies
 :detection_as_a_function_of_limited_number_of_incident_energies rdf:type owl:Class ;
-                                                                rdfs:subClassOf :detection_as_a_function_of_incident_energy .
+                                                                rdfs:subClassOf :detection_as_a_function_of_incident_energy ;
+                                                                rdfs:label "detection as a function of limited number of incident energies" .
 
 
 ###  https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_sample_to_detector_distance
 :detection_as_a_function_of_limited_number_of_sample_to_detector_distance rdf:type owl:Class ;
-                                                                          rdfs:subClassOf :detection_as_a_function_of_sample_to_detector_distance .
+                                                                          rdfs:subClassOf :detection_as_a_function_of_sample_to_detector_distance ;
+                                                                          rdfs:label "detection as a function of limited number of sample-to-detector distance" .
 
 
 ###  https://w3id.org/PaN/ESRFET#detection_as_a_function_of_sample_to_detector_distance
 :detection_as_a_function_of_sample_to_detector_distance rdf:type owl:Class ;
-                                                        rdfs:subClassOf :space_time .
+                                                        rdfs:subClassOf :space_time ;
+                                                        rdfs:label "detection as a function of sample-to-detector distance" .
 
 
 ###  https://w3id.org/PaN/ESRFET#detection_as_a_function_of_time
 :detection_as_a_function_of_time rdf:type owl:Class ;
                                  rdfs:subClassOf :space_time ;
-                                 rdfs:comment "Used to describe techniques that involve time-resolved measurements" .
+                                 rdfs:comment "Used to describe techniques that involve time-resolved measurements" ;
+                                 rdfs:label "detection as a function of time" .
 
 
 ###  https://w3id.org/PaN/ESRFET#detection_resolution
 :detection_resolution rdf:type owl:Class ;
                       rdfs:subClassOf :detected_cascade_of_events_property ;
-                      rdfs:comment "The interaction between the sample and sample input(s) leads to a cascade of events, the resolution of the certain result properties are measured." .
+                      rdfs:comment "The interaction between the sample and sample input(s) leads to a cascade of events, the resolution of the certain result properties are measured." ;
+                      rdfs:label "detection resolution" .
 
 
 ###  https://w3id.org/PaN/ESRFET#detector_type
 :detector_type rdf:type owl:Class ;
                rdfs:subClassOf :technique_property ;
-               rdfs:comment "The interaction between the sample and sample input(s) leads to a cascade of events, the result has properties which are being detected with a detector that has certain characteristics." .
+               rdfs:comment "The interaction between the sample and sample input(s) leads to a cascade of events, the result has properties which are being detected with a detector that has certain characteristics." ;
+               rdfs:label "detector type" .
 
 
 ###  https://w3id.org/PaN/ESRFET#diffraction
 :diffraction rdf:type owl:Class ;
              rdfs:subClassOf :cascade_of_events_being_detected ;
-             rdfs:comment "Detecting interference of elastically scattering photons or particles" .
+             rdfs:comment "Detecting interference of elastically scattering photons or particles" ;
+             rdfs:label "diffraction" .
 
 
 ###  https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering
 :diffraction_of_elastic_scattering rdf:type owl:Class ;
-                                   rdfs:subClassOf :diffraction .
+                                   rdfs:subClassOf :diffraction ;
+                                   rdfs:label "diffraction of elastic scattering" .
 
 
 ###  https://w3id.org/PaN/ESRFET#diffusion
 :diffusion rdf:type owl:Class ;
            rdfs:subClassOf :cascade_of_events_being_detected ;
-           rdfs:comment "Also referred to as \"dark-field\"." .
+           rdfs:comment "Also referred to as \"dark-field\"." ;
+           rdfs:label "diffusion" .
 
 
 ###  https://w3id.org/PaN/ESRFET#disperse_incident_energy_in_space
 :disperse_incident_energy_in_space rdf:type owl:Class ;
                                    rdfs:subClassOf :sample_input_property ;
-                                   rdfs:comment "Disperse incident wave photons in space with a polychromator (e.g. elliptically curved crystal in Bragg or Laue geometry)." .
+                                   rdfs:comment "Disperse incident wave photons in space with a polychromator (e.g. elliptically curved crystal in Bragg or Laue geometry)." ;
+                                   rdfs:label "disperse incident energy in space" .
 
 
 ###  https://w3id.org/PaN/ESRFET#electron_count
 :electron_count rdf:type owl:Class ;
                 rdfs:subClassOf :detected_electron_property ;
-                rdfs:comment "The total number of electrons emitted from a sample or detected by a sensor during a measurement interval." .
+                rdfs:comment "The total number of electrons emitted from a sample or detected by a sensor during a measurement interval." ;
+                rdfs:label "electron count" .
 
 
 ###  https://w3id.org/PaN/ESRFET#electrons
 :electrons rdf:type owl:Class ;
-           rdfs:subClassOf :sample_input .
+           rdfs:subClassOf :sample_input ;
+           rdfs:label "electrons" .
 
 
 ###  https://w3id.org/PaN/ESRFET#energy_dispersive_detector
 :energy_dispersive_detector rdf:type owl:Class ;
                             rdfs:subClassOf :detector_type ;
-                            rdfs:comment "Detector that distinguishes the energy of the waves (photons or particles) it measures with a semiconductor material which seperates energies based on the electrical current they generate in the semiconductor material." .
+                            rdfs:comment "Detector that distinguishes the energy of the waves (photons or particles) it measures with a semiconductor material which seperates energies based on the electrical current they generate in the semiconductor material." ;
+                            rdfs:label "energy-dispersive detector" .
 
 
 ###  https://w3id.org/PaN/ESRFET#experimental_technique
@@ -3094,13 +3134,15 @@ The second definition is chosen for this technique.""" ;
 In addition, experimental techniques are semantically defined by
 - *what* a technique measures
 - *what* inputs it requires
-- *how* the measurement""" .
+- *how* the measurement""" ;
+                        rdfs:label "experimental technique" .
 
 
 ###  https://w3id.org/PaN/ESRFET#extended
 :extended rdf:type owl:Class ;
           rdfs:subClassOf :detection_as_a_function_of_incident_energy ;
-          rdfs:comment "Incident energy is scanned over a range > 200 eV" .
+          rdfs:comment "Incident energy is scanned over a range > 200 eV" ;
+          rdfs:label "extended" .
 
 
 ###  https://w3id.org/PaN/ESRFET#extreme_high_vacuum
@@ -3108,6 +3150,7 @@ In addition, experimental techniques are semantically defined by
                      rdfs:subClassOf :sample_pressure ;
                      rdfs:comment "< 1 × 10⁻¹⁰ Pa" ,
                                   "Used in fundamental physics, surface science" ;
+                     rdfs:label "extreme-high vacuum" ;
                      <http://www.w3.org/2004/02/skos/core#altLabel> "XHV" .
 
 
@@ -3116,6 +3159,7 @@ In addition, experimental techniques are semantically defined by
                   rdfs:subClassOf :sample_pressure ;
                   rdfs:comment "> 1 × 10¹¹ Pa" ,
                                "Planetary interiors, shock compression studies" ;
+                  rdfs:label "extreme pressure" ;
                   <http://www.w3.org/2004/02/skos/core#altLabel> "EP" .
 
 
@@ -3123,50 +3167,58 @@ In addition, experimental techniques are semantically defined by
 :extreme_temperature rdf:type owl:Class ;
                      rdfs:subClassOf :sample_temperature ;
                      rdfs:comment "5,000 – 10⁷ K" ,
-                                  "Fusion plasmas, stellar photospheres, inertial confinement" .
+                                  "Fusion plasmas, stellar photospheres, inertial confinement" ;
+                     rdfs:label "extreme temperature" .
 
 
 ###  https://w3id.org/PaN/ESRFET#fluorescence
 :fluorescence rdf:type owl:Class ;
               rdfs:subClassOf :cascade_of_events_being_detected ;
-              rdfs:comment "Detecting one result after atomic core excitation (fluorescence)" .
+              rdfs:comment "Detecting one result after atomic core excitation (fluorescence)" ;
+              rdfs:label "fluorescence" .
 
 
 ###  https://w3id.org/PaN/ESRFET#full-field_imaging
 :full-field_imaging rdf:type owl:Class ;
                     rdfs:subClassOf :imaging ;
                     rdfs:comment "Image of the sample in a single measurement (no motion of beam, sample or detector)" ,
-                                 "Measure sample characteristics in a 2D plane in space by why of detection." .
+                                 "Measure sample characteristics in a 2D plane in space by why of detection." ;
+                    rdfs:label "full-field imaging" .
 
 
 ###  https://w3id.org/PaN/ESRFET#full_photon_energy_window
 :full_photon_energy_window rdf:type owl:Class ;
                            rdfs:subClassOf :detected_photon_energy_window ;
-                           rdfs:comment "All detected photons are counted, without selecting a specific emission line." .
+                           rdfs:comment "All detected photons are counted, without selecting a specific emission line." ;
+                           rdfs:label "full photon energy window" .
 
 
 ###  https://w3id.org/PaN/ESRFET#grating
 :grating rdf:type owl:Class ;
          rdfs:subClassOf :primary_beam_modification ;
-         rdfs:comment "X-ray beam goes through an absorbing periodic structured material." .
+         rdfs:comment "X-ray beam goes through an absorbing periodic structured material." ;
+         rdfs:label "grating" .
 
 
 ###  https://w3id.org/PaN/ESRFET#hard_x-ray
 :hard_x-ray rdf:type owl:Class ;
-            rdfs:subClassOf :named_photon_energy_ranges .
+            rdfs:subClassOf :named_photon_energy_ranges ;
+            rdfs:label "hard X-ray" .
 
 
 ###  https://w3id.org/PaN/ESRFET#high_angular_resolution
 :high_angular_resolution rdf:type owl:Class ;
                          owl:equivalentClass :high_precision_in_Q_space ;
                          rdfs:subClassOf :detection_resolution ;
-                         rdfs:comment "Relative angular resolution (Δ2θ/2θ) <= 5e-4. The angle is the scattering angle with respect to the primary beam." .
+                         rdfs:comment "Relative angular resolution (Δ2θ/2θ) <= 5e-4. The angle is the scattering angle with respect to the primary beam." ;
+                         rdfs:label "high angular resolution" .
 
 
 ###  https://w3id.org/PaN/ESRFET#high_detected_photon_energy_resolution
 :high_detected_photon_energy_resolution rdf:type owl:Class ;
                                         rdfs:subClassOf :detection_resolution ;
-                                        rdfs:comment "The energy of the detected photons is resolved to the natural linewidth of an emission line or better (typically 1 eV or less). For example with a crystal analyzer, a dispersive crystal or a transition-edge sensor. This is not the energy bandwidth of the incident beam, and it does not select which photons are counted." .
+                                        rdfs:comment "The energy of the detected photons is resolved to the natural linewidth of an emission line or better (typically 1 eV or less). For example with a crystal analyzer, a dispersive crystal or a transition-edge sensor. This is not the energy bandwidth of the incident beam, and it does not select which photons are counted." ;
+                                        rdfs:label "high detected photon energy resolution" .
 
 
 ###  https://w3id.org/PaN/ESRFET#high_precision_in_Q_space
@@ -3187,6 +3239,7 @@ Resolving power (Δ2θ/2θ)""" ;
                rdfs:subClassOf :sample_pressure ;
                rdfs:comment "1 × 10⁷ – 1 × 10⁹ Pa" ,
                             "geophysics, diamond anvil cells" ;
+               rdfs:label "high pressure" ;
                <http://www.w3.org/2004/02/skos/core#altLabel> "HP" .
 
 
@@ -3194,7 +3247,8 @@ Resolving power (Δ2θ/2θ)""" ;
 :high_temperature rdf:type owl:Class ;
                   rdfs:subClassOf :sample_temperature ;
                   rdfs:comment "1,000 – 2,000 K" ,
-                               "Metallurgy, refractory studies" .
+                               "Metallurgy, refractory studies" ;
+                  rdfs:label "high temperature" .
 
 
 ###  https://w3id.org/PaN/ESRFET#high_vacuum
@@ -3202,34 +3256,40 @@ Resolving power (Δ2θ/2θ)""" ;
              rdfs:subClassOf :sample_pressure ;
              rdfs:comment "1 × 10⁻⁷ – 1 × 10⁻³ Pa" ,
                           "Thin film deposition, mass spectrometry" ;
+             rdfs:label "high vacuum" ;
              <http://www.w3.org/2004/02/skos/core#altLabel> "HV" .
 
 
 ###  https://w3id.org/PaN/ESRFET#horizontal_linear_polarization
 :horizontal_linear_polarization rdf:type owl:Class ;
-                                rdfs:subClassOf :polarization .
+                                rdfs:subClassOf :polarization ;
+                                rdfs:label "horizontal linear polarization" .
 
 
 ###  https://w3id.org/PaN/ESRFET#imaging
 :imaging rdf:type owl:Class ;
-         rdfs:subClassOf :space_time .
+         rdfs:subClassOf :space_time ;
+         rdfs:label "imaging" .
 
 
 ###  https://w3id.org/PaN/ESRFET#individual_specimen
 :individual_specimen rdf:type owl:Class ;
                      rdfs:subClassOf :space_time ;
-                     rdfs:comment "A method of data collection where measuring one sample providse enough data that can be analyzed. You don't necessarily need many. Although might still do it for static purposes (e.g. measuring several lungs)." .
+                     rdfs:comment "A method of data collection where measuring one sample providse enough data that can be analyzed. You don't necessarily need many. Although might still do it for static purposes (e.g. measuring several lungs)." ;
+                     rdfs:label "individual specimen" .
 
 
 ###  https://w3id.org/PaN/ESRFET#infrared
 :infrared rdf:type owl:Class ;
-          rdfs:subClassOf :named_photon_energy_ranges .
+          rdfs:subClassOf :named_photon_energy_ranges ;
+          rdfs:label "infrared" .
 
 
 ###  https://w3id.org/PaN/ESRFET#laminography
 :laminography rdf:type owl:Class ;
               rdfs:subClassOf :tomography ;
-              rdfs:comment "Many images of the sample under different orientations from which a 3D volume can be reconstructed. The rotation axis is titled with respect to the primary beam." .
+              rdfs:comment "Many images of the sample under different orientations from which a 3D volume can be reconstructed. The rotation axis is titled with respect to the primary beam." ;
+              rdfs:label "laminography" .
 
 
 ###  https://w3id.org/PaN/ESRFET#large_length_scales
@@ -3239,17 +3299,20 @@ Resolving power (Δ2θ/2θ)""" ;
 
 Q-Range (Å−1) = 0.01 – 0.1
 
-Large structural features: supramolecular structures, particle sizes, and shapes""" .
+Large structural features: supramolecular structures, particle sizes, and shapes""" ;
+                     rdfs:label "large length scales" .
 
 
 ###  https://w3id.org/PaN/ESRFET#laser
 :laser rdf:type owl:Class ;
-       rdfs:subClassOf :sample_input .
+       rdfs:subClassOf :sample_input ;
+       rdfs:label "laser" .
 
 
 ###  https://w3id.org/PaN/ESRFET#left_circular_polarization
 :left_circular_polarization rdf:type owl:Class ;
-                            rdfs:subClassOf :polarization .
+                            rdfs:subClassOf :polarization ;
+                            rdfs:label "left circular polarization" .
 
 
 ###  https://w3id.org/PaN/ESRFET#low_overpressure
@@ -3257,6 +3320,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
                   rdfs:subClassOf :sample_pressure ;
                   rdfs:comment "1 × 10⁵ – 1 × 10⁷ Pa" ,
                                "autoclaves, compressed gases" ;
+                  rdfs:label "low overpressure" ;
                   <http://www.w3.org/2004/02/skos/core#altLabel> "LOP" .
 
 
@@ -3264,7 +3328,8 @@ Large structural features: supramolecular structures, particle sizes, and shapes
 :low_temperature rdf:type owl:Class ;
                  rdfs:subClassOf :sample_temperature ;
                  rdfs:comment "77 – 300 K" ,
-                              "Liquid N₂ (77 K) up to room temperature (~293 K)" .
+                              "Liquid N₂ (77 K) up to room temperature (~293 K)" ;
+                 rdfs:label "low temperature" .
 
 
 ###  https://w3id.org/PaN/ESRFET#low_vacuum
@@ -3272,18 +3337,21 @@ Large structural features: supramolecular structures, particle sizes, and shapes
             rdfs:subClassOf :sample_pressure ;
             rdfs:comment "100 – 1 × 10⁵ Pa" ,
                          "Industrial vacuum, rough pumping" ;
+            rdfs:label "low vacuum" ;
             <http://www.w3.org/2004/02/skos/core#altLabel> "LV" .
 
 
 ###  https://w3id.org/PaN/ESRFET#macro_sample_spatial_resolution
 :macro_sample_spatial_resolution rdf:type owl:Class ;
                                  rdfs:subClassOf :sample_spatial_resolution ;
-                                 rdfs:comment "Sample properties are measured with a resolution in space greater than 100 micron." .
+                                 rdfs:comment "Sample properties are measured with a resolution in space greater than 100 micron." ;
+                                 rdfs:label "macro sample spatial resolution" .
 
 
 ###  https://w3id.org/PaN/ESRFET#magnetic_field
 :magnetic_field rdf:type owl:Class ;
-                rdfs:subClassOf :sample_input .
+                rdfs:subClassOf :sample_input ;
+                rdfs:label "magnetic field" .
 
 
 ###  https://w3id.org/PaN/ESRFET#medium_vacuum
@@ -3291,187 +3359,219 @@ Large structural features: supramolecular structures, particle sizes, and shapes
                rdfs:subClassOf :sample_pressure ;
                rdfs:comment "1 × 10⁻³ – 100 Pa" ,
                             "Vacuum furnaces, low-pressure plasma" ;
+               rdfs:label "medium vacuum" ;
                <http://www.w3.org/2004/02/skos/core#altLabel> "MV" .
 
 
 ###  https://w3id.org/PaN/ESRFET#micro_sample_spatial_resolution
 :micro_sample_spatial_resolution rdf:type owl:Class ;
                                  rdfs:subClassOf :sample_spatial_resolution ;
-                                 rdfs:comment "Sample properties are measured with a resolution in space between 0.5 and 500 micron." .
+                                 rdfs:comment "Sample properties are measured with a resolution in space between 0.5 and 500 micron." ;
+                                 rdfs:label "micro sample spatial resolution" .
 
 
 ###  https://w3id.org/PaN/ESRFET#moderately_high_temperature
 :moderately_high_temperature rdf:type owl:Class ;
                              rdfs:subClassOf :sample_temperature ;
                              rdfs:comment "300 – 1,000 K" ,
-                                          "Industrial heating, some combustion" .
+                                          "Industrial heating, some combustion" ;
+                             rdfs:label "moderately high temperature" .
 
 
 ###  https://w3id.org/PaN/ESRFET#monochromatic_beam
 :monochromatic_beam rdf:type owl:Class ;
                     rdfs:subClassOf :photon_energy_bandwidth ;
-                    rdfs:comment "Photon energy bandwidth is smaller than ???" .
+                    rdfs:comment "Photon energy bandwidth is smaller than ???" ;
+                    rdfs:label "monochromatic beam" .
 
 
 ###  https://w3id.org/PaN/ESRFET#multi_sample_spatial_resolution
 :multi_sample_spatial_resolution rdf:type owl:Class ;
                                  rdfs:subClassOf :sample_spatial_resolution ;
-                                 rdfs:comment "Detect at different resolutions." .
+                                 rdfs:comment "Detect at different resolutions." ;
+                                 rdfs:label "multi sample spatial resolution" .
 
 
 ###  https://w3id.org/PaN/ESRFET#named_photon_energy_ranges
 :named_photon_energy_ranges rdf:type owl:Class ;
-                            rdfs:subClassOf :sample_input .
+                            rdfs:subClassOf :sample_input ;
+                            rdfs:label "named photon energy ranges" .
 
 
 ###  https://w3id.org/PaN/ESRFET#nano_sample_spatial_resolution
 :nano_sample_spatial_resolution rdf:type owl:Class ;
                                 rdfs:subClassOf :sample_spatial_resolution ;
-                                rdfs:comment "Sample properties are measured with a resolution in space between 0.5 and 500 nanometer." .
+                                rdfs:comment "Sample properties are measured with a resolution in space between 0.5 and 500 nanometer." ;
+                                rdfs:label "nano sample spatial resolution" .
 
 
 ###  https://w3id.org/PaN/ESRFET#narrow_photon_energy_window
 :narrow_photon_energy_window rdf:type owl:Class ;
                              rdfs:subClassOf :detected_photon_energy_window ;
-                             rdfs:comment "Only photons in a band at or below the core-hole lifetime broadening of one emission line are counted." .
+                             rdfs:comment "Only photons in a band at or below the core-hole lifetime broadening of one emission line are counted." ;
+                             rdfs:label "narrow photon energy window" .
 
 
 ###  https://w3id.org/PaN/ESRFET#near_edge
 :near_edge rdf:type owl:Class ;
            rdfs:subClassOf :detection_as_a_function_of_incident_energy ;
-           rdfs:comment "Incident energy is scanned of a range <200 eV" .
+           rdfs:comment "Incident energy is scanned of a range <200 eV" ;
+           rdfs:label "near edge" .
 
 
 ###  https://w3id.org/PaN/ESRFET#partial_photon_energy_window
 :partial_photon_energy_window rdf:type owl:Class ;
                               rdfs:subClassOf :detected_photon_energy_window ;
-                              rdfs:comment "Only photons in a part of the emission spectrum are counted, for example one or more emission lines selected with a region of interest." .
+                              rdfs:comment "Only photons in a part of the emission spectrum are counted, for example one or more emission lines selected with a region of interest." ;
+                              rdfs:label "partial photon energy window" .
 
 
 ###  https://w3id.org/PaN/ESRFET#photo_electrons
 :photo_electrons rdf:type owl:Class ;
                  rdfs:subClassOf :cascade_of_events_being_detected ;
-                 rdfs:comment "Detecting one result after atomic core excitation (photo electrons)" .
+                 rdfs:comment "Detecting one result after atomic core excitation (photo electrons)" ;
+                 rdfs:label "photoelectrons" .
 
 
 ###  https://w3id.org/PaN/ESRFET#photon_count
 :photon_count rdf:type owl:Class ;
-              rdfs:subClassOf :detected_photon_property .
+              rdfs:subClassOf :detected_photon_property ;
+              rdfs:label "photon count" .
 
 
 ###  https://w3id.org/PaN/ESRFET#photon_direction_with_respect_to_primary_beam
 :photon_direction_with_respect_to_primary_beam rdf:type owl:Class ;
                                                rdfs:subClassOf :detected_photon_property ;
-                                               rdfs:comment "Not sure we need this. This was XRPD (angular dispersive) vs. ED-XRPD (energy dispersive)." .
+                                               rdfs:comment "Not sure we need this. This was XRPD (angular dispersive) vs. ED-XRPD (energy dispersive)." ;
+                                               rdfs:label "photon direction with respect to primary beam" .
 
 
 ###  https://w3id.org/PaN/ESRFET#photon_energy
 :photon_energy rdf:type owl:Class ;
                rdfs:subClassOf :detected_photon_property ;
-               rdfs:comment "Counting photons and their energy by semiconductors" .
+               rdfs:comment "Counting photons and their energy by semiconductors" ;
+               rdfs:label "photon energy" .
 
 
 ###  https://w3id.org/PaN/ESRFET#photon_energy_bandwidth
 :photon_energy_bandwidth rdf:type owl:Class ;
-                         rdfs:subClassOf :sample_input .
+                         rdfs:subClassOf :sample_input ;
+                         rdfs:label "photon energy bandwidth" .
 
 
 ###  https://w3id.org/PaN/ESRFET#pink_beam
 :pink_beam rdf:type owl:Class ;
            rdfs:subClassOf :photon_energy_bandwidth ;
-           rdfs:comment "Photon energy bandwidth is between ???" .
+           rdfs:comment "Photon energy bandwidth is between ???" ;
+           rdfs:label "pink beam" .
 
 
 ###  https://w3id.org/PaN/ESRFET#point_detector
 :point_detector rdf:type owl:Class ;
                 rdfs:subClassOf :detector_type ;
-                rdfs:comment "Detector that cannot distinguish the position of the waves (photons or particles) in space." .
+                rdfs:comment "Detector that cannot distinguish the position of the waves (photons or particles) in space." ;
+                rdfs:label "point detector" .
 
 
 ###  https://w3id.org/PaN/ESRFET#polarization
 :polarization rdf:type owl:Class ;
-              rdfs:subClassOf :detected_photon_property .
+              rdfs:subClassOf :detected_photon_property ;
+              rdfs:label "polarization" .
 
 
 ###  https://w3id.org/PaN/ESRFET#polycrystalline_sample
 :polycrystalline_sample rdf:type owl:Class ;
                         rdfs:subClassOf :sample_type ;
-                        rdfs:comment "A polycrystalline material is composed of many small single crystals (grains) with different orientations joined together." .
+                        rdfs:comment "A polycrystalline material is composed of many small single crystals (grains) with different orientations joined together." ;
+                        rdfs:label "polycrystalline sample" .
 
 
 ###  https://w3id.org/PaN/ESRFET#powder_sample
 :powder_sample rdf:type owl:Class ;
                rdfs:subClassOf :sample_type ;
-               rdfs:comment "A powder is a collection of tiny, separate crystalline particles with random orientations." .
+               rdfs:comment "A powder is a collection of tiny, separate crystalline particles with random orientations." ;
+               rdfs:label "powder sample" .
 
 
 ###  https://w3id.org/PaN/ESRFET#primary_beam_modification
 :primary_beam_modification rdf:type owl:Class ;
-                           rdfs:subClassOf :sample_input_property .
+                           rdfs:subClassOf :sample_input_property ;
+                           rdfs:label "primary beam modification" .
 
 
 ###  https://w3id.org/PaN/ESRFET#ramp_compression
 :ramp_compression rdf:type owl:Class ;
                   rdfs:subClassOf :sample_compression ;
-                  rdfs:comment "Lower strain rates (~10^3 to 10^6 s⁻¹)" .
+                  rdfs:comment "Lower strain rates (~10^3 to 10^6 s⁻¹)" ;
+                  rdfs:label "ramp compression" .
 
 
 ###  https://w3id.org/PaN/ESRFET#reflection
 :reflection rdf:type owl:Class ;
             rdfs:subClassOf :cascade_of_events_being_detected ;
             rdfs:comment "Detect waves (photons or particles) which are reflected of the interface between two media." ;
+            rdfs:label "reflection" ;
             <http://www.w3.org/2004/02/skos/core#altLabel> "total reflection" .
 
 
 ###  https://w3id.org/PaN/ESRFET#refraction
 :refraction rdf:type owl:Class ;
             rdfs:subClassOf :cascade_of_events_being_detected ;
-            rdfs:comment "Detect waves (photons or particles) which are redirected as a result of passing from one medium to another." .
+            rdfs:comment "Detect waves (photons or particles) which are redirected as a result of passing from one medium to another." ;
+            rdfs:label "refraction" .
 
 
 ###  https://w3id.org/PaN/ESRFET#right_circular_polarization
 :right_circular_polarization rdf:type owl:Class ;
-                             rdfs:subClassOf :polarization .
+                             rdfs:subClassOf :polarization ;
+                             rdfs:label "right circular polarization" .
 
 
 ###  https://w3id.org/PaN/ESRFET#sample_compression
 :sample_compression rdf:type owl:Class ;
-                    rdfs:subClassOf :space_time .
+                    rdfs:subClassOf :space_time ;
+                    rdfs:label "sample compression" .
 
 
 ###  https://w3id.org/PaN/ESRFET#sample_incident_angle
 :sample_incident_angle rdf:type owl:Class ;
                        rdfs:subClassOf :sample_input_property ;
-                       rdfs:comment "The angle between the incident wave (photons or particles) and the sample surface." .
+                       rdfs:comment "The angle between the incident wave (photons or particles) and the sample surface." ;
+                       rdfs:label "sample incident angle" .
 
 
 ###  https://w3id.org/PaN/ESRFET#sample_incident_angle_smaller_than_critical_angle
 :sample_incident_angle_smaller_than_critical_angle rdf:type owl:Class ;
                                                    rdfs:subClassOf :sample_incident_angle ;
-                                                   rdfs:comment "The angle between the incident wave (photons or particles) and the sample surface is below the critical angle for reflection." .
+                                                   rdfs:comment "The angle between the incident wave (photons or particles) and the sample surface is below the critical angle for reflection." ;
+                                                   rdfs:label "sample incident angle smaller than critical angle" .
 
 
 ###  https://w3id.org/PaN/ESRFET#sample_input
 :sample_input rdf:type owl:Class ;
               rdfs:subClassOf :technique_property ;
-              rdfs:comment "Everything that influences the sample during an experiment." .
+              rdfs:comment "Everything that influences the sample during an experiment." ;
+              rdfs:label "sample input" .
 
 
 ###  https://w3id.org/PaN/ESRFET#sample_input_property
 :sample_input_property rdf:type owl:Class ;
                        rdfs:subClassOf :technique_property ;
-                       rdfs:comment "Properties of everything that influences the sample during an experiment." .
+                       rdfs:comment "Properties of everything that influences the sample during an experiment." ;
+                       rdfs:label "sample input property" .
 
 
 ###  https://w3id.org/PaN/ESRFET#sample_pressure
 :sample_pressure rdf:type owl:Class ;
-                 rdfs:subClassOf :sample_input_property .
+                 rdfs:subClassOf :sample_input_property ;
+                 rdfs:label "sample pressure" .
 
 
 ###  https://w3id.org/PaN/ESRFET#sample_spatial_resolution
 :sample_spatial_resolution rdf:type owl:Class ;
                            rdfs:subClassOf :space_time ;
-                           rdfs:comment "Sample properties are measured with a resolution in space." .
+                           rdfs:comment "Sample properties are measured with a resolution in space." ;
+                           rdfs:label "sample spatial resolution" .
 
 
 ###  https://w3id.org/PaN/ESRFET#sample_spatial_resolution_achieved_on_detection
@@ -3484,55 +3584,64 @@ Large structural features: supramolecular structures, particle sizes, and shapes
      achieved_on
 \"detection\"
 
-and remove this class""" .
+and remove this class""" ;
+                                                 rdfs:label "sample spatial resolution achieved on detection" .
 
 
 ###  https://w3id.org/PaN/ESRFET#sample_spatial_resolution_achieved_on_input
 :sample_spatial_resolution_achieved_on_input rdf:type owl:Class ;
                                              rdfs:subClassOf :sample_spatial_resolution ;
-                                             rdfs:comment "Sample properties are measured with a resolution in space determined by the sample input." .
+                                             rdfs:comment "Sample properties are measured with a resolution in space determined by the sample input." ;
+                                             rdfs:label "sample spatial resolution achieved on input" .
 
 
 ###  https://w3id.org/PaN/ESRFET#sample_temperature
 :sample_temperature rdf:type owl:Class ;
-                    rdfs:subClassOf :sample_input_property .
+                    rdfs:subClassOf :sample_input_property ;
+                    rdfs:label "sample temperature" .
 
 
 ###  https://w3id.org/PaN/ESRFET#sample_type
 :sample_type rdf:type owl:Class ;
              rdfs:subClassOf :technique_property ;
-             rdfs:comment "Charateristics of the sample being investigated." .
+             rdfs:comment "Charateristics of the sample being investigated." ;
+             rdfs:label "sample type" .
 
 
 ###  https://w3id.org/PaN/ESRFET#scanning_imaging
 :scanning_imaging rdf:type owl:Class ;
                   rdfs:subClassOf :imaging ;
                   rdfs:comment "Image of the sample build up by many measurements (motion of beam, sample or detector)" ,
-                               "Measure sample characteristics in a 2D plane in space by why of moving the sample." .
+                               "Measure sample characteristics in a 2D plane in space by why of moving the sample." ;
+                  rdfs:label "scanning imaging" .
 
 
 ###  https://w3id.org/PaN/ESRFET#serial_screening
 :serial_screening rdf:type owl:Class ;
                   rdfs:subClassOf :space_time ;
-                  rdfs:comment "A method of data collection where many samples of the same kind are streaming through the sample input (e.g. X-ray beam), one at a time. Measuring only one does not provide enough data that can be analyzed, you need many." .
+                  rdfs:comment "A method of data collection where many samples of the same kind are streaming through the sample input (e.g. X-ray beam), one at a time. Measuring only one does not provide enough data that can be analyzed, you need many." ;
+                  rdfs:label "serial screening" .
 
 
 ###  https://w3id.org/PaN/ESRFET#shock_compression
 :shock_compression rdf:type owl:Class ;
                    rdfs:subClassOf :sample_compression ;
-                   rdfs:comment "High strain rates (~10^6 to 10^9 s⁻¹)." .
+                   rdfs:comment "High strain rates (~10^6 to 10^9 s⁻¹)." ;
+                   rdfs:label "shock compression" .
 
 
 ###  https://w3id.org/PaN/ESRFET#simultanious_reference
 :simultanious_reference rdf:type owl:Class ;
                         rdfs:subClassOf :space_time ;
-                        rdfs:comment "Detect a reference compound or primary beam profile at the same time as measuring the actual sample." .
+                        rdfs:comment "Detect a reference compound or primary beam profile at the same time as measuring the actual sample." ;
+                        rdfs:label "simultaneous reference" .
 
 
 ###  https://w3id.org/PaN/ESRFET#single_crystal_sample
 :single_crystal_sample rdf:type owl:Class ;
                        rdfs:subClassOf :sample_type ;
-                       rdfs:comment "A solid material in which the component atoms are arranged in a definite pattern and whose surface regularity reflects its internal symmetry." .
+                       rdfs:comment "A solid material in which the component atoms are arranged in a definite pattern and whose surface regularity reflects its internal symmetry." ;
+                       rdfs:label "single-crystal sample" .
 
 
 ###  https://w3id.org/PaN/ESRFET#small_length_scales
@@ -3542,69 +3651,80 @@ and remove this class""" .
 
 Q-Range (Å−1) = 0.1 – 2.5
 
-Small structural features: Atomic distances, crystal lattice spacings, molecular packing""" .
+Small structural features: Atomic distances, crystal lattice spacings, molecular packing""" ;
+                     rdfs:label "small length scales" .
 
 
 ###  https://w3id.org/PaN/ESRFET#soft_x-ray
 :soft_x-ray rdf:type owl:Class ;
-            rdfs:subClassOf :named_photon_energy_ranges .
+            rdfs:subClassOf :named_photon_energy_ranges ;
+            rdfs:label "soft X-ray" .
 
 
 ###  https://w3id.org/PaN/ESRFET#space_time
 :space_time rdf:type owl:Class ;
             rdfs:subClassOf :technique_property ;
-            rdfs:comment "Things that happen during the experiment as a function of space and time" .
+            rdfs:comment "Things that happen during the experiment as a function of space and time" ;
+            rdfs:label "space-time" .
 
 
 ###  https://w3id.org/PaN/ESRFET#speckle_pattern
 :speckle_pattern rdf:type owl:Class ;
                  rdfs:subClassOf :primary_beam_modification ;
-                 rdfs:comment "X-ray beam goes through a structured material (e.g. sandpaper)." .
+                 rdfs:comment "X-ray beam goes through a structured material (e.g. sandpaper)." ;
+                 rdfs:label "speckle pattern" .
 
 
 ###  https://w3id.org/PaN/ESRFET#strip_detector
 :strip_detector rdf:type owl:Class ;
                 rdfs:subClassOf :detector_type ;
-                rdfs:comment "Detector that distinguishes the position of the waves (photons or particles) in a 1D strip (line with a certain thickness) in space by using an array of pixels which measure the waves independently." .
+                rdfs:comment "Detector that distinguishes the position of the waves (photons or particles) in a 1D strip (line with a certain thickness) in space by using an array of pixels which measure the waves independently." ;
+                rdfs:label "strip detector" .
 
 
 ###  https://w3id.org/PaN/ESRFET#technique_property
 :technique_property rdf:type owl:Class ;
                     rdfs:comment "A characteristic or feature that describes what an experimental technique can do, how it works, or what kind of information it provides (like resolution, sensitivity, or the type of data it collects)." ,
-                                 "All the ranges of the object properties with experimental technique as domain." .
+                                 "All the ranges of the object properties with experimental technique as domain." ;
+                    rdfs:label "technique property" .
 
 
 ###  https://w3id.org/PaN/ESRFET#tomography
 :tomography rdf:type owl:Class ;
             rdfs:subClassOf :space_time ;
             rdfs:comment "Many images of the sample under different orientations from which a 3D volume can be reconstructed" ,
-                         "Measure sample characteristics is 3D by measuring characteristics in 2D or 1D projection under many orientations." .
+                         "Measure sample characteristics is 3D by measuring characteristics in 2D or 1D projection under many orientations." ;
+            rdfs:label "tomography" .
 
 
 ###  https://w3id.org/PaN/ESRFET#total_electrons
 :total_electrons rdf:type owl:Class ;
                  rdfs:subClassOf :cascade_of_events_being_detected ;
-                 rdfs:comment "Detecting all electrons emitted after atomic core excitation together (photo-electrons, Auger electrons and secondary electrons)" .
+                 rdfs:comment "Detecting all electrons emitted after atomic core excitation together (photo-electrons, Auger electrons and secondary electrons)" ;
+                 rdfs:label "total electrons" .
 
 
 ###  https://w3id.org/PaN/ESRFET#transmission
 :transmission rdf:type owl:Class ;
               rdfs:subClassOf :cascade_of_events_being_detected ;
-              rdfs:comment "Detect incident photon or particles after passing through the sample without interaction" .
+              rdfs:comment "Detect incident photon or particles after passing through the sample without interaction" ;
+              rdfs:label "transmission" .
 
 
 ###  https://w3id.org/PaN/ESRFET#ultra_cryogenic_temperature
 :ultra_cryogenic_temperature rdf:type owl:Class ;
                              rdfs:subClassOf :sample_temperature ;
                              rdfs:comment "< 1 K" ,
-                                          "Dilution refrigerators, quantum experiments" .
+                                          "Dilution refrigerators, quantum experiments" ;
+                             rdfs:label "ultra-cryogenic temperature" .
 
 
 ###  https://w3id.org/PaN/ESRFET#ultra_extreme_temperature
 :ultra_extreme_temperature rdf:type owl:Class ;
                            rdfs:subClassOf :sample_temperature ;
                            rdfs:comment "> 10⁷ K" ,
-                                        "Stellar cores, thermonuclear explosions" .
+                                        "Stellar cores, thermonuclear explosions" ;
+                           rdfs:label "ultra-extreme temperature" .
 
 
 ###  https://w3id.org/PaN/ESRFET#ultra_high_vacuum
@@ -3612,6 +3732,7 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
                    rdfs:subClassOf :sample_pressure ;
                    rdfs:comment "1 × 10⁻¹⁰ – 1 × 10⁻⁷ Pa" ,
                                 "Particle accelerators, electron microscopy" ;
+                   rdfs:label "ultra-high vacuum" ;
                    <http://www.w3.org/2004/02/skos/core#altLabel> "UHV" .
 
 
@@ -3622,17 +3743,20 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
 
 Q-Range (Å−1) = 0.0001 - 0.01
 
-Ultra Large structural features: large aggregates, clusters, and larger pores""" .
+Ultra Large structural features: large aggregates, clusters, and larger pores""" ;
+                           rdfs:label "ultra-large length scales" .
 
 
 ###  https://w3id.org/PaN/ESRFET#unmodified_beam
 :unmodified_beam rdf:type owl:Class ;
-                 rdfs:subClassOf :primary_beam_modification .
+                 rdfs:subClassOf :primary_beam_modification ;
+                 rdfs:label "unmodified beam" .
 
 
 ###  https://w3id.org/PaN/ESRFET#vertical_linear_polarization
 :vertical_linear_polarization rdf:type owl:Class ;
-                              rdfs:subClassOf :polarization .
+                              rdfs:subClassOf :polarization ;
+                              rdfs:label "vertical linear polarization" .
 
 
 ###  https://w3id.org/PaN/ESRFET#very_high_pressure
@@ -3640,6 +3764,7 @@ Ultra Large structural features: large aggregates, clusters, and larger pores"""
                     rdfs:subClassOf :sample_pressure ;
                     rdfs:comment "1 × 10⁹ – 1 × 10¹¹ Pa" ,
                                  "Deep Earth conditions, mineral physics" ;
+                    rdfs:label "very high pressure" ;
                     <http://www.w3.org/2004/02/skos/core#altLabel> "VHP" .
 
 
@@ -3647,29 +3772,34 @@ Ultra Large structural features: large aggregates, clusters, and larger pores"""
 :very_high_temperature rdf:type owl:Class ;
                        rdfs:subClassOf :sample_temperature ;
                        rdfs:comment "2,000 – 5,000 K" ,
-                                    "Arc plasmas, re-entry heating" .
+                                    "Arc plasmas, re-entry heating" ;
+                       rdfs:label "very high temperature" .
 
 
 ###  https://w3id.org/PaN/ESRFET#visual_spectrum
 :visual_spectrum rdf:type owl:Class ;
-                 rdfs:subClassOf :named_photon_energy_ranges .
+                 rdfs:subClassOf :named_photon_energy_ranges ;
+                 rdfs:label "visual spectrum" .
 
 
 ###  https://w3id.org/PaN/ESRFET#wavelength_dispersive_detector
 :wavelength_dispersive_detector rdf:type owl:Class ;
                                 rdfs:subClassOf :detector_type ;
-                                rdfs:comment "Detector that distinguishes the energy of the waves (photons or particles) it measures with a crystal monochromator which separates the energies in space." .
+                                rdfs:comment "Detector that distinguishes the energy of the waves (photons or particles) it measures with a crystal monochromator which separates the energies in space." ;
+                                rdfs:label "wavelength-dispersive detector" .
 
 
 ###  https://w3id.org/PaN/ESRFET#white_beam
 :white_beam rdf:type owl:Class ;
             rdfs:subClassOf :photon_energy_bandwidth ;
-            rdfs:comment "Photon energy bandwidth is greater than ???" .
+            rdfs:comment "Photon energy bandwidth is greater than ???" ;
+            rdfs:label "white beam" .
 
 
 ###  https://w3id.org/PaN/ESRFET#x-ray
 :x-ray rdf:type owl:Class ;
-       rdfs:subClassOf :named_photon_energy_ranges .
+       rdfs:subClassOf :named_photon_energy_ranges ;
+       rdfs:label "X-ray" .
 
 
 ###  https://w3id.org/PaN/ESRFET#3DXRD
@@ -3706,6 +3836,7 @@ Ultra Large structural features: large aggregates, clusters, and larger pores"""
 ###  https://w3id.org/PaN/ESRFET#ESRF
 :ESRF rdf:type owl:NamedIndividual ,
                <http://xmlns.com/foaf/0.1/Organization> ;
+      rdfs:label "ESRF" ;
       rdfs:seeAlso <https://ror.org/02550n020> ;
       <http://xmlns.com/foaf/0.1/homepage> <http://www.esrf.fr> ;
       <http://xmlns.com/foaf/0.1/name> "ESRF" .
@@ -3714,6 +3845,7 @@ Ultra Large structural features: large aggregates, clusters, and larger pores"""
 ###  https://w3id.org/PaN/ESRFET#person/GKoumoutsos
 <https://w3id.org/PaN/ESRFET#person/GKoumoutsos> rdf:type owl:NamedIndividual ,
                                                           <http://xmlns.com/foaf/0.1/Person> ;
+                                                 rdfs:label "Giannis Koumoutsos" ;
                                                  rdfs:seeAlso <https://orcid.org/0009-0000-6215-8493> ;
                                                  <http://xmlns.com/foaf/0.1/mbox> "koumoutsosgian@yahoo.gr"^^rdfs:Literal ;
                                                  <http://xmlns.com/foaf/0.1/name> "Giannis Koumoutsos" .
@@ -3723,6 +3855,7 @@ Ultra Large structural features: large aggregates, clusters, and larger pores"""
 <https://w3id.org/PaN/ESRFET#person/LBroche> rdf:type owl:NamedIndividual ,
                                                       <http://xmlns.com/foaf/0.1/Person> ;
                                              <http://schema.org/affiliation> :ESRF ;
+                                             rdfs:label "Ludovic Broche" ;
                                              rdfs:seeAlso <https://orcid.org/0000-0001-7704-0762> ;
                                              <http://xmlns.com/foaf/0.1/mbox> "dau-pydev@esrf.fr" ;
                                              <http://xmlns.com/foaf/0.1/name> "Ludovic Broche" .
@@ -3732,6 +3865,7 @@ Ultra Large structural features: large aggregates, clusters, and larger pores"""
 <https://w3id.org/PaN/ESRFET#person/MBodin> rdf:type owl:NamedIndividual ,
                                                      <http://xmlns.com/foaf/0.1/Person> ;
                                             <http://schema.org/affiliation> :ESRF ;
+                                            rdfs:label "Marjolaine Bodin Ligeon" ;
                                             rdfs:seeAlso <https://orcid.org/0000-0003-0321-3952> ;
                                             <http://xmlns.com/foaf/0.1/mbox> "dau-pydev@esrf.fr" ;
                                             <http://xmlns.com/foaf/0.1/name> "Marjolaine Bodin Ligeon" .
@@ -3741,6 +3875,7 @@ Ultra Large structural features: large aggregates, clusters, and larger pores"""
 <https://w3id.org/PaN/ESRFET#person/POAutran> rdf:type owl:NamedIndividual ,
                                                        <http://xmlns.com/foaf/0.1/Person> ;
                                               <http://schema.org/affiliation> :ESRF ;
+                                              rdfs:label "Pierre-Olivier Autran" ;
                                               rdfs:seeAlso <https://orcid.org/0000-0003-4600-6371> ;
                                               <http://xmlns.com/foaf/0.1/mbox> "dau-pydev@esrf.fr" ;
                                               <http://xmlns.com/foaf/0.1/name> "Pierre-Olivier Autran" .
@@ -3750,6 +3885,7 @@ Ultra Large structural features: large aggregates, clusters, and larger pores"""
 <https://w3id.org/PaN/ESRFET#person/WDeNolf> rdf:type owl:NamedIndividual ,
                                                       <http://xmlns.com/foaf/0.1/Person> ;
                                              <http://schema.org/affiliation> :ESRF ;
+                                             rdfs:label "Wout De Nolf" ;
                                              rdfs:seeAlso <https://orcid.org/0000-0003-2258-9402> ;
                                              <http://xmlns.com/foaf/0.1/mbox> "dau-pydev@esrf.fr"^^rdfs:Literal ;
                                              <http://xmlns.com/foaf/0.1/name> "Wout De Nolf" .

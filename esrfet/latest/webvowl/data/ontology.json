@@ -33,7 +33,7 @@
       "contributor" : [ {
         "identifier" : "contributor",
         "language" : "undefined",
-        "value" : "https://w3id.org/PaN/ESRFET#person/LBroche",
+        "value" : "https://w3id.org/PaN/ESRFET#person/MBodin",
         "type" : "iri"
       }, {
         "identifier" : "contributor",
@@ -43,7 +43,7 @@
       }, {
         "identifier" : "contributor",
         "language" : "undefined",
-        "value" : "https://w3id.org/PaN/ESRFET#person/MBodin",
+        "value" : "https://w3id.org/PaN/ESRFET#person/LBroche",
         "type" : "iri"
       } ],
       "created" : [ {
@@ -64,17 +64,17 @@
         "value" : "2025-09-06",
         "type" : "label"
       } ],
-      "abstract" : [ {
-        "identifier" : "abstract",
-        "language" : "undefined",
-        "value" : "The ESRFET ontology describes beamline experimental techniques at ESRF to enhance the FAIRness of experimental metadata. It supports semantic interoperability and reasoning over relationships between techniques.",
-        "type" : "label"
-      } ],
       "preferredNamespaceUri" : [ {
         "identifier" : "preferredNamespaceUri",
         "language" : "undefined",
         "value" : "https://w3id.org/PaN/ESRFET",
         "type" : "iri"
+      } ],
+      "abstract" : [ {
+        "identifier" : "abstract",
+        "language" : "undefined",
+        "value" : "The ESRFET ontology describes beamline experimental techniques at ESRF to enhance the FAIRness of experimental metadata. It supports semantic interoperability and reasoning over relationships between techniques.",
+        "type" : "label"
       } ],
       "versionInfo" : [ {
         "identifier" : "versionInfo",
@@ -548,10 +548,10 @@
     "id" : "91",
     "type" : "owl:Class"
   }, {
-    "id" : "181",
+    "id" : "309",
     "type" : "owl:Class"
   }, {
-    "id" : "309",
+    "id" : "181",
     "type" : "owl:Class"
   }, {
     "id" : "375",
@@ -581,10 +581,10 @@
     "id" : "166",
     "type" : "owl:Class"
   }, {
-    "id" : "379",
+    "id" : "307",
     "type" : "owl:Class"
   }, {
-    "id" : "307",
+    "id" : "379",
     "type" : "owl:Class"
   }, {
     "id" : "46",
@@ -638,10 +638,10 @@
     "id" : "385",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "386",
+    "id" : "174",
     "type" : "owl:Class"
   }, {
-    "id" : "174",
+    "id" : "386",
     "type" : "owl:Class"
   }, {
     "id" : "179",
@@ -650,10 +650,10 @@
     "id" : "387",
     "type" : "owl:Class"
   }, {
-    "id" : "351",
+    "id" : "41",
     "type" : "owl:Class"
   }, {
-    "id" : "41",
+    "id" : "351",
     "type" : "owl:Class"
   }, {
     "id" : "355",
@@ -713,10 +713,10 @@
     "id" : "66",
     "type" : "owl:Class"
   }, {
-    "id" : "52",
+    "id" : "44",
     "type" : "owl:Class"
   }, {
-    "id" : "44",
+    "id" : "52",
     "type" : "owl:Class"
   }, {
     "id" : "263",
@@ -833,11 +833,11 @@
     "id" : "62",
     "type" : "owl:Class"
   }, {
-    "id" : "292",
-    "type" : "owl:Class"
-  }, {
     "id" : "451",
     "type" : "owl:intersectionOf"
+  }, {
+    "id" : "292",
+    "type" : "owl:Class"
   }, {
     "id" : "457",
     "type" : "owl:intersectionOf"
@@ -865,7 +865,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "near_edge"
+      "IRI-based" : "near_edge",
+      "undefined" : "near edge"
     },
     "comment" : {
       "undefined" : "Incident energy is scanned of a range <200 eV"
@@ -877,7 +878,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "detected_photon_energy_window"
+      "IRI-based" : "detected_photon_energy_window",
+      "undefined" : "detected photon energy window"
     },
     "subClasses" : [ "13", "14", "15" ],
     "comment" : {
@@ -933,7 +935,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "extreme_temperature"
+      "IRI-based" : "extreme_temperature",
+      "undefined" : "extreme temperature"
     },
     "comment" : {
       "undefined" : "Fusion plasmas, stellar photospheres, inertial confinement"
@@ -988,7 +991,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "right_circular_polarization"
+      "IRI-based" : "right_circular_polarization",
+      "undefined" : "right circular polarization"
     },
     "id" : "30",
     "superClasses" : [ "31" ]
@@ -997,7 +1001,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "ultra_cryogenic_temperature"
+      "IRI-based" : "ultra_cryogenic_temperature",
+      "undefined" : "ultra-cryogenic temperature"
     },
     "comment" : {
       "undefined" : "Dilution refrigerators, quantum experiments"
@@ -1009,7 +1014,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "powder_sample"
+      "IRI-based" : "powder_sample",
+      "undefined" : "powder sample"
     },
     "comment" : {
       "undefined" : "A powder is a collection of tiny, separate crystalline particles with random orientations."
@@ -1043,11 +1049,12 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "technique_property"
+      "IRI-based" : "technique_property",
+      "undefined" : "technique property"
     },
     "subClasses" : [ "37", "38", "39", "40", "34", "41", "42" ],
     "comment" : {
-      "undefined" : "All the ranges of the object properties with experimental technique as domain."
+      "undefined" : "A characteristic or feature that describes what an experimental technique can do, how it works, or what kind of information it provides (like resolution, sensitivity, or the type of data it collects)."
     },
     "id" : "36"
   }, {
@@ -1055,7 +1062,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "detector_type"
+      "IRI-based" : "detector_type",
+      "undefined" : "detector type"
     },
     "subClasses" : [ "45", "46", "47", "48", "49", "50" ],
     "comment" : {
@@ -1068,35 +1076,14 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "detection_as_a_function_of_time"
+      "IRI-based" : "detection_as_a_function_of_time",
+      "undefined" : "detection as a function of time"
     },
     "comment" : {
       "undefined" : "Used to describe techniques that involve time-resolved measurements"
     },
     "id" : "53",
     "superClasses" : [ "38" ]
-  }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#XSPCT",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "annotations" : {
-      "prefLabel" : [ {
-        "identifier" : "prefLabel",
-        "language" : "undefined",
-        "value" : "X-ray Speckle Phase-Contrast Tomography",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "XSPCT",
-      "undefined" : "XSPCT"
-    },
-    "intersection" : [ "4" ],
-    "comment" : {
-      "undefined" : "X-ray Speckle Phase-Contrast Tomography (XSPCT) measures phase shifts by tracking speckle pattern distortions as the sample rotates, enabling 3D imaging of weakly absorbing materials and providing both phase and dark-field contrast, which is a measure for sample (in)homogeneity within one detector pixel."
-    },
-    "attributes" : [ "intersection" ],
-    "id" : "56"
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#HiP-CT",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -1116,6 +1103,28 @@
     "intersection" : [ "4" ],
     "comment" : {
       "undefined" : "Hierarchical Phase-Contrast Tomography (HiP-CT) measures X-ray phase-contrast projections at multiple spatial resolutions to reconstruct 3D images spanning from macroscopic to microscopic scales, enabling multiscale analysis of complex internal structures."
+    },
+    "attributes" : [ "intersection" ],
+    "id" : "56"
+  }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#XSPCT",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "annotations" : {
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "undefined",
+        "value" : "X-ray Speckle Phase-Contrast Tomography",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "XSPCT",
+      "undefined" : "XSPCT"
+    },
+    "intersection" : [ "4" ],
+    "comment" : {
+      "undefined" : "X-ray Speckle Phase-Contrast Tomography (XSPCT) measures phase shifts by tracking speckle pattern distortions as the sample rotates, enabling 3D imaging of weakly absorbing materials and providing both phase and dark-field contrast, which is a measure for sample (in)homogeneity within one detector pixel."
     },
     "attributes" : [ "intersection" ],
     "id" : "57"
@@ -1167,7 +1176,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "sample_input_property"
+      "IRI-based" : "sample_input_property",
+      "undefined" : "sample input property"
     },
     "subClasses" : [ "27", "76", "77", "78", "79" ],
     "comment" : {
@@ -1210,10 +1220,11 @@
       } ]
     },
     "label" : {
-      "IRI-based" : "low_overpressure"
+      "IRI-based" : "low_overpressure",
+      "undefined" : "low overpressure"
     },
     "comment" : {
-      "undefined" : "autoclaves, compressed gases"
+      "undefined" : "1 × 10⁵ – 1 × 10⁷ Pa"
     },
     "id" : "81",
     "superClasses" : [ "79" ]
@@ -1244,7 +1255,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "single_crystal_sample"
+      "IRI-based" : "single_crystal_sample",
+      "undefined" : "single-crystal sample"
     },
     "comment" : {
       "undefined" : "A solid material in which the component atoms are arranged in a definite pattern and whose surface regularity reflects its internal symmetry."
@@ -1277,7 +1289,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "detected_photon_property"
+      "IRI-based" : "detected_photon_property",
+      "undefined" : "detected photon property"
     },
     "subClasses" : [ "31", "11", "86", "87", "88" ],
     "comment" : {
@@ -1324,7 +1337,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "high_angular_resolution"
+      "IRI-based" : "high_angular_resolution",
+      "undefined" : "high angular resolution"
     },
     "comment" : {
       "undefined" : "Relative angular resolution (Δ2θ/2θ) <= 5e-4. The angle is the scattering angle with respect to the primary beam."
@@ -1359,7 +1373,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "polarization"
+      "IRI-based" : "polarization",
+      "undefined" : "polarization"
     },
     "subClasses" : [ "98", "99", "30", "100" ],
     "id" : "31",
@@ -1391,7 +1406,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "sample_incident_angle"
+      "IRI-based" : "sample_incident_angle",
+      "undefined" : "sample incident angle"
     },
     "subClasses" : [ "102" ],
     "comment" : {
@@ -1413,12 +1429,12 @@
       "altLabel" : [ {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "SXDM",
+        "value" : "Scanning X-ray Diffraction Microscopy",
         "type" : "label"
       }, {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "Scanning X-ray Diffraction Microscopy",
+        "value" : "SXDM",
         "type" : "label"
       }, {
         "identifier" : "altLabel",
@@ -1443,7 +1459,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "narrow_photon_energy_window"
+      "IRI-based" : "narrow_photon_energy_window",
+      "undefined" : "narrow photon energy window"
     },
     "comment" : {
       "undefined" : "Only photons in a band at or below the core-hole lifetime broadening of one emission line are counted."
@@ -1464,12 +1481,12 @@
       "altLabel" : [ {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "n-XRF",
+        "value" : "Nano-XRF",
         "type" : "label"
       }, {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "Nano-XRF",
+        "value" : "n-XRF",
         "type" : "label"
       } ]
     },
@@ -1496,7 +1513,8 @@
       } ]
     },
     "label" : {
-      "IRI-based" : "medium_vacuum"
+      "IRI-based" : "medium_vacuum",
+      "undefined" : "medium vacuum"
     },
     "comment" : {
       "undefined" : "1 × 10⁻³ – 100 Pa"
@@ -1508,7 +1526,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "UV"
+      "IRI-based" : "UV",
+      "undefined" : "ultraviolet"
     },
     "id" : "106",
     "superClasses" : [ "107" ]
@@ -1591,17 +1610,17 @@
       "altLabel" : [ {
         "identifier" : "altLabel",
         "language" : "undefined",
+        "value" : "SCD",
+        "type" : "label"
+      }, {
+        "identifier" : "altLabel",
+        "language" : "undefined",
         "value" : "SC-XRD",
         "type" : "label"
       }, {
         "identifier" : "altLabel",
         "language" : "undefined",
         "value" : "SXRD",
-        "type" : "label"
-      }, {
-        "identifier" : "altLabel",
-        "language" : "undefined",
-        "value" : "SCD",
         "type" : "label"
       } ]
     },
@@ -1620,7 +1639,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "large_length_scales"
+      "IRI-based" : "large_length_scales",
+      "undefined" : "large length scales"
     },
     "comment" : {
       "undefined" : "Length Scale d (Å) = 10 – 1000\n\nQ-Range (Å−1) = 0.01 – 0.1\n\nLarge structural features: supramolecular structures, particle sizes, and shapes"
@@ -1632,7 +1652,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "multi_sample_spatial_resolution"
+      "IRI-based" : "multi_sample_spatial_resolution",
+      "undefined" : "multi sample spatial resolution"
     },
     "comment" : {
       "undefined" : "Detect at different resolutions."
@@ -1717,10 +1738,11 @@
       } ]
     },
     "label" : {
-      "IRI-based" : "high_vacuum"
+      "IRI-based" : "high_vacuum",
+      "undefined" : "high vacuum"
     },
     "comment" : {
-      "undefined" : "Thin film deposition, mass spectrometry"
+      "undefined" : "1 × 10⁻⁷ – 1 × 10⁻³ Pa"
     },
     "id" : "97",
     "superClasses" : [ "79" ]
@@ -1737,7 +1759,8 @@
       } ]
     },
     "label" : {
-      "IRI-based" : "extreme_pressure"
+      "IRI-based" : "extreme_pressure",
+      "undefined" : "extreme pressure"
     },
     "comment" : {
       "undefined" : "> 1 × 10¹¹ Pa"
@@ -1749,7 +1772,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "point_detector"
+      "IRI-based" : "point_detector",
+      "undefined" : "point detector"
     },
     "comment" : {
       "undefined" : "Detector that cannot distinguish the position of the waves (photons or particles) in space."
@@ -1783,7 +1807,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "sample_spatial_resolution_achieved_on_detection"
+      "IRI-based" : "sample_spatial_resolution_achieved_on_detection",
+      "undefined" : "sample spatial resolution achieved on detection"
     },
     "comment" : {
       "undefined" : "Sample properties are measured with a resolution in space determined by the detection mechanism (e.g. detector resolution or beam size)."
@@ -1796,7 +1821,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "atomic_core_excitation"
+      "IRI-based" : "atomic_core_excitation",
+      "undefined" : "atomic core excitation"
     },
     "comment" : {
       "undefined" : "Detecting any of the results after atomic core excitation (fluorescence, photo-electrons or auger-electrons)"
@@ -1831,7 +1857,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "white_beam"
+      "IRI-based" : "white_beam",
+      "undefined" : "white beam"
     },
     "comment" : {
       "undefined" : "Photon energy bandwidth is greater than ???"
@@ -1843,7 +1870,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "DAC"
+      "IRI-based" : "DAC",
+      "undefined" : "diamond anvil cell"
     },
     "comment" : {
       "undefined" : "Diamond Anvil Cell to apply pressure on the sample"
@@ -1898,7 +1926,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "primary_beam_modification"
+      "IRI-based" : "primary_beam_modification",
+      "undefined" : "primary beam modification"
     },
     "subClasses" : [ "159", "160", "161" ],
     "id" : "78",
@@ -1930,7 +1959,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "biological_sample"
+      "IRI-based" : "biological_sample",
+      "undefined" : "biological sample"
     },
     "comment" : {
       "undefined" : "Any material taken from a living organism or made of biological molecules, such as cells, tissues, membranes, proteins, nucleic acid, DNA, or viruses"
@@ -1963,7 +1993,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "experimental_technique"
+      "IRI-based" : "experimental_technique",
+      "undefined" : "experimental technique"
     },
     "subClasses" : [ "164", "111", "165", "23", "125", "28", "166", "167", "168", "58", "158", "169", "170", "83", "55", "60", "62", "64", "66", "68", "70", "72", "74", "44", "52", "3", "6", "8", "10", "17", "19", "22", "25", "171", "172", "173", "174", "175", "176", "177", "178", "103", "179", "180", "181", "182", "183", "184", "185", "186", "187", "188", "189", "190", "108", "109", "191" ],
     "comment" : {
@@ -2041,7 +2072,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "disperse_incident_energy_in_space"
+      "IRI-based" : "disperse_incident_energy_in_space",
+      "undefined" : "disperse incident energy in space"
     },
     "comment" : {
       "undefined" : "Disperse incident wave photons in space with a polychromator (e.g. elliptically curved crystal in Bragg or Laue geometry)."
@@ -2074,7 +2106,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "individual_specimen"
+      "IRI-based" : "individual_specimen",
+      "undefined" : "individual specimen"
     },
     "comment" : {
       "undefined" : "A method of data collection where measuring one sample providse enough data that can be analyzed. You don't necessarily need many. Although might still do it for static purposes (e.g. measuring several lungs)."
@@ -2109,7 +2142,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "macro_sample_spatial_resolution"
+      "IRI-based" : "macro_sample_spatial_resolution",
+      "undefined" : "macro sample spatial resolution"
     },
     "comment" : {
       "undefined" : "Sample properties are measured with a resolution in space greater than 100 micron."
@@ -2121,7 +2155,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "scanning_imaging"
+      "IRI-based" : "scanning_imaging",
+      "undefined" : "scanning imaging"
     },
     "comment" : {
       "undefined" : "Measure sample characteristics in a 2D plane in space by why of moving the sample."
@@ -2133,7 +2168,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "full_photon_energy_window"
+      "IRI-based" : "full_photon_energy_window",
+      "undefined" : "full photon energy window"
     },
     "comment" : {
       "undefined" : "All detected photons are counted, without selecting a specific emission line."
@@ -2188,7 +2224,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "vertical_linear_polarization"
+      "IRI-based" : "vertical_linear_polarization",
+      "undefined" : "vertical linear polarization"
     },
     "id" : "100",
     "superClasses" : [ "31" ]
@@ -2197,7 +2234,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "electrons"
+      "IRI-based" : "electrons",
+      "undefined" : "electrons"
     },
     "id" : "223",
     "superClasses" : [ "40" ]
@@ -2248,7 +2286,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "detected_electron_property"
+      "IRI-based" : "detected_electron_property",
+      "undefined" : "detected electron property"
     },
     "subClasses" : [ "113" ],
     "comment" : {
@@ -2261,7 +2300,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "atmospheric_pressure"
+      "IRI-based" : "atmospheric_pressure",
+      "undefined" : "atmospheric pressure"
     },
     "comment" : {
       "undefined" : "~1 × 10⁵ Pa (101 325 Pa)"
@@ -2273,7 +2313,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "electron_count"
+      "IRI-based" : "electron_count",
+      "undefined" : "electron count"
     },
     "comment" : {
       "undefined" : "The total number of electrons emitted from a sample or detected by a sensor during a measurement interval."
@@ -2307,10 +2348,11 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "full-field_imaging"
+      "IRI-based" : "full-field_imaging",
+      "undefined" : "full-field imaging"
     },
     "comment" : {
-      "undefined" : "Measure sample characteristics in a 2D plane in space by why of detection."
+      "undefined" : "Image of the sample in a single measurement (no motion of beam, sample or detector)"
     },
     "id" : "232",
     "superClasses" : [ "212" ]
@@ -2319,7 +2361,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "grating"
+      "IRI-based" : "grating",
+      "undefined" : "grating"
     },
     "comment" : {
       "undefined" : "X-ray beam goes through an absorbing periodic structured material."
@@ -2357,7 +2400,8 @@
         } ]
       },
       "labels" : {
-        "IRI-based" : "ESRF"
+        "IRI-based" : "ESRF",
+        "undefined" : "ESRF"
       }
     } ],
     "attributes" : [ "external" ],
@@ -2367,10 +2411,11 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "moderately_high_temperature"
+      "IRI-based" : "moderately_high_temperature",
+      "undefined" : "moderately high temperature"
     },
     "comment" : {
-      "undefined" : "300 – 1,000 K"
+      "undefined" : "Industrial heating, some combustion"
     },
     "id" : "141",
     "superClasses" : [ "27" ]
@@ -2400,7 +2445,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "strip_detector"
+      "IRI-based" : "strip_detector",
+      "undefined" : "strip detector"
     },
     "comment" : {
       "undefined" : "Detector that distinguishes the position of the waves (photons or particles) in a 1D strip (line with a certain thickness) in space by using an array of pixels which measure the waves independently."
@@ -2412,7 +2458,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "refraction"
+      "IRI-based" : "refraction",
+      "undefined" : "refraction"
     },
     "comment" : {
       "undefined" : "Detect waves (photons or particles) which are redirected as a result of passing from one medium to another."
@@ -2424,7 +2471,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "shock_compression"
+      "IRI-based" : "shock_compression",
+      "undefined" : "shock compression"
     },
     "comment" : {
       "undefined" : "High strain rates (~10^6 to 10^9 s⁻¹)."
@@ -2436,7 +2484,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "sample_compression"
+      "IRI-based" : "sample_compression",
+      "undefined" : "sample compression"
     },
     "subClasses" : [ "117", "121" ],
     "id" : "118",
@@ -2469,7 +2518,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "low_temperature"
+      "IRI-based" : "low_temperature",
+      "undefined" : "low temperature"
     },
     "comment" : {
       "undefined" : "77 – 300 K"
@@ -2481,7 +2531,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "hard_x-ray"
+      "IRI-based" : "hard_x-ray",
+      "undefined" : "hard X-ray"
     },
     "id" : "256",
     "superClasses" : [ "107" ]
@@ -2490,7 +2541,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "micro_sample_spatial_resolution"
+      "IRI-based" : "micro_sample_spatial_resolution",
+      "undefined" : "micro sample spatial resolution"
     },
     "comment" : {
       "undefined" : "Sample properties are measured with a resolution in space between 0.5 and 500 micron."
@@ -2516,7 +2568,7 @@
     "comment" : {
       "undefined" : "Deprecated as a relative resolution in scattering angle is a more common way, in which can we talk about angles and not Q which should be reflected in the name of the property."
     },
-    "attributes" : [ "deprecated", "equivalent" ],
+    "attributes" : [ "equivalent", "deprecated" ],
     "id" : "92",
     "superClasses" : [ "91" ]
   }, {
@@ -2618,7 +2670,8 @@
       } ]
     },
     "label" : {
-      "IRI-based" : "low_vacuum"
+      "IRI-based" : "low_vacuum",
+      "undefined" : "low vacuum"
     },
     "comment" : {
       "undefined" : "Industrial vacuum, rough pumping"
@@ -2643,7 +2696,7 @@
     },
     "intersection" : [ "4" ],
     "comment" : {
-      "undefined" : "Two definitions seem to exist for SIXES:\nSakurai et al. (1988): XAS with a Si(Li) detector.\nSimionovici et al. (2000): XRF maps at a few incident energies.\nThe second definition is chosen for this technique."
+      "undefined" : "Selectively Induced X-ray Emission Spectroscopy (SIXES) measures element- and state-specific X-ray emission by selectively exciting particular electronic states, recording a limited number of scanning X-ray fluorescence (S-XRF) maps at selected incident energies. This approach provides detailed insights into the electronic structure and chemical environment of complex materials while reducing data volume compared to full XANES mapping."
     },
     "attributes" : [ "intersection" ],
     "id" : "276"
@@ -2664,7 +2717,7 @@
       "undefined" : "NFS"
     },
     "comment" : {
-      "undefined" : "Nuclear Forward Scattering (NFS) measures the time-resolved resonant scattering of synchrotron-generated X-rays in the forward direction, extracting hyperfine parameters (e.g. isomer shift, quadrupole splitting, magnetic splitting) from the temporal interference pattern."
+      "undefined" : "Time-domain analog of Mössbauer spectroscopy"
     },
     "id" : "189",
     "superClasses" : [ "4" ]
@@ -2695,7 +2748,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "area_detector"
+      "IRI-based" : "area_detector",
+      "undefined" : "area detector"
     },
     "comment" : {
       "undefined" : "Detector that distinguishes the position of the waves (photons or particles) in a 2D plane in space by using an array of pixels which measure the waves independently."
@@ -2707,7 +2761,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "sample_type"
+      "IRI-based" : "sample_type",
+      "undefined" : "sample type"
     },
     "subClasses" : [ "163", "33", "85", "291", "292" ],
     "comment" : {
@@ -2753,7 +2808,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "sample_incident_angle_smaller_than_critical_angle"
+      "IRI-based" : "sample_incident_angle_smaller_than_critical_angle",
+      "undefined" : "sample incident angle smaller than critical angle"
     },
     "comment" : {
       "undefined" : "The angle between the incident wave (photons or particles) and the sample surface is below the critical angle for reflection."
@@ -2765,7 +2821,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "left_circular_polarization"
+      "IRI-based" : "left_circular_polarization",
+      "undefined" : "left circular polarization"
     },
     "id" : "98",
     "superClasses" : [ "31" ]
@@ -2807,7 +2864,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "high_detected_photon_energy_resolution"
+      "IRI-based" : "high_detected_photon_energy_resolution",
+      "undefined" : "high detected photon energy resolution"
     },
     "comment" : {
       "undefined" : "The energy of the detected photons is resolved to the natural linewidth of an emission line or better (typically 1 eV or less). For example with a crystal analyzer, a dispersive crystal or a transition-edge sensor. This is not the energy bandwidth of the incident beam, and it does not select which photons are counted."
@@ -2863,7 +2921,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "fluorescence"
+      "IRI-based" : "fluorescence",
+      "undefined" : "fluorescence"
     },
     "comment" : {
       "undefined" : "Detecting one result after atomic core excitation (fluorescence)"
@@ -2875,7 +2934,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "photon_count"
+      "IRI-based" : "photon_count",
+      "undefined" : "photon count"
     },
     "id" : "86",
     "superClasses" : [ "12" ]
@@ -2906,7 +2966,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "diffusion"
+      "IRI-based" : "diffusion",
+      "undefined" : "diffusion"
     },
     "comment" : {
       "undefined" : "Also referred to as \"dark-field\"."
@@ -2918,7 +2979,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "small_length_scales"
+      "IRI-based" : "small_length_scales",
+      "undefined" : "small length scales"
     },
     "comment" : {
       "undefined" : "Length Scale d (Å) = 1 – 10\n\nQ-Range (Å−1) = 0.1 – 2.5\n\nSmall structural features: Atomic distances, crystal lattice spacings, molecular packing"
@@ -2930,7 +2992,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "photon_energy"
+      "IRI-based" : "photon_energy",
+      "undefined" : "photon energy"
     },
     "comment" : {
       "undefined" : "Counting photons and their energy by semiconductors"
@@ -3029,7 +3092,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "visual_spectrum"
+      "IRI-based" : "visual_spectrum",
+      "undefined" : "visual spectrum"
     },
     "id" : "334",
     "superClasses" : [ "107" ]
@@ -3059,10 +3123,11 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "ambient_temperature"
+      "IRI-based" : "ambient_temperature",
+      "undefined" : "ambient temperature"
     },
     "comment" : {
-      "undefined" : "Reference: 20–25 °C"
+      "undefined" : "~300 K"
     },
     "id" : "139",
     "superClasses" : [ "27" ]
@@ -3114,7 +3179,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "sample_pressure"
+      "IRI-based" : "sample_pressure",
+      "undefined" : "sample pressure"
     },
     "subClasses" : [ "128", "355", "272", "356", "228", "357", "358", "81", "95", "97" ],
     "id" : "79",
@@ -3232,7 +3298,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "laminography"
+      "IRI-based" : "laminography",
+      "undefined" : "laminography"
     },
     "comment" : {
       "undefined" : "Many images of the sample under different orientations from which a 3D volume can be reconstructed. The rotation axis is titled with respect to the primary beam."
@@ -3266,7 +3333,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "detection_as_a_function_of_incident_energy"
+      "IRI-based" : "detection_as_a_function_of_incident_energy",
+      "undefined" : "detection as a function of incident energy"
     },
     "subClasses" : [ "0", "267", "263" ],
     "comment" : {
@@ -3430,7 +3498,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "wavelength_dispersive_detector"
+      "IRI-based" : "wavelength_dispersive_detector",
+      "undefined" : "wavelength-dispersive detector"
     },
     "comment" : {
       "undefined" : "Detector that distinguishes the energy of the waves (photons or particles) it measures with a crystal monochromator which separates the energies in space."
@@ -3442,7 +3511,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "cascade_of_events_being_detected"
+      "IRI-based" : "cascade_of_events_being_detected",
+      "undefined" : "cascade of events being detected"
     },
     "subClasses" : [ "319", "148", "323", "147", "312", "244", "316", "305", "303", "309", "307" ],
     "comment" : {
@@ -3455,7 +3525,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "serial_screening"
+      "IRI-based" : "serial_screening",
+      "undefined" : "serial screening"
     },
     "comment" : {
       "undefined" : "A method of data collection where many samples of the same kind are streaming through the sample input (e.g. X-ray beam), one at a time. Measuring only one does not provide enough data that can be analyzed, you need many."
@@ -3498,12 +3569,12 @@
       "altLabel" : [ {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "Phase-Contrast X-ray Imaging",
+        "value" : "PCXI",
         "type" : "label"
       }, {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "PCXI",
+        "value" : "Phase-Contrast X-ray Imaging",
         "type" : "label"
       } ]
     },
@@ -3585,7 +3656,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "detection_resolution"
+      "IRI-based" : "detection_resolution",
+      "undefined" : "detection resolution"
     },
     "subClasses" : [ "296", "119", "90", "284", "92", "288" ],
     "comment" : {
@@ -3593,6 +3665,20 @@
     },
     "id" : "91",
     "superClasses" : [ "41" ]
+  }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#diffraction",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "diffraction",
+      "undefined" : "diffraction"
+    },
+    "subClasses" : [ "351" ],
+    "comment" : {
+      "undefined" : "Detecting interference of elastically scattering photons or particles"
+    },
+    "id" : "309",
+    "superClasses" : [ "37" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#XEOL",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -3614,19 +3700,6 @@
     },
     "id" : "181",
     "superClasses" : [ "4" ]
-  }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#diffraction",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "diffraction"
-    },
-    "subClasses" : [ "351" ],
-    "comment" : {
-      "undefined" : "Detecting interference of elastically scattering photons or particles"
-    },
-    "id" : "309",
-    "superClasses" : [ "37" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#PB-XPCI",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -3805,7 +3878,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "named_photon_energy_ranges"
+      "IRI-based" : "named_photon_energy_ranges",
+      "undefined" : "named photon energy ranges"
     },
     "subClasses" : [ "349", "256", "354", "334", "345", "106" ],
     "id" : "107",
@@ -3832,18 +3906,6 @@
     "id" : "166",
     "superClasses" : [ "4" ]
   }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#simultanious_reference",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "simultanious_reference"
-    },
-    "comment" : {
-      "undefined" : "Detect a reference compound or primary beam profile at the same time as measuring the actual sample."
-    },
-    "id" : "379",
-    "superClasses" : [ "38" ]
-  }, {
     "iri" : "https://w3id.org/PaN/ESRFET#reflection",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
@@ -3856,7 +3918,8 @@
       } ]
     },
     "label" : {
-      "IRI-based" : "reflection"
+      "IRI-based" : "reflection",
+      "undefined" : "reflection"
     },
     "comment" : {
       "undefined" : "Detect waves (photons or particles) which are reflected of the interface between two media."
@@ -3864,11 +3927,25 @@
     "id" : "307",
     "superClasses" : [ "37" ]
   }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#simultanious_reference",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "simultanious_reference",
+      "undefined" : "simultaneous reference"
+    },
+    "comment" : {
+      "undefined" : "Detect a reference compound or primary beam profile at the same time as measuring the actual sample."
+    },
+    "id" : "379",
+    "superClasses" : [ "38" ]
+  }, {
     "iri" : "https://w3id.org/PaN/ESRFET#energy_dispersive_detector",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "energy_dispersive_detector"
+      "IRI-based" : "energy_dispersive_detector",
+      "undefined" : "energy-dispersive detector"
     },
     "comment" : {
       "undefined" : "Detector that distinguishes the energy of the waves (photons or particles) it measures with a semiconductor material which seperates energies based on the electrical current they generate in the semiconductor material."
@@ -3880,7 +3957,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "laser"
+      "IRI-based" : "laser",
+      "undefined" : "laser"
     },
     "id" : "380",
     "superClasses" : [ "40" ]
@@ -3889,7 +3967,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "imaging"
+      "IRI-based" : "imaging",
+      "undefined" : "imaging"
     },
     "subClasses" : [ "232", "211" ],
     "id" : "212",
@@ -3899,7 +3978,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "ramp_compression"
+      "IRI-based" : "ramp_compression",
+      "undefined" : "ramp compression"
     },
     "comment" : {
       "undefined" : "Lower strain rates (~10^3 to 10^6 s⁻¹)"
@@ -3911,7 +3991,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "transmission"
+      "IRI-based" : "transmission",
+      "undefined" : "transmission"
     },
     "comment" : {
       "undefined" : "Detect incident photon or particles after passing through the sample without interaction"
@@ -4030,7 +4111,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "photo_electrons"
+      "IRI-based" : "photo_electrons",
+      "undefined" : "photoelectrons"
     },
     "comment" : {
       "undefined" : "Detecting one result after atomic core excitation (photo electrons)"
@@ -4042,7 +4124,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "detection_as_a_function_of_limited_number_of_incident_energies"
+      "IRI-based" : "detection_as_a_function_of_limited_number_of_incident_energies",
+      "undefined" : "detection as a function of limited number of incident energies"
     },
     "id" : "267",
     "superClasses" : [ "1" ]
@@ -4051,7 +4134,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "very_high_temperature"
+      "IRI-based" : "very_high_temperature",
+      "undefined" : "very high temperature"
     },
     "comment" : {
       "undefined" : "2,000 – 5,000 K"
@@ -4145,18 +4229,6 @@
     "attributes" : [ "intersection" ],
     "id" : "385"
   }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#sample_spatial_resolution_achieved_on_input",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "sample_spatial_resolution_achieved_on_input"
-    },
-    "comment" : {
-      "undefined" : "Sample properties are measured with a resolution in space determined by the sample input."
-    },
-    "id" : "386",
-    "superClasses" : [ "124" ]
-  }, {
     "iri" : "https://w3id.org/PaN/ESRFET#CMS",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
@@ -4177,6 +4249,19 @@
     },
     "id" : "174",
     "superClasses" : [ "4" ]
+  }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#sample_spatial_resolution_achieved_on_input",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "sample_spatial_resolution_achieved_on_input",
+      "undefined" : "sample spatial resolution achieved on input"
+    },
+    "comment" : {
+      "undefined" : "Sample properties are measured with a resolution in space determined by the sample input."
+    },
+    "id" : "386",
+    "superClasses" : [ "124" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#MAD",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -4203,7 +4288,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "pink_beam"
+      "IRI-based" : "pink_beam",
+      "undefined" : "pink beam"
     },
     "comment" : {
       "undefined" : "Photon energy bandwidth is between ???"
@@ -4211,20 +4297,12 @@
     "id" : "387",
     "superClasses" : [ "155" ]
   }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "diffraction_of_elastic_scattering"
-    },
-    "id" : "351",
-    "superClasses" : [ "309" ]
-  }, {
     "iri" : "https://w3id.org/PaN/ESRFET#detected_cascade_of_events_property",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "detected_cascade_of_events_property"
+      "IRI-based" : "detected_cascade_of_events_property",
+      "undefined" : "detected cascade of events property"
     },
     "subClasses" : [ "12", "114", "91" ],
     "comment" : {
@@ -4232,6 +4310,16 @@
     },
     "id" : "41",
     "superClasses" : [ "36" ]
+  }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "diffraction_of_elastic_scattering",
+      "undefined" : "diffraction of elastic scattering"
+    },
+    "id" : "351",
+    "superClasses" : [ "309" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#ultra_high_vacuum",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -4245,10 +4333,11 @@
       } ]
     },
     "label" : {
-      "IRI-based" : "ultra_high_vacuum"
+      "IRI-based" : "ultra_high_vacuum",
+      "undefined" : "ultra-high vacuum"
     },
     "comment" : {
-      "undefined" : "Particle accelerators, electron microscopy"
+      "undefined" : "1 × 10⁻¹⁰ – 1 × 10⁻⁷ Pa"
     },
     "id" : "355",
     "superClasses" : [ "79" ]
@@ -4257,7 +4346,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "detection_as_a_function_of_limited_number_of_sample_to_detector_distance"
+      "IRI-based" : "detection_as_a_function_of_limited_number_of_sample_to_detector_distance",
+      "undefined" : "detection as a function of limited number of sample-to-detector distance"
     },
     "id" : "145",
     "superClasses" : [ "146" ]
@@ -4266,7 +4356,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "magnetic_field"
+      "IRI-based" : "magnetic_field",
+      "undefined" : "magnetic field"
     },
     "id" : "388",
     "superClasses" : [ "40" ]
@@ -4275,7 +4366,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "detection_as_a_function_of_sample_to_detector_distance"
+      "IRI-based" : "detection_as_a_function_of_sample_to_detector_distance",
+      "undefined" : "detection as a function of sample-to-detector distance"
     },
     "subClasses" : [ "145" ],
     "id" : "146",
@@ -4294,7 +4386,12 @@
       "altLabel" : [ {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "CXD",
+        "value" : "Coherent X-ray Diffraction",
+        "type" : "label"
+      }, {
+        "identifier" : "altLabel",
+        "language" : "undefined",
+        "value" : "Coherent X-ray Diffraction Imaging",
         "type" : "label"
       }, {
         "identifier" : "altLabel",
@@ -4304,12 +4401,7 @@
       }, {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "Coherent X-ray Diffraction",
-        "type" : "label"
-      }, {
-        "identifier" : "altLabel",
-        "language" : "undefined",
-        "value" : "Coherent X-ray Diffraction Imaging",
+        "value" : "CXD",
         "type" : "label"
       } ]
     },
@@ -4327,7 +4419,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "sample_temperature"
+      "IRI-based" : "sample_temperature",
+      "undefined" : "sample temperature"
     },
     "subClasses" : [ "150", "153", "132", "134", "26", "137", "139", "141", "32" ],
     "id" : "27",
@@ -4337,7 +4430,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "unmodified_beam"
+      "IRI-based" : "unmodified_beam",
+      "undefined" : "unmodified beam"
     },
     "id" : "159",
     "superClasses" : [ "78" ]
@@ -4346,7 +4440,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "monochromatic_beam"
+      "IRI-based" : "monochromatic_beam",
+      "undefined" : "monochromatic beam"
     },
     "comment" : {
       "undefined" : "Photon energy bandwidth is smaller than ???"
@@ -4358,7 +4453,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "partial_photon_energy_window"
+      "IRI-based" : "partial_photon_energy_window",
+      "undefined" : "partial photon energy window"
     },
     "comment" : {
       "undefined" : "Only photons in a part of the emission spectrum are counted, for example one or more emission lines selected with a region of interest."
@@ -4370,7 +4466,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "infrared"
+      "IRI-based" : "infrared",
+      "undefined" : "infrared"
     },
     "id" : "349",
     "superClasses" : [ "107" ]
@@ -4387,7 +4484,8 @@
       } ]
     },
     "label" : {
-      "IRI-based" : "high_pressure"
+      "IRI-based" : "high_pressure",
+      "undefined" : "high pressure"
     },
     "comment" : {
       "undefined" : "1 × 10⁷ – 1 × 10⁹ Pa"
@@ -4443,7 +4541,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "speckle_pattern"
+      "IRI-based" : "speckle_pattern",
+      "undefined" : "speckle pattern"
     },
     "comment" : {
       "undefined" : "X-ray beam goes through a structured material (e.g. sandpaper)."
@@ -4455,10 +4554,11 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "ultra_extreme_temperature"
+      "IRI-based" : "ultra_extreme_temperature",
+      "undefined" : "ultra-extreme temperature"
     },
     "comment" : {
-      "undefined" : "> 10⁷ K"
+      "undefined" : "Stellar cores, thermonuclear explosions"
     },
     "id" : "153",
     "superClasses" : [ "27" ]
@@ -4467,7 +4567,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "cryogenic_temperature"
+      "IRI-based" : "cryogenic_temperature",
+      "undefined" : "cryogenic temperature"
     },
     "comment" : {
       "undefined" : "1 - 77 K"
@@ -4511,7 +4612,8 @@
         } ]
       },
       "labels" : {
-        "IRI-based" : "person/MBodin"
+        "IRI-based" : "person/MBodin",
+        "undefined" : "Marjolaine Bodin Ligeon"
       }
     }, {
       "iri" : "https://w3id.org/PaN/ESRFET#person/POAutran",
@@ -4543,7 +4645,8 @@
         } ]
       },
       "labels" : {
-        "IRI-based" : "person/POAutran"
+        "IRI-based" : "person/POAutran",
+        "undefined" : "Pierre-Olivier Autran"
       }
     }, {
       "iri" : "https://w3id.org/PaN/ESRFET#person/GKoumoutsos",
@@ -4569,7 +4672,8 @@
         } ]
       },
       "labels" : {
-        "IRI-based" : "person/GKoumoutsos"
+        "IRI-based" : "person/GKoumoutsos",
+        "undefined" : "Giannis Koumoutsos"
       }
     }, {
       "iri" : "https://w3id.org/PaN/ESRFET#person/LBroche",
@@ -4601,7 +4705,8 @@
         } ]
       },
       "labels" : {
-        "IRI-based" : "person/LBroche"
+        "IRI-based" : "person/LBroche",
+        "undefined" : "Ludovic Broche"
       }
     }, {
       "iri" : "https://w3id.org/PaN/ESRFET#person/WDeNolf",
@@ -4633,7 +4738,8 @@
         } ]
       },
       "labels" : {
-        "IRI-based" : "person/WDeNolf"
+        "IRI-based" : "person/WDeNolf",
+        "undefined" : "Wout De Nolf"
       }
     } ],
     "attributes" : [ "external" ],
@@ -4682,27 +4788,6 @@
     "id" : "66",
     "superClasses" : [ "4" ]
   }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#XLD",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "annotations" : {
-      "prefLabel" : [ {
-        "identifier" : "prefLabel",
-        "language" : "undefined",
-        "value" : "X-ray Linear Dichroism",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "XLD",
-      "undefined" : "XLD"
-    },
-    "comment" : {
-      "undefined" : "X-ray Linear Dichroism (XLD) measures the difference in X-ray absorption for linearly polarized light oriented along different crystallographic axes, providing information on electronic anisotropy and orbital ordering."
-    },
-    "id" : "52",
-    "superClasses" : [ "4" ]
-  }, {
     "iri" : "https://w3id.org/PaN/ESRFET#TR-USAXS",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
@@ -4724,11 +4809,33 @@
     "id" : "44",
     "superClasses" : [ "4" ]
   }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#XLD",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "annotations" : {
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "undefined",
+        "value" : "X-ray Linear Dichroism",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "XLD",
+      "undefined" : "XLD"
+    },
+    "comment" : {
+      "undefined" : "X-ray Linear Dichroism (XLD) measures the difference in X-ray absorption for linearly polarized light oriented along different crystallographic axes, providing information on electronic anisotropy and orbital ordering."
+    },
+    "id" : "52",
+    "superClasses" : [ "4" ]
+  }, {
     "iri" : "https://w3id.org/PaN/ESRFET#extended",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "extended"
+      "IRI-based" : "extended",
+      "undefined" : "extended"
     },
     "comment" : {
       "undefined" : "Incident energy is scanned over a range > 200 eV"
@@ -4740,7 +4847,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "space_time"
+      "IRI-based" : "space_time",
+      "undefined" : "space-time"
     },
     "subClasses" : [ "53", "1", "118", "372", "364", "124", "379", "212", "146", "207" ],
     "comment" : {
@@ -4796,7 +4904,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "polycrystalline_sample"
+      "IRI-based" : "polycrystalline_sample",
+      "undefined" : "polycrystalline sample"
     },
     "comment" : {
       "undefined" : "A polycrystalline material is composed of many small single crystals (grains) with different orientations joined together."
@@ -4852,7 +4961,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "absorption"
+      "IRI-based" : "absorption",
+      "undefined" : "absorption"
     },
     "attributes" : [ "equivalent" ],
     "id" : "148",
@@ -4906,7 +5016,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "sample_input"
+      "IRI-based" : "sample_input",
+      "undefined" : "sample input"
     },
     "subClasses" : [ "223", "156", "422", "155", "380", "107", "388" ],
     "comment" : {
@@ -4919,7 +5030,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "auger_electrons"
+      "IRI-based" : "auger_electrons",
+      "undefined" : "Auger electrons"
     },
     "comment" : {
       "undefined" : "Detecting one result after atomic core excitation (auger electrons)"
@@ -4975,7 +5087,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "sample_spatial_resolution"
+      "IRI-based" : "sample_spatial_resolution",
+      "undefined" : "sample spatial resolution"
     },
     "subClasses" : [ "386", "208", "269", "123", "406", "130" ],
     "comment" : {
@@ -4988,7 +5101,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "photon_direction_with_respect_to_primary_beam"
+      "IRI-based" : "photon_direction_with_respect_to_primary_beam",
+      "undefined" : "photon direction with respect to primary beam"
     },
     "comment" : {
       "undefined" : "Not sure we need this. This was XRPD (angular dispersive) vs. ED-XRPD (energy dispersive)."
@@ -5021,7 +5135,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "high_temperature"
+      "IRI-based" : "high_temperature",
+      "undefined" : "high temperature"
     },
     "comment" : {
       "undefined" : "Metallurgy, refractory studies"
@@ -5110,7 +5225,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "horizontal_linear_polarization"
+      "IRI-based" : "horizontal_linear_polarization",
+      "undefined" : "horizontal linear polarization"
     },
     "id" : "99",
     "superClasses" : [ "31" ]
@@ -5127,10 +5243,11 @@
       } ]
     },
     "label" : {
-      "IRI-based" : "very_high_pressure"
+      "IRI-based" : "very_high_pressure",
+      "undefined" : "very high pressure"
     },
     "comment" : {
-      "undefined" : "1 × 10⁹ – 1 × 10¹¹ Pa"
+      "undefined" : "Deep Earth conditions, mineral physics"
     },
     "id" : "356",
     "superClasses" : [ "79" ]
@@ -5139,7 +5256,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "photon_energy_bandwidth"
+      "IRI-based" : "photon_energy_bandwidth",
+      "undefined" : "photon energy bandwidth"
     },
     "subClasses" : [ "154", "390", "387" ],
     "id" : "155",
@@ -5149,7 +5267,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "soft_x-ray"
+      "IRI-based" : "soft_x-ray",
+      "undefined" : "soft X-ray"
     },
     "id" : "345",
     "superClasses" : [ "107" ]
@@ -5158,7 +5277,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "tomography"
+      "IRI-based" : "tomography",
+      "undefined" : "tomography"
     },
     "subClasses" : [ "363" ],
     "comment" : {
@@ -5171,7 +5291,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "charged_particles"
+      "IRI-based" : "charged_particles",
+      "undefined" : "charged particles"
     },
     "comment" : {
       "undefined" : "For example protons or helium ions"
@@ -5272,7 +5393,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "analyzer_crystal"
+      "IRI-based" : "analyzer_crystal",
+      "undefined" : "analyzer crystal"
     },
     "comment" : {
       "undefined" : "Detect photons with an analyzer crystal set at the Bragg diffraction condition which reduces the angular and energy spread of the photons before they reach the detector."
@@ -5327,7 +5449,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "ultra_large_length_scales"
+      "IRI-based" : "ultra_large_length_scales",
+      "undefined" : "ultra-large length scales"
     },
     "comment" : {
       "undefined" : "Length Scale d (Å) = 1000 - 10000\n\nQ-Range (Å−1) = 0.0001 - 0.01\n\nUltra Large structural features: large aggregates, clusters, and larger pores"
@@ -5339,7 +5462,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "nano_sample_spatial_resolution"
+      "IRI-based" : "nano_sample_spatial_resolution",
+      "undefined" : "nano sample spatial resolution"
     },
     "comment" : {
       "undefined" : "Sample properties are measured with a resolution in space between 0.5 and 500 nanometer."
@@ -5359,7 +5483,8 @@
       } ]
     },
     "label" : {
-      "IRI-based" : "extreme_high_vacuum"
+      "IRI-based" : "extreme_high_vacuum",
+      "undefined" : "extreme-high vacuum"
     },
     "comment" : {
       "undefined" : "Used in fundamental physics, surface science"
@@ -5388,18 +5513,6 @@
     "id" : "62",
     "superClasses" : [ "4" ]
   }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#chemical_solution",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "chemical_solution"
-    },
-    "comment" : {
-      "undefined" : "A homogeneous mixture of solutes dissolved in a solvent."
-    },
-    "id" : "292",
-    "superClasses" : [ "34" ]
-  }, {
     "iri" : "https://w3id.org/PaN/ESRFET#TXRF",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
@@ -5421,6 +5534,19 @@
     },
     "attributes" : [ "intersection" ],
     "id" : "451"
+  }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#chemical_solution",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "chemical_solution",
+      "undefined" : "chemical solution"
+    },
+    "comment" : {
+      "undefined" : "A homogeneous mixture of solutes dissolved in a solvent."
+    },
+    "id" : "292",
+    "superClasses" : [ "34" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#ED-XRF",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -5492,7 +5618,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "total_electrons"
+      "IRI-based" : "total_electrons",
+      "undefined" : "total electrons"
     },
     "comment" : {
       "undefined" : "Detecting all electrons emitted after atomic core excitation together (photo-electrons, Auger electrons and secondary electrons)"
@@ -5504,7 +5631,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "x-ray"
+      "IRI-based" : "x-ray",
+      "undefined" : "X-ray"
     },
     "id" : "354",
     "superClasses" : [ "107" ]
@@ -6304,7 +6432,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "range" : "41",
     "label" : {
-      "IRI-based" : "measures_interaction_result_property"
+      "IRI-based" : "measures_interaction_result_property",
+      "undefined" : "measures interaction result property"
     },
     "domain" : "4",
     "comment" : {
@@ -6337,7 +6466,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "range" : "37",
     "label" : {
-      "IRI-based" : "measures_result_of_interaction"
+      "IRI-based" : "measures_result_of_interaction",
+      "undefined" : "measures result of interaction"
     },
     "domain" : "4",
     "comment" : {
@@ -6405,7 +6535,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "range" : "42",
     "label" : {
-      "IRI-based" : "measures_with_a_detector_type"
+      "IRI-based" : "measures_with_a_detector_type",
+      "undefined" : "measures with a detector type"
     },
     "domain" : "4",
     "attributes" : [ "object" ],
@@ -6965,7 +7096,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "range" : "38",
     "label" : {
-      "IRI-based" : "measures_as_a_function_of"
+      "IRI-based" : "measures_as_a_function_of",
+      "undefined" : "measures as a function of"
     },
     "domain" : "4",
     "comment" : {
@@ -6988,7 +7120,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "range" : "39",
     "label" : {
-      "IRI-based" : "requires_sample_input_property"
+      "IRI-based" : "requires_sample_input_property",
+      "undefined" : "requires sample input property"
     },
     "domain" : "4",
     "attributes" : [ "object" ],
@@ -7013,7 +7146,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "range" : "42",
     "label" : {
-      "IRI-based" : "measures_transmission_with_detector_type"
+      "IRI-based" : "measures_transmission_with_detector_type",
+      "undefined" : "measures transmission with detector type"
     },
     "domain" : "303",
     "attributes" : [ "object" ],
@@ -7023,7 +7157,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "range" : "40",
     "label" : {
-      "IRI-based" : "requires_sample_input"
+      "IRI-based" : "requires_sample_input",
+      "undefined" : "requires sample input"
     },
     "domain" : "4",
     "comment" : {
@@ -7236,7 +7371,8 @@
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "range" : "34",
     "label" : {
-      "IRI-based" : "requires_sample_type"
+      "IRI-based" : "requires_sample_type",
+      "undefined" : "requires sample type"
     },
     "domain" : "4",
     "comment" : {
