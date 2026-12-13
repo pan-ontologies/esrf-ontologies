@@ -18,12 +18,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - XES: semantic definition.
 - `rdfs:label` for all classes, object properties and individuals that had none.
 - `rdfs:comment` for all classes and object properties that had none.
+- New `characteristic_x-ray_emission` equivalent to deprecated `fluorescence` (IUPAC Gold Book).
 
 ### Changed
 
 - KES, PB-XPCI, PCI, XGI and XSPCI: use `imaging` instead of the PaNET `imaging` technique.
 - HR-XRPD: add `analyzer_crystal` and use `high_angular_resolution` instead of `high_precision_in_Q_space`.
 - `soft_x-ray` and `hard_x-ray`: subclasses of `x-ray`.
+- ED-XRF, EDS, FF-XRF, HERFD-XAS, MACRO-XRF, MICRO-XRF, NANO-XRF, PFY-XAS, PIXE, S-XRF, SIXES, TFY-XAS, TXRF, WDS, XES, XFCT and XRF: measure `characteristic_x-ray_emission` instead of `fluorescence`.
 - Vacuum ranges follow ISO 3529-1.
 - `macro_sample_spatial_resolution`: more than 500 µm instead of more than 100 µm.
 - `ramp_compression` and `shock_compression`: defined by the absence or presence of a shock front instead of strain rates.

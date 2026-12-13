@@ -501,6 +501,9 @@
         <Class IRI="#cascade_of_events_being_detected"/>
     </Declaration>
     <Declaration>
+        <Class IRI="#characteristic_x-ray_emission"/>
+    </Declaration>
+    <Declaration>
         <Class IRI="#charged_particles"/>
     </Declaration>
     <Declaration>
@@ -1181,7 +1184,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_with_a_detector_type"/>
@@ -1233,7 +1236,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_with_a_detector_type"/>
@@ -1373,7 +1376,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_with_a_detector_type"/>
@@ -1539,7 +1542,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -1757,7 +1760,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -1809,7 +1812,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -1861,7 +1864,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -1961,7 +1964,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -1983,7 +1986,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -2027,7 +2030,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -2097,7 +2100,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -2185,7 +2188,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -2229,7 +2232,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -2309,7 +2312,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_with_a_detector_type"/>
@@ -2453,7 +2456,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -2479,7 +2482,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -2689,7 +2692,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -2792,6 +2795,10 @@
     <EquivalentClasses>
         <Class IRI="#absorption"/>
         <Class IRI="#atomic_core_excitation"/>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#characteristic_x-ray_emission"/>
+        <Class IRI="#fluorescence"/>
     </EquivalentClasses>
     <EquivalentClasses>
         <Class IRI="#high_angular_resolution"/>
@@ -3112,6 +3119,10 @@
     <SubClassOf>
         <Class IRI="#cascade_of_events_being_detected"/>
         <Class IRI="#technique_property"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#characteristic_x-ray_emission"/>
+        <Class IRI="#cascade_of_events_being_detected"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#charged_particles"/>
@@ -3969,7 +3980,7 @@
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#EDS</IRI>
-        <Literal>EDS measures X-ray photons coming from a sample during electron irradition  with an energy dispersive detector and derives elemental composition from the energy of the fluorescence photons</Literal>
+        <Literal>EDS measures X-ray photons coming from a sample during electron irradiation with an energy dispersive detector and derives elemental composition from the energy of the characteristic X-ray photons</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -5871,6 +5882,16 @@ The second definition is chosen for this technique.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#characteristic_x-ray_emission</IRI>
+        <Literal>The technique detects the characteristic X-rays that atoms emit by radiative decay of a core hole (IUPAC Gold Book C00985). The sample input that creates the core hole can be photons (X-ray fluorescence), electrons or other charged particles. The emission includes the transitions from valence levels to the core hole. Non-radiative decay, the Auger effect, competes with it.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#characteristic_x-ray_emission</IRI>
+        <Literal>characteristic X-ray emission</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#charged_particles</IRI>
         <Literal>A beam of charged particles that irradiates the sample. For example, protons or helium ions.</Literal>
     </AnnotationAssertion>
@@ -6170,14 +6191,24 @@ In addition, experimental techniques are semantically defined by
         <Literal>extreme temperature</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <AnnotationProperty abbreviatedIRI="terms:isReplacedBy"/>
         <IRI>#fluorescence</IRI>
-        <Literal>Detecting one result after atomic core excitation (fluorescence)</Literal>
+        <IRI>#characteristic_x-ray_emission</IRI>
     </AnnotationAssertion>
     <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#fluorescence</IRI>
-        <Literal>fluorescence</Literal>
+        <Literal>Deprecated because ESRFET 2.1.0 and earlier used this class with a meaning that does not agree with the IUPAC definition. ESRFET used it for the X-rays that an atom emits when a core hole decays radiatively, as opposed to the Auger effect. Photons, electrons or other charged particles can make the core hole. The IUPAC term for this meaning is characteristic X-ray emission (IUPAC Gold Book C00985).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#fluorescence</IRI>
+        <Literal>Luminescence which occurs essentially only during the irradiation of a substance by electromagnetic radiation (IUPAC Gold Book F02453).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="owl:deprecated"/>
+        <IRI>#fluorescence</IRI>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
