@@ -5770,6 +5770,11 @@ The second definition is chosen for this technique.</Literal>
         <Literal>X-ray Speckle Phase-Contrast Tomography</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#absorption</IRI>
+        <Literal>The technique detects a result of the absorption of the sample input (photons or particles) by the sample. For example, the decrease of the transmitted intensity, or the photons or electrons that the sample emits after the absorption.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#absorption</IRI>
         <Literal>absorption</Literal>
@@ -5945,14 +5950,29 @@ The second definition is chosen for this technique.</Literal>
         <Literal>detection as a function of incident energy</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#detection_as_a_function_of_limited_number_of_incident_energies</IRI>
+        <Literal>The technique measures at a small number of selected incident photon or particle energies instead of a continuous energy scan. For example, just below and just above an absorption edge, where the difference between the two measurements gives the distribution of one element.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#detection_as_a_function_of_limited_number_of_incident_energies</IRI>
         <Literal>detection as a function of limited number of incident energies</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#detection_as_a_function_of_limited_number_of_sample_to_detector_distance</IRI>
+        <Literal>The technique measures at a small number of sample-to-detector distances. For example, in-line holograms recorded at a few propagation distances, from which the phase of the transmitted wave is retrieved.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#detection_as_a_function_of_limited_number_of_sample_to_detector_distance</IRI>
         <Literal>detection as a function of limited number of sample-to-detector distance</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#detection_as_a_function_of_sample_to_detector_distance</IRI>
+        <Literal>The technique measures as a function of the distance between the sample and the detector.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6000,6 +6020,11 @@ The second definition is chosen for this technique.</Literal>
         <Literal>diffraction</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#diffraction_of_elastic_scattering</IRI>
+        <Literal>The technique detects photons or particles that the sample scatters elastically. These photons or particles keep their energy. For example, the photons, neutrons or electrons that a crystal lattice diffracts, or that nanoparticles scatter at small angles.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#diffraction_of_elastic_scattering</IRI>
         <Literal>diffraction of elastic scattering</Literal>
@@ -6033,6 +6058,11 @@ The second definition is chosen for this technique.</Literal>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#electron_count</IRI>
         <Literal>electron count</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#electrons</IRI>
+        <Literal>Electrons as sample input: an electron beam irradiates the sample. For example, a focused or parallel electron beam from an electron gun.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6284,9 +6314,19 @@ Resolving power (Δ2θ/2θ)</Literal>
         <Literal>HV</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#horizontal_linear_polarization</IRI>
+        <Literal>The technique detects linearly polarized photons, with the electric field in the horizontal direction of the laboratory.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#horizontal_linear_polarization</IRI>
         <Literal>horizontal linear polarization</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#imaging</IRI>
+        <Literal>The technique measures sample properties as a function of the position on the sample, which gives an image of the sample. For example, full-field imaging or scanning imaging.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6333,9 +6373,19 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <Literal>large length scales</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#laser</IRI>
+        <Literal>Laser light as sample input. For example, laser pulses that excite, heat or compress the sample.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#laser</IRI>
         <Literal>laser</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#left_circular_polarization</IRI>
+        <Literal>The technique detects left circularly polarized photons. The names left and right have opposite meanings in the optics and the IEEE conventions.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6408,6 +6458,11 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <Literal>macro sample spatial resolution</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#magnetic_field</IRI>
+        <Literal>A magnetic field applied to the sample during the measurement.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#magnetic_field</IRI>
         <Literal>magnetic field</Literal>
@@ -6445,9 +6500,19 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <Literal>measures result of interaction</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#measures_transmission_with_detector_type</IRI>
+        <Literal>Relates the detected transmission to the type of detector that measures it. For example, an area detector that records the transmitted beam.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#measures_transmission_with_detector_type</IRI>
         <Literal>measures transmission with detector type</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#measures_with_a_detector_type</IRI>
+        <Literal>Relates an experimental technique to the type of detector that it uses. For example, an energy-dispersive detector.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6575,6 +6640,11 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <Literal>photoelectrons</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#photon_count</IRI>
+        <Literal>The technique counts the detected photons. The signal is the number of photons, or a quantity proportional to it at a fixed photon energy. For example, the current of an ionization chamber.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#photon_count</IRI>
         <Literal>photon count</Literal>
@@ -6598,6 +6668,11 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#photon_energy</IRI>
         <Literal>photon energy</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#photon_energy_bandwidth</IRI>
+        <Literal>The energy bandwidth of the incident photon beam.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6625,6 +6700,11 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <Literal>point detector</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#polarization</IRI>
+        <Literal>The technique measures the polarization of the detected photons.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#polarization</IRI>
         <Literal>polarization</Literal>
@@ -6648,6 +6728,11 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#powder_sample</IRI>
         <Literal>powder sample</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#primary_beam_modification</IRI>
+        <Literal>How an element in the primary beam structures its wavefront, or that no element does. For example, a grating, a diffuser that makes a speckle pattern, or no such element (unmodified beam). Focusing optics and monochromators are not primary beam modifications.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6700,6 +6785,11 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <Literal>requires sample input</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#requires_sample_input_property</IRI>
+        <Literal>Relates an experimental technique to a property of the sample input that it requires. For example, an unmodified beam or a monochromatic beam.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#requires_sample_input_property</IRI>
         <Literal>requires sample input property</Literal>
@@ -6720,9 +6810,19 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <Literal>requires sample type</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#right_circular_polarization</IRI>
+        <Literal>The technique detects right circularly polarized photons. The names left and right have opposite meanings in the optics and the IEEE conventions.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#right_circular_polarization</IRI>
         <Literal>right circular polarization</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#sample_compression</IRI>
+        <Literal>Compression of the sample during the measurement. For example, ramp or shock compression with laser-driven pressure pulses.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6770,6 +6870,11 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <Literal>sample input property</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#sample_pressure</IRI>
+        <Literal>The pressure on the sample or of the sample environment during the measurement. For example, high pressure in a diamond anvil cell.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#sample_pressure</IRI>
         <Literal>sample pressure</Literal>
@@ -6814,6 +6919,11 @@ and remove this class</Literal>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#sample_spatial_resolution_achieved_on_input</IRI>
         <Literal>sample spatial resolution achieved on input</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#sample_temperature</IRI>
+        <Literal>The temperature of the sample during the measurement. For example, cryogenic temperature to preserve a biological sample, or high temperature in a furnace.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -7049,9 +7159,19 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</L
         <Literal>ultra-large length scales</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#unmodified_beam</IRI>
+        <Literal>No element, such as a grating or a diffuser, structures the wavefront of the primary beam. Focusing optics and monochromators are allowed. With an unmodified beam, phase contrast comes only from free-space propagation between the sample and the detector.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#unmodified_beam</IRI>
         <Literal>unmodified beam</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#vertical_linear_polarization</IRI>
+        <Literal>The technique detects linearly polarized photons, with the electric field in the vertical direction of the laboratory.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
