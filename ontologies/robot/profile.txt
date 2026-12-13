@@ -7,7 +7,7 @@ INFO	equivalent_pair
 ERROR	illegal_use_of_built_in_vocabulary
 ERROR	label_formatting
 ERROR	label_whitespace
-INFO	missing_label
+ERROR	missing_label
 ERROR	missing_ontology_license
 ERROR	missing_ontology_title
 ERROR	misused_replaced_by
