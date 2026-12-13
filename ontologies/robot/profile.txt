@@ -1,6 +1,5 @@
 WARN	annotation_whitespace
 ERROR	deprecated_boolean_datatype
-WARN	deprecated_class_reference
 ERROR	deprecated_property_reference
 ERROR	duplicate_label
 WARN	equivalent_class_axiom_no_genus
@@ -15,6 +14,7 @@ ERROR	misused_replaced_by
 ERROR	multiple_equivalent_class_definitions
 WARN	multiple_equivalent_classes
 ERROR	multiple_labels
+ERROR	file:./queries/deprecated_class_reference.rq
 ERROR	file:./queries/duplicate_pref_label.rq
 ERROR	file:./queries/missing_comment.rq
 ERROR	file:./queries/missing_ontology_description.rq

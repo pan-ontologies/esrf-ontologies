@@ -1,0 +1,27 @@
+# # Deprecated Class Reference
+#
+# **Problem:** A class that is not deprecated uses a deprecated class in a
+# SubClassOf or EquivalentClasses axiom. The deprecated classes and their axioms
+# stay for backward compatibility. New axioms must not use them.
+#
+# **Solution:** Use the class that replaces the deprecated class
+# (see terms:isReplacedBy).
+
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT DISTINCT ?entity ?property ?value WHERE {
+  ?value owl:deprecated true .
+  ?entity a owl:Class .
+  VALUES ?property { rdfs:subClassOf owl:equivalentClass }
+  ?entity ?property ?expr .
+  # Follow intersections, unions and restrictions down to the deprecated class.
+  ?expr (owl:intersectionOf|owl:unionOf|rdf:rest|rdf:first|owl:someValuesFrom|owl:allValuesFrom|owl:onClass)* ?value .
+  FILTER (?entity != ?value)
+  FILTER NOT EXISTS { ?entity owl:deprecated true }
+  # An equivalence between a class and the deprecated class is the deprecation pattern.
+  FILTER NOT EXISTS { ?entity owl:equivalentClass ?value }
+  FILTER (!isBlank(?entity))
+}
+ORDER BY ?entity
