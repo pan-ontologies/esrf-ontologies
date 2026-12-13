@@ -49,6 +49,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `total_electrons`: no longer equivalent to `auger_electrons` or `photo_electrons`, it means all emitted electrons together.
 - TFY-XAS, PFY-XAS and HERFD-XAS are no longer equivalent.
 - SIXES: no longer inferred to be a child of HERFD-XAS.
+- `absorption`: no longer equivalent to `atomic_core_excitation`.
 - `small_length_scales`, `large_length_scales` and `ultra_large_length_scales`: the Q ranges agree with the d ranges (Q = 2π/d).
 
 ## [2.1.0]

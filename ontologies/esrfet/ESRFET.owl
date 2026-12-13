@@ -2793,10 +2793,6 @@
         </ObjectIntersectionOf>
     </EquivalentClasses>
     <EquivalentClasses>
-        <Class IRI="#absorption"/>
-        <Class IRI="#atomic_core_excitation"/>
-    </EquivalentClasses>
-    <EquivalentClasses>
         <Class IRI="#characteristic_x-ray_emission"/>
         <Class IRI="#fluorescence"/>
     </EquivalentClasses>
