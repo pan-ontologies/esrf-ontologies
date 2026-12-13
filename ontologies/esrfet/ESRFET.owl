@@ -6534,7 +6534,7 @@ Resolving power (Δ2θ/2θ)</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#measures_result_of_interaction</IRI>
-        <Literal>Relates an experimental technique to the result of the interaction that it detects. For example, fluorescence or diffraction.</Literal>
+        <Literal>Relates an experimental technique to the result of the interaction that it detects. For example, characteristic X-ray emission or diffraction.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6844,7 +6844,7 @@ Resolving power (Δ2θ/2θ)</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#requires_sample_type</IRI>
-        <Literal>Relates an experimental technique to the type of sample that it requires. For example, a powder sample or a single crystal sample. A technique that works with any type of sample has no such relation.</Literal>
+        <Literal>Relates an experimental technique to the type of sample that it requires. For example, a powder sample or a single-crystal sample. A technique that works with any type of sample has no such relation.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
