@@ -9,7 +9,7 @@ PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 SELECT DISTINCT ?entity ?property ?value WHERE {
   ?entity ?property ?value .
   FILTER (isLiteral(?value))
-  FILTER (regex(str(?value), "\\?\\?|\\bTODO\\b|\\bTBD\\b|\\bFIXME\\b|\\bXXX\\b|not sure", "i"))
+  FILTER (regex(str(?value), "\\?\\?|(^|[^A-Za-z0-9_])(TODO|TBD|FIXME|XXX)([^A-Za-z0-9_]|$)|not sure", "i"))
   FILTER (!isBlank(?entity))
 }
 ORDER BY ?entity
