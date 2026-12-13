@@ -501,6 +501,9 @@
         <Class IRI="#cascade_of_events_being_detected"/>
     </Declaration>
     <Declaration>
+        <Class IRI="#characteristic_x-ray_emission"/>
+    </Declaration>
+    <Declaration>
         <Class IRI="#charged_particles"/>
     </Declaration>
     <Declaration>
@@ -766,6 +769,9 @@
     </Declaration>
     <Declaration>
         <Class IRI="#shock_compression"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#simultaneous_reference"/>
     </Declaration>
     <Declaration>
         <Class IRI="#simultanious_reference"/>
@@ -1181,7 +1187,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_with_a_detector_type"/>
@@ -1233,7 +1239,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_with_a_detector_type"/>
@@ -1373,7 +1379,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_with_a_detector_type"/>
@@ -1539,7 +1545,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -1757,7 +1763,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -1809,7 +1815,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -1861,7 +1867,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -1961,7 +1967,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -1983,7 +1989,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -2027,7 +2033,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -2097,7 +2103,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -2185,7 +2191,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -2229,7 +2235,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -2309,7 +2315,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_with_a_detector_type"/>
@@ -2453,7 +2459,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -2479,7 +2485,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -2497,7 +2503,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_as_a_function_of"/>
-                <Class IRI="#simultanious_reference"/>
+                <Class IRI="#simultaneous_reference"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
@@ -2689,7 +2695,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
-                <Class IRI="#fluorescence"/>
+                <Class IRI="#characteristic_x-ray_emission"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#requires_sample_input"/>
@@ -2790,8 +2796,8 @@
         </ObjectIntersectionOf>
     </EquivalentClasses>
     <EquivalentClasses>
-        <Class IRI="#absorption"/>
-        <Class IRI="#atomic_core_excitation"/>
+        <Class IRI="#characteristic_x-ray_emission"/>
+        <Class IRI="#fluorescence"/>
     </EquivalentClasses>
     <EquivalentClasses>
         <Class IRI="#high_angular_resolution"/>
@@ -2844,6 +2850,10 @@
                 <Class IRI="#x-ray"/>
             </ObjectSomeValuesFrom>
         </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#simultaneous_reference"/>
+        <Class IRI="#simultanious_reference"/>
     </EquivalentClasses>
     <SubClassOf>
         <Class IRI="#ARPES"/>
@@ -3114,6 +3124,10 @@
         <Class IRI="#technique_property"/>
     </SubClassOf>
     <SubClassOf>
+        <Class IRI="#characteristic_x-ray_emission"/>
+        <Class IRI="#cascade_of_events_being_detected"/>
+    </SubClassOf>
+    <SubClassOf>
         <Class IRI="#charged_particles"/>
         <Class IRI="#sample_input"/>
     </SubClassOf>
@@ -3231,7 +3245,7 @@
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#hard_x-ray"/>
-        <Class IRI="#named_photon_energy_ranges"/>
+        <Class IRI="#x-ray"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#high_angular_resolution"/>
@@ -3466,6 +3480,10 @@
         <Class IRI="#sample_compression"/>
     </SubClassOf>
     <SubClassOf>
+        <Class IRI="#simultaneous_reference"/>
+        <Class IRI="#space_time"/>
+    </SubClassOf>
+    <SubClassOf>
         <Class IRI="#simultanious_reference"/>
         <Class IRI="#space_time"/>
     </SubClassOf>
@@ -3479,7 +3497,7 @@
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#soft_x-ray"/>
-        <Class IRI="#named_photon_energy_ranges"/>
+        <Class IRI="#x-ray"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#space_time"/>
@@ -3824,7 +3842,7 @@
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#DAC</IRI>
-        <Literal>Diamond Anvil Cell to apply pressure on the sample</Literal>
+        <Literal>A diamond anvil cell that applies pressure to the sample.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -3969,7 +3987,7 @@
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#EDS</IRI>
-        <Literal>EDS measures X-ray photons coming from a sample during electron irradition  with an energy dispersive detector and derives elemental composition from the energy of the fluorescence photons</Literal>
+        <Literal>EDS measures X-ray photons coming from a sample during electron irradiation with an energy dispersive detector and derives elemental composition from the energy of the characteristic X-ray photons</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -5165,6 +5183,11 @@ The second definition is chosen for this technique.</Literal>
         <Literal>Ultra-Small Angle X-ray Scattering</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#UV</IRI>
+        <Literal>Ultraviolet photons, with wavelengths of 10 nm to 400 nm (ISO 21348): energies of approximately 3.10 eV to 124 eV.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#UV</IRI>
         <Literal>ultraviolet</Literal>
@@ -5770,6 +5793,11 @@ The second definition is chosen for this technique.</Literal>
         <Literal>X-ray Speckle Phase-Contrast Tomography</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#absorption</IRI>
+        <Literal>The technique detects a result of the absorption of the sample input (photons or particles) by the sample. For example, a decrease of the transmitted intensity, photons or electrons that the sample emits after the absorption, or a temperature increase of the sample.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#absorption</IRI>
         <Literal>absorption</Literal>
@@ -5792,7 +5820,7 @@ The second definition is chosen for this technique.</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#analyzer_crystal</IRI>
-        <Literal>Detect photons with an analyzer crystal set at the Bragg diffraction condition which reduces the angular and energy spread of the photons before they reach the detector.</Literal>
+        <Literal>The technique detects photons or particles after an analyzer crystal. The crystal diffracts to the detector only the photons or particles in a narrow range of energy and direction (Bragg condition).</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -5802,7 +5830,7 @@ The second definition is chosen for this technique.</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#area_detector</IRI>
-        <Literal>Detector that distinguishes the position of the waves (photons or particles) in a 2D plane in space by using an array of pixels which measure the waves independently.</Literal>
+        <Literal>Detector that distinguishes the position of the waves (photons or particles) in a 2D plane in space. For example, an array of pixels that measure the waves independently.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -5812,7 +5840,7 @@ The second definition is chosen for this technique.</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#atmospheric_pressure</IRI>
-        <Literal>~1 × 10⁵ Pa (101 325 Pa)</Literal>
+        <Literal>~1 × 10⁵ Pa. The standard atmosphere is 101 325 Pa (IUPAC Gold Book S05906).</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -5822,7 +5850,7 @@ The second definition is chosen for this technique.</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#atomic_core_excitation</IRI>
-        <Literal>Detecting any of the results after atomic core excitation (fluorescence, photo-electrons or auger-electrons)</Literal>
+        <Literal>The technique detects a result of the excitation or ionization of core electrons of atoms in the sample. For example, characteristic X-rays, photoelectrons, Auger electrons, secondary electrons, or a change of the transmitted intensity at an absorption edge.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -5832,7 +5860,7 @@ The second definition is chosen for this technique.</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#auger_electrons</IRI>
-        <Literal>Detecting one result after atomic core excitation (auger electrons)</Literal>
+        <Literal>The technique detects the Auger electrons that atoms emit by non-radiative decay of a core hole.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -5852,7 +5880,7 @@ The second definition is chosen for this technique.</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#cascade_of_events_being_detected</IRI>
-        <Literal>The interaction between the sample and sample input(s) leads to a cascade of events, the result of which is being detected.</Literal>
+        <Literal>The interaction between the sample and the sample input causes a cascade of events. The technique detects a result of this cascade. For example, transmitted or scattered photons or particles, or the photons or electrons that the sample emits.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -5861,8 +5889,18 @@ The second definition is chosen for this technique.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#characteristic_x-ray_emission</IRI>
+        <Literal>The technique detects the characteristic X-rays that atoms emit by radiative decay of a core hole (IUPAC Gold Book C00985). The sample input that creates the core hole can be photons (X-ray fluorescence), electrons or other charged particles. The emission includes the transitions from valence levels to the core hole. Non-radiative decay, the Auger effect, competes with it.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#characteristic_x-ray_emission</IRI>
+        <Literal>characteristic X-ray emission</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#charged_particles</IRI>
-        <Literal>For example protons or helium ions</Literal>
+        <Literal>A beam of charged particles that irradiates the sample. For example, protons or helium ions.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -5882,7 +5920,7 @@ The second definition is chosen for this technique.</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#cryogenic_temperature</IRI>
-        <Literal>1 - 77 K</Literal>
+        <Literal>1 – 77 K: the temperatures of liquid helium and liquid nitrogen (IUPAC Gold Book C01424, cryogenic)</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -5897,7 +5935,7 @@ The second definition is chosen for this technique.</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#detected_cascade_of_events_property</IRI>
-        <Literal>The interaction between the sample and sample input(s) leads to a cascade of events, the result has properties which are being detected.</Literal>
+        <Literal>The interaction between the sample and the sample input causes a cascade of events. The technique measures a property of the detected photons or particles. For example, their number or their energy.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -5907,7 +5945,7 @@ The second definition is chosen for this technique.</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#detected_electron_property</IRI>
-        <Literal>The interaction between the sample and sample input(s) leads to a cascade of events, the result being electrons which properties are being measured.</Literal>
+        <Literal>The interaction between the sample and the sample input causes a cascade of events. The technique measures a property of the detected electrons.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -5917,7 +5955,7 @@ The second definition is chosen for this technique.</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#detected_photon_energy_window</IRI>
-        <Literal>Range of detected photon energies that is counted.</Literal>
+        <Literal>The range of photon energies in which the technique counts the detected photons.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -5927,7 +5965,7 @@ The second definition is chosen for this technique.</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#detected_photon_property</IRI>
-        <Literal>The interaction between the sample and sample input(s) leads to a cascade of events, the result being photons which properties are being measured.</Literal>
+        <Literal>The interaction between the sample and the sample input causes a cascade of events. The technique measures a property of the detected photons.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -5937,7 +5975,7 @@ The second definition is chosen for this technique.</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#detection_as_a_function_of_incident_energy</IRI>
-        <Literal>Detect as a function of the incident photon or particle energy</Literal>
+        <Literal>The technique measures as a function of the incident photon or particle energy.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -5945,14 +5983,29 @@ The second definition is chosen for this technique.</Literal>
         <Literal>detection as a function of incident energy</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#detection_as_a_function_of_limited_number_of_incident_energies</IRI>
+        <Literal>The technique measures at a small number of selected incident photon or particle energies instead of a continuous energy scan. For example, just below and just above an absorption edge, where the difference between the two measurements gives the distribution of one element.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#detection_as_a_function_of_limited_number_of_incident_energies</IRI>
         <Literal>detection as a function of limited number of incident energies</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#detection_as_a_function_of_limited_number_of_sample_to_detector_distance</IRI>
+        <Literal>The technique measures at a small number of sample-to-detector distances. For example, in-line holograms recorded at a few propagation distances, from which the phase of the transmitted wave is retrieved.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#detection_as_a_function_of_limited_number_of_sample_to_detector_distance</IRI>
         <Literal>detection as a function of limited number of sample-to-detector distance</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#detection_as_a_function_of_sample_to_detector_distance</IRI>
+        <Literal>The technique measures as a function of the distance between the sample and the detector.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -5962,7 +6015,7 @@ The second definition is chosen for this technique.</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#detection_as_a_function_of_time</IRI>
-        <Literal>Used to describe techniques that involve time-resolved measurements</Literal>
+        <Literal>The technique measures as a function of time.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -5972,7 +6025,7 @@ The second definition is chosen for this technique.</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#detection_resolution</IRI>
-        <Literal>The interaction between the sample and sample input(s) leads to a cascade of events, the resolution of the certain result properties are measured.</Literal>
+        <Literal>The resolution with which the technique measures a property of the detected photons or particles. Or the size of the structures in the sample that the technique resolves.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -5982,7 +6035,7 @@ The second definition is chosen for this technique.</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#detector_type</IRI>
-        <Literal>The interaction between the sample and sample input(s) leads to a cascade of events, the result has properties which are being detected with a detector that has certain characteristics.</Literal>
+        <Literal>The type of detector that the technique uses to detect the result of the interaction between the sample and the sample input.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -5992,12 +6045,17 @@ The second definition is chosen for this technique.</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#diffraction</IRI>
-        <Literal>Detecting interference of elastically scattering photons or particles</Literal>
+        <Literal>The technique detects photons or particles that the sample scatters coherently and elastically. The scattered waves interfere and give a diffraction pattern.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#diffraction</IRI>
         <Literal>diffraction</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#diffraction_of_elastic_scattering</IRI>
+        <Literal>The technique detects photons or particles that the sample scatters elastically. These photons or particles keep their energy. For example, the photons, neutrons or electrons that a crystal lattice diffracts, or that nanoparticles scatter at small angles.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6007,7 +6065,7 @@ The second definition is chosen for this technique.</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#diffusion</IRI>
-        <Literal>Also referred to as &quot;dark-field&quot;.</Literal>
+        <Literal>The technique detects photons or particles that the sample scatters at small angles, from structures that are smaller than the spatial resolution. This scattering spreads the beam. For example, the technique detects a decrease of the visibility of a grating pattern or of a speckle pattern. Another name for this signal is the dark-field signal.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6017,7 +6075,7 @@ The second definition is chosen for this technique.</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#disperse_incident_energy_in_space</IRI>
-        <Literal>Disperse incident wave photons in space with a polychromator (e.g. elliptically curved crystal in Bragg or Laue geometry).</Literal>
+        <Literal>The incident photons arrive at the sample with an energy that depends on their direction. For example, a polychromator: an elliptically curved crystal in Bragg or Laue geometry that focuses a band of energies on the sample.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6027,12 +6085,17 @@ The second definition is chosen for this technique.</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#electron_count</IRI>
-        <Literal>The total number of electrons emitted from a sample or detected by a sensor during a measurement interval.</Literal>
+        <Literal>The technique counts the detected electrons. The signal is the number of electrons, or a quantity proportional to it. For example, the drain current of the sample.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#electron_count</IRI>
         <Literal>electron count</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#electrons</IRI>
+        <Literal>Electrons as sample input: an electron beam irradiates the sample. For example, a focused or parallel electron beam from an electron gun.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6042,7 +6105,7 @@ The second definition is chosen for this technique.</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#energy_dispersive_detector</IRI>
-        <Literal>Detector that distinguishes the energy of the waves (photons or particles) it measures with a semiconductor material which seperates energies based on the electrical current they generate in the semiconductor material.</Literal>
+        <Literal>Detector that measures the energy of each detected photon or particle. For example, a semiconductor detector, in which the charge that a photon generates is proportional to its energy, or a transition-edge sensor.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6072,7 +6135,7 @@ In addition, experimental techniques are semantically defined by
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#extended</IRI>
-        <Literal>Incident energy is scanned over a range &gt; 200 eV</Literal>
+        <Literal>The technique scans the incident energy over a range of more than 200 eV.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6082,7 +6145,7 @@ In addition, experimental techniques are semantically defined by
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#extreme_high_vacuum</IRI>
-        <Literal>&lt; 1 × 10⁻¹⁰ Pa</Literal>
+        <Literal>&lt; 1 × 10⁻⁹ Pa (ISO 3529-1)</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6135,24 +6198,29 @@ In addition, experimental techniques are semantically defined by
         <Literal>extreme temperature</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <AnnotationProperty abbreviatedIRI="terms:isReplacedBy"/>
         <IRI>#fluorescence</IRI>
-        <Literal>Detecting one result after atomic core excitation (fluorescence)</Literal>
+        <IRI>#characteristic_x-ray_emission</IRI>
     </AnnotationAssertion>
     <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#fluorescence</IRI>
-        <Literal>fluorescence</Literal>
+        <Literal>Deprecated because ESRFET 2.1.0 and earlier used this class with a meaning that does not agree with the IUPAC definition. ESRFET used it for the X-rays that an atom emits when a core hole decays radiatively, as opposed to the Auger effect. Photons, electrons or other charged particles can make the core hole. The IUPAC term for this meaning is characteristic X-ray emission (IUPAC Gold Book C00985).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#fluorescence</IRI>
+        <Literal>Luminescence which occurs essentially only during the irradiation of a substance by electromagnetic radiation (IUPAC Gold Book F02453).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="owl:deprecated"/>
+        <IRI>#fluorescence</IRI>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#full-field_imaging</IRI>
-        <Literal>Image of the sample in a single measurement (no motion of beam, sample or detector)</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#full-field_imaging</IRI>
-        <Literal>Measure sample characteristics in a 2D plane in space by why of detection.</Literal>
+        <Literal>The technique records an image of an area of the sample in one exposure, without moving the beam or the sample. For example, with an area detector.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6162,7 +6230,7 @@ In addition, experimental techniques are semantically defined by
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#full_photon_energy_window</IRI>
-        <Literal>All detected photons are counted, without selecting a specific emission line.</Literal>
+        <Literal>The technique counts all detected photons, without selecting an emission line.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6172,12 +6240,17 @@ In addition, experimental techniques are semantically defined by
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#grating</IRI>
-        <Literal>X-ray beam goes through an absorbing periodic structured material.</Literal>
+        <Literal>The primary beam goes through a periodic structure that modulates its amplitude or phase. For example, a line grating with a period of a few micrometres in a Talbot interferometer.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#grating</IRI>
         <Literal>grating</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hard_x-ray</IRI>
+        <Literal>Hard X-ray photons, with wavelengths of 0.001 nm to 0.1 nm (ISO 21348): energies of approximately 12.4 keV to 1.24 MeV.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6187,7 +6260,7 @@ In addition, experimental techniques are semantically defined by
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#high_angular_resolution</IRI>
-        <Literal>Relative angular resolution (Δ2θ/2θ) &lt;= 5e-4. The angle is the scattering angle with respect to the primary beam.</Literal>
+        <Literal>The technique measures the scattering angle 2θ with a relative resolution (Δ2θ/2θ) of 5e-4 or better.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6197,7 +6270,7 @@ In addition, experimental techniques are semantically defined by
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#high_detected_photon_energy_resolution</IRI>
-        <Literal>The energy of the detected photons is resolved to the natural linewidth of an emission line or better (typically 1 eV or less). For example with a crystal analyzer, a dispersive crystal or a transition-edge sensor. This is not the energy bandwidth of the incident beam, and it does not select which photons are counted.</Literal>
+        <Literal>The technique measures the energy of the detected photons with a resolution equal to the natural linewidth of an emission line or better (typically 1 eV or less). For example, with a crystal analyzer, a dispersive crystal or a transition-edge sensor. This is not the energy bandwidth of the incident beam, and not the energy window of the counted photons.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6266,7 +6339,7 @@ Resolving power (Δ2θ/2θ)</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#high_vacuum</IRI>
-        <Literal>1 × 10⁻⁷ – 1 × 10⁻³ Pa</Literal>
+        <Literal>1 × 10⁻⁶ – 1 × 10⁻¹ Pa (ISO 3529-1)</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6284,9 +6357,19 @@ Resolving power (Δ2θ/2θ)</Literal>
         <Literal>HV</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#horizontal_linear_polarization</IRI>
+        <Literal>The technique detects linearly polarized photons, with the electric field in the horizontal direction of the laboratory.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#horizontal_linear_polarization</IRI>
         <Literal>horizontal linear polarization</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#imaging</IRI>
+        <Literal>The technique measures sample properties as a function of the position on the sample, which gives an image of the sample. For example, full-field imaging or scanning imaging.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6296,12 +6379,17 @@ Resolving power (Δ2θ/2θ)</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#individual_specimen</IRI>
-        <Literal>A method of data collection where measuring one sample providse enough data that can be analyzed. You don&apos;t necessarily need many. Although might still do it for static purposes (e.g. measuring several lungs).</Literal>
+        <Literal>One specimen gives enough data for the analysis. The technique can still measure several specimens. For example, to improve the statistics.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#individual_specimen</IRI>
         <Literal>individual specimen</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#infrared</IRI>
+        <Literal>Infrared photons, with wavelengths of 760 nm to 1 mm (ISO 21348): energies of approximately 1.24 meV to 1.63 eV.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6311,7 +6399,7 @@ Resolving power (Δ2θ/2θ)</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#laminography</IRI>
-        <Literal>Many images of the sample under different orientations from which a 3D volume can be reconstructed. The rotation axis is titled with respect to the primary beam.</Literal>
+        <Literal>The technique records projections of the sample at many orientations, as in tomography, but with a rotation axis that is not perpendicular to the primary beam. For example, for flat samples.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6321,11 +6409,7 @@ Resolving power (Δ2θ/2θ)</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#large_length_scales</IRI>
-        <Literal>Length Scale d (Å) = 10 – 1000
-
-Q-Range (Å−1) = 0.01 – 0.1
-
-Large structural features: supramolecular structures, particle sizes, and shapes</Literal>
+        <Literal>The technique resolves structures with a size d of 10 Å to 1000 Å (Q = 2π/d of approximately 0.0063 Å⁻¹ to 0.63 Å⁻¹): the size range of 1 nm to 100 nm of ISO 17867 (small-angle X-ray scattering). For example, supramolecular structures and the size and shape of particles.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6333,9 +6417,19 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <Literal>large length scales</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#laser</IRI>
+        <Literal>Laser light as sample input. For example, laser pulses that excite, heat or compress the sample.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#laser</IRI>
         <Literal>laser</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#left_circular_polarization</IRI>
+        <Literal>The technique detects left circularly polarized photons. The names left and right have opposite meanings in the optics and the IEEE conventions.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6380,7 +6474,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#low_vacuum</IRI>
-        <Literal>100 – 1 × 10⁵ Pa</Literal>
+        <Literal>1 × 10² Pa – atmospheric pressure (ISO 3529-1)</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6400,12 +6494,17 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#macro_sample_spatial_resolution</IRI>
-        <Literal>Sample properties are measured with a resolution in space greater than 100 micron.</Literal>
+        <Literal>The technique measures sample properties with a spatial resolution of more than 500 µm.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#macro_sample_spatial_resolution</IRI>
         <Literal>macro sample spatial resolution</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#magnetic_field</IRI>
+        <Literal>A magnetic field applied to the sample during the measurement.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6415,9 +6514,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#measures_as_a_function_of</IRI>
-        <Literal>Example: XAS measures as function of incident X-ray photon energy
-                X-ray absorption tomography measures as function of sample orientation
-                Scanning Micro X-ray fluorescence measures as function of sample translation</Literal>
+        <Literal>Relates an experimental technique to what it varies or resolves during the measurement. For example, the incident photon energy, the sample orientation or the sample position.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6427,7 +6524,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#measures_interaction_result_property</IRI>
-        <Literal>Example: XRF measures photon energy</Literal>
+        <Literal>Relates an experimental technique to a property of the detected result of the interaction. For example, the energy or the number of the detected photons.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6437,7 +6534,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#measures_result_of_interaction</IRI>
-        <Literal>Example: XRF measures fluorscence</Literal>
+        <Literal>Relates an experimental technique to the result of the interaction that it detects. For example, characteristic X-ray emission or diffraction.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6445,9 +6542,19 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <Literal>measures result of interaction</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#measures_transmission_with_detector_type</IRI>
+        <Literal>Relates the detected transmission to the type of detector that measures it. For example, an area detector that records the transmitted beam.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#measures_transmission_with_detector_type</IRI>
         <Literal>measures transmission with detector type</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#measures_with_a_detector_type</IRI>
+        <Literal>Relates an experimental technique to the type of detector that it uses. For example, an energy-dispersive detector.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6457,7 +6564,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#medium_vacuum</IRI>
-        <Literal>1 × 10⁻³ – 100 Pa</Literal>
+        <Literal>1 × 10⁻¹ – 1 × 10² Pa (ISO 3529-1)</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6477,7 +6584,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#micro_sample_spatial_resolution</IRI>
-        <Literal>Sample properties are measured with a resolution in space between 0.5 and 500 micron.</Literal>
+        <Literal>The technique measures sample properties with a spatial resolution of 0.5 µm to 500 µm.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6502,7 +6609,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#monochromatic_beam</IRI>
-        <Literal>Photon energy bandwidth is smaller than ???</Literal>
+        <Literal>Relative photon energy bandwidth (ΔE/E) smaller than approximately 1e-3. For example, the beam after a Si(111) crystal monochromator (ΔE/E of approximately 1e-4).</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6512,12 +6619,17 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#multi_sample_spatial_resolution</IRI>
-        <Literal>Detect at different resolutions.</Literal>
+        <Literal>The technique measures the same sample at several spatial resolutions. For example, an overview of the full sample and zoomed regions.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#multi_sample_spatial_resolution</IRI>
         <Literal>multi sample spatial resolution</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#named_photon_energy_ranges</IRI>
+        <Literal>Incident photons, classified by named ranges of the electromagnetic spectrum (for example infrared, ultraviolet or X-ray). The ranges follow ISO 21348. Some ranges overlap: for example, visible and ultraviolet both include 380 nm to 400 nm.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6527,7 +6639,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#nano_sample_spatial_resolution</IRI>
-        <Literal>Sample properties are measured with a resolution in space between 0.5 and 500 nanometer.</Literal>
+        <Literal>The technique measures sample properties with a spatial resolution of 0.5 nm to 500 nm.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6537,7 +6649,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#narrow_photon_energy_window</IRI>
-        <Literal>Only photons in a band at or below the core-hole lifetime broadening of one emission line are counted.</Literal>
+        <Literal>The technique counts only the photons in an energy band that is not wider than the natural linewidth of one emission line.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6547,7 +6659,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#near_edge</IRI>
-        <Literal>Incident energy is scanned of a range &lt;200 eV</Literal>
+        <Literal>The technique scans the incident energy over a range of 200 eV or less.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6557,7 +6669,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#partial_photon_energy_window</IRI>
-        <Literal>Only photons in a part of the emission spectrum are counted, for example one or more emission lines selected with a region of interest.</Literal>
+        <Literal>The technique counts only the photons in a part of the emission spectrum. For example, one or more emission lines selected with a region of interest.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6567,12 +6679,17 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#photo_electrons</IRI>
-        <Literal>Detecting one result after atomic core excitation (photo electrons)</Literal>
+        <Literal>The technique detects the photoelectrons that the sample emits when it absorbs photons. The electrons come from core or valence levels.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#photo_electrons</IRI>
         <Literal>photoelectrons</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#photon_count</IRI>
+        <Literal>The technique counts the detected photons. The signal is the number of photons, or a quantity proportional to it at a fixed photon energy. For example, the current of an ionization chamber.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6582,7 +6699,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#photon_direction_with_respect_to_primary_beam</IRI>
-        <Literal>Not sure we need this. This was XRPD (angular dispersive) vs. ED-XRPD (energy dispersive).</Literal>
+        <Literal>The technique measures the direction of the detected photons with respect to the primary beam (scattering angle). For example, an angle-dispersive measurement records the scattered photons as a function of this angle. An energy-dispersive measurement keeps the angle fixed and measures the photon energy instead.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6592,12 +6709,17 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#photon_energy</IRI>
-        <Literal>Counting photons and their energy by semiconductors</Literal>
+        <Literal>The technique measures the energy of the detected photons.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#photon_energy</IRI>
         <Literal>photon energy</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#photon_energy_bandwidth</IRI>
+        <Literal>The energy bandwidth of the incident photon beam.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6607,7 +6729,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#pink_beam</IRI>
-        <Literal>Photon energy bandwidth is between ???</Literal>
+        <Literal>Relative photon energy bandwidth (ΔE/E) of approximately 1e-3 to 1e-1, typically 1e-2. For example, one undulator harmonic without a crystal monochromator, or the beam after a multilayer monochromator.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6625,6 +6747,11 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <Literal>point detector</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#polarization</IRI>
+        <Literal>The technique measures the polarization of the detected photons.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#polarization</IRI>
         <Literal>polarization</Literal>
@@ -6632,7 +6759,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#polycrystalline_sample</IRI>
-        <Literal>A polycrystalline material is composed of many small single crystals (grains) with different orientations joined together.</Literal>
+        <Literal>A solid that is made of many small crystals (grains) with different orientations.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6642,12 +6769,17 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#powder_sample</IRI>
-        <Literal>A powder is a collection of tiny, separate crystalline particles with random orientations.</Literal>
+        <Literal>A collection of many small separate particles, usually crystalline, with random orientations.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#powder_sample</IRI>
         <Literal>powder sample</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#primary_beam_modification</IRI>
+        <Literal>How an element in the primary beam structures its wavefront, or that no element does. For example, a grating, a diffuser that makes a speckle pattern, or no such element (unmodified beam). Focusing optics and monochromators are not primary beam modifications.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6657,7 +6789,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#ramp_compression</IRI>
-        <Literal>Lower strain rates (~10^3 to 10^6 s⁻¹)</Literal>
+        <Literal>Compression of the sample by a smooth increase of pressure, without a shock front. Ramp compression heats the sample less than shock compression.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6667,7 +6799,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#reflection</IRI>
-        <Literal>Detect waves (photons or particles) which are reflected of the interface between two media.</Literal>
+        <Literal>The technique detects photons or particles that an interface between two media reflects.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6682,7 +6814,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#refraction</IRI>
-        <Literal>Detect waves (photons or particles) which are redirected as a result of passing from one medium to another.</Literal>
+        <Literal>The technique detects photons or particles that change direction when they go from one medium into another.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6692,12 +6824,17 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#requires_sample_input</IRI>
-        <Literal>Example: Soft X-ray Absorption Spectroscopy uses soft X-ray as sample input</Literal>
+        <Literal>Relates an experimental technique to a sample input that it requires. For example, soft X-rays or a laser.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#requires_sample_input</IRI>
         <Literal>requires sample input</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#requires_sample_input_property</IRI>
+        <Literal>Relates an experimental technique to a property of the sample input that it requires. For example, an unmodified beam or a monochromatic beam.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6707,12 +6844,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#requires_sample_type</IRI>
-        <Literal>Example: XRPD requires powder
-                XRD does not require any sample type
-
-                Another way of looking at it:
-                diffraction (cascade of events being detected) requires &apos;any of&apos; single crystal, powder, fiber
-                X-ray powder diffraction (technique) requires &apos;exactly&apos; powder</Literal>
+        <Literal>Relates an experimental technique to the type of sample that it requires. For example, a powder sample or a single-crystal sample. A technique that works with any type of sample has no such relation.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6720,9 +6852,19 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <Literal>requires sample type</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#right_circular_polarization</IRI>
+        <Literal>The technique detects right circularly polarized photons. The names left and right have opposite meanings in the optics and the IEEE conventions.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#right_circular_polarization</IRI>
         <Literal>right circular polarization</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#sample_compression</IRI>
+        <Literal>Compression of the sample during the measurement. For example, ramp or shock compression with laser-driven pressure pulses.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6742,7 +6884,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#sample_incident_angle_smaller_than_critical_angle</IRI>
-        <Literal>The angle between the incident wave (photons or particles) and the sample surface is below the critical angle for reflection.</Literal>
+        <Literal>The angle between the incident wave (photons or particles) and the sample surface is below the critical angle for total external reflection.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6752,7 +6894,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#sample_input</IRI>
-        <Literal>Everything that influences the sample during an experiment.</Literal>
+        <Literal>Everything that the technique applies to the sample during the measurement. For example, a photon or electron beam, a laser or a magnetic field.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6762,12 +6904,17 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#sample_input_property</IRI>
-        <Literal>Properties of everything that influences the sample during an experiment.</Literal>
+        <Literal>A property of the sample input, or a condition that it sets for the sample. For example, the energy bandwidth of the beam or the temperature of the sample.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#sample_input_property</IRI>
         <Literal>sample input property</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#sample_pressure</IRI>
+        <Literal>The pressure on the sample or of the sample environment during the measurement. For example, high pressure in a diamond anvil cell.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6777,7 +6924,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#sample_spatial_resolution</IRI>
-        <Literal>Sample properties are measured with a resolution in space.</Literal>
+        <Literal>The spatial resolution on the sample with which the technique measures sample properties.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6787,7 +6934,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#sample_spatial_resolution_achieved_on_detection</IRI>
-        <Literal>Sample properties are measured with a resolution in space determined by the detection mechanism (e.g. detector resolution or beam size).</Literal>
+        <Literal>The detection determines the spatial resolution. For example, the pixel size of the detector, projected onto the sample.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6808,12 +6955,17 @@ and remove this class</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#sample_spatial_resolution_achieved_on_input</IRI>
-        <Literal>Sample properties are measured with a resolution in space determined by the sample input.</Literal>
+        <Literal>The sample input determines the spatial resolution. For example, the size of a focused beam.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#sample_spatial_resolution_achieved_on_input</IRI>
         <Literal>sample spatial resolution achieved on input</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#sample_temperature</IRI>
+        <Literal>The temperature of the sample during the measurement. For example, cryogenic temperature to preserve a biological sample, or high temperature in a furnace.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6823,7 +6975,7 @@ and remove this class</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#sample_type</IRI>
-        <Literal>Charateristics of the sample being investigated.</Literal>
+        <Literal>The type of sample that the technique measures. For example, a powder or a single crystal.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6833,12 +6985,7 @@ and remove this class</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#scanning_imaging</IRI>
-        <Literal>Image of the sample build up by many measurements (motion of beam, sample or detector)</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#scanning_imaging</IRI>
-        <Literal>Measure sample characteristics in a 2D plane in space by why of moving the sample.</Literal>
+        <Literal>The technique builds an image of the sample from many measurements at different positions, by moving the beam or the sample.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6848,7 +6995,7 @@ and remove this class</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#serial_screening</IRI>
-        <Literal>A method of data collection where many samples of the same kind are streaming through the sample input (e.g. X-ray beam), one at a time. Measuring only one does not provide enough data that can be analyzed, you need many.</Literal>
+        <Literal>The technique measures many similar objects and combines the data. For example, many crystals or many molecules. One object does not give enough data for the analysis.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6858,7 +7005,7 @@ and remove this class</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#shock_compression</IRI>
-        <Literal>High strain rates (~10^6 to 10^9 s⁻¹).</Literal>
+        <Literal>Compression of the sample by a shock wave: a sudden jump of pressure, density and temperature.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6867,18 +7014,33 @@ and remove this class</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#simultanious_reference</IRI>
-        <Literal>Detect a reference compound or primary beam profile at the same time as measuring the actual sample.</Literal>
+        <IRI>#simultaneous_reference</IRI>
+        <Literal>The technique measures a reference at the same time as the sample. For example, a reference compound or the profile of the primary beam.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#simultanious_reference</IRI>
+        <IRI>#simultaneous_reference</IRI>
         <Literal>simultaneous reference</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="terms:isReplacedBy"/>
+        <IRI>#simultanious_reference</IRI>
+        <IRI>#simultaneous_reference</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#simultanious_reference</IRI>
+        <Literal>Deprecated because of a spelling mistake in the IRI.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="owl:deprecated"/>
+        <IRI>#simultanious_reference</IRI>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#single_crystal_sample</IRI>
-        <Literal>A solid material in which the component atoms are arranged in a definite pattern and whose surface regularity reflects its internal symmetry.</Literal>
+        <Literal>A solid in which the crystal lattice is continuous through the whole sample, without grain boundaries.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6888,16 +7050,17 @@ and remove this class</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#small_length_scales</IRI>
-        <Literal>Length Scale d (Å) = 1 – 10
-
-Q-Range (Å−1) = 0.1 – 2.5
-
-Small structural features: Atomic distances, crystal lattice spacings, molecular packing</Literal>
+        <Literal>The technique resolves structures with a size d of 1 Å to 10 Å (Q = 2π/d of approximately 0.63 Å⁻¹ to 6.3 Å⁻¹): below the size range of ISO 17867 (small-angle X-ray scattering). For example, atomic distances, crystal lattice spacings and molecular packing.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#small_length_scales</IRI>
         <Literal>small length scales</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#soft_x-ray</IRI>
+        <Literal>Soft X-ray photons, with wavelengths of 0.1 nm to 10 nm (ISO 21348): energies of approximately 124 eV to 12.4 keV.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6907,7 +7070,7 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#space_time</IRI>
-        <Literal>Things that happen during the experiment as a function of space and time</Literal>
+        <Literal>How the technique varies, scans or resolves the measurement in space or in time.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6917,7 +7080,7 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#speckle_pattern</IRI>
-        <Literal>X-ray beam goes through a structured material (e.g. sandpaper).</Literal>
+        <Literal>The primary beam goes through a diffuser with a random structure, which makes a speckle pattern. For example, sandpaper.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6927,7 +7090,7 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#strip_detector</IRI>
-        <Literal>Detector that distinguishes the position of the waves (photons or particles) in a 1D strip (line with a certain thickness) in space by using an array of pixels which measure the waves independently.</Literal>
+        <Literal>Detector that distinguishes the position of the waves (photons or particles) along a 1D strip (a line with a certain width) in space. For example, a row of pixels or strips that measure the waves independently.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6952,12 +7115,7 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#tomography</IRI>
-        <Literal>Many images of the sample under different orientations from which a 3D volume can be reconstructed</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#tomography</IRI>
-        <Literal>Measure sample characteristics is 3D by measuring characteristics in 2D or 1D projection under many orientations.</Literal>
+        <Literal>The technique records projections of the sample at many orientations and reconstructs a 3D volume from them.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6967,7 +7125,7 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#total_electrons</IRI>
-        <Literal>Detecting all electrons emitted after atomic core excitation together (photo-electrons, Auger electrons and secondary electrons)</Literal>
+        <Literal>The technique detects all electrons that the sample emits after core excitation together: photoelectrons, Auger electrons and secondary electrons.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6977,7 +7135,7 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#transmission</IRI>
-        <Literal>Detect incident photon or particles after passing through the sample without interaction</Literal>
+        <Literal>The technique detects incident photons or particles that go through the sample without interaction.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -7017,12 +7175,12 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#ultra_high_vacuum</IRI>
-        <Literal>1 × 10⁻¹⁰ – 1 × 10⁻⁷ Pa</Literal>
+        <Literal>1 × 10⁻⁹ – 1 × 10⁻⁶ Pa (ISO 3529-1)</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#ultra_high_vacuum</IRI>
-        <Literal>Particle accelerators, electron microscopy</Literal>
+        <Literal>Particle accelerators, electron microscopes</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -7037,11 +7195,7 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#ultra_large_length_scales</IRI>
-        <Literal>Length Scale d (Å) = 1000 - 10000
-
-Q-Range (Å−1) = 0.0001 - 0.01
-
-Ultra Large structural features: large aggregates, clusters, and larger pores</Literal>
+        <Literal>The technique resolves structures with a size d of 1000 Å to 10000 Å (Q = 2π/d of approximately 0.00063 Å⁻¹ to 0.0063 Å⁻¹): above the size range of ISO 17867 (small-angle X-ray scattering). For example, large aggregates, clusters and large pores.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -7049,9 +7203,19 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</L
         <Literal>ultra-large length scales</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#unmodified_beam</IRI>
+        <Literal>No element, such as a grating or a diffuser, structures the wavefront of the primary beam. Focusing optics and monochromators are allowed. With an unmodified beam, phase contrast comes only from free-space propagation between the sample and the detector.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#unmodified_beam</IRI>
         <Literal>unmodified beam</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#vertical_linear_polarization</IRI>
+        <Literal>The technique detects linearly polarized photons, with the electric field in the vertical direction of the laboratory.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -7094,14 +7258,19 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</L
         <Literal>very high temperature</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#visual_spectrum</IRI>
+        <Literal>Visible photons, with wavelengths of 380 nm to 760 nm (ISO 21348): energies of approximately 1.63 eV to 3.26 eV.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#visual_spectrum</IRI>
-        <Literal>visual spectrum</Literal>
+        <Literal>visible</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#wavelength_dispersive_detector</IRI>
-        <Literal>Detector that distinguishes the energy of the waves (photons or particles) it measures with a crystal monochromator which separates the energies in space.</Literal>
+        <Literal>Detector that separates the detected photons or particles by wavelength before they reach the sensor. For example, with a diffracting crystal or a grating.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -7111,12 +7280,17 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</L
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#white_beam</IRI>
-        <Literal>Photon energy bandwidth is greater than ???</Literal>
+        <Literal>Relative photon energy bandwidth (ΔE/E) greater than approximately 1e-1. For example, the beam of a bending magnet or a wiggler with only filters or mirrors. Energy-dispersive measurements at a fixed scattering angle can use a white beam.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#white_beam</IRI>
         <Literal>white beam</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#x-ray</IRI>
+        <Literal>X-ray photons, with wavelengths of 0.001 nm to 10 nm (ISO 21348): energies of approximately 124 eV to 1.24 MeV.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>

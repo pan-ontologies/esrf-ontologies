@@ -17,15 +17,26 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - New `high_detected_photon_energy_resolution`.
 - XES: semantic definition.
 - `rdfs:label` for all classes, object properties and individuals that had none.
+- `rdfs:comment` for all classes and object properties that had none.
+- New `characteristic_x-ray_emission` equivalent to deprecated `fluorescence` (IUPAC Gold Book).
+- New `simultaneous_reference` equivalent to deprecated `simultanious_reference`.
 
 ### Changed
 
 - KES, PB-XPCI, PCI, XGI and XSPCI: use `imaging` instead of the PaNET `imaging` technique.
 - HR-XRPD: add `analyzer_crystal` and use `high_angular_resolution` instead of `high_precision_in_Q_space`.
+- `soft_x-ray` and `hard_x-ray`: subclasses of `x-ray`.
+- ED-XRF, EDS, FF-XRF, HERFD-XAS, MACRO-XRF, MICRO-XRF, NANO-XRF, PFY-XAS, PIXE, S-XRF, SIXES, TFY-XAS, TXRF, WDS, XES, XFCT and XRF: use `characteristic_x-ray_emission` instead of the deprecated `fluorescence`, with the same meaning.
+- XGI: use `simultaneous_reference` instead of `simultanious_reference`.
+- Vacuum ranges follow ISO 3529-1.
+- `macro_sample_spatial_resolution`: more than 500 µm instead of more than 100 µm.
+- `ramp_compression` and `shock_compression`: defined by the absence or presence of a shock front instead of strain rates.
 
 ### Deprecated
 
 - `high_precision_in_Q_space`: replaced by `high_angular_resolution`.
+- `simultanious_reference`: replaced by `simultaneous_reference`.
+- `fluorescence`: replaced by `characteristic_x-ray_emission`.
 
 ### Removed
 
@@ -42,6 +53,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `total_electrons`: no longer equivalent to `auger_electrons` or `photo_electrons`, it means all emitted electrons together.
 - TFY-XAS, PFY-XAS and HERFD-XAS are no longer equivalent.
 - SIXES: no longer inferred to be a child of HERFD-XAS.
+- `absorption`: no longer equivalent to `atomic_core_excitation`.
+- `small_length_scales`, `large_length_scales` and `ultra_large_length_scales`: the Q ranges agree with the d ranges (Q = 2π/d).
 
 ## [2.1.0]
 

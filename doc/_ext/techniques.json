@@ -136,7 +136,7 @@
     "Name": "EDS",
     "Link": "https://w3id.org/PaN/ESRFET/v0.1.0/#EDS",
     "Alternative names": "Energy Dispersive X-ray Spectroscopy",
-    "Description": "EDS measures X-ray photons coming from a sample during electron irradition  with an energy dispersive detector and derives elemental composition from the energy of the fluorescence photons",
+    "Description": "EDS measures X-ray photons coming from a sample during electron irradiation with an energy dispersive detector and derives elemental composition from the energy of the characteristic X-ray photons",
     "copyIRI": "https://w3id.org/PaN/ESRFET#EDS"
   },
   {
