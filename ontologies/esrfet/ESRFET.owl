@@ -771,6 +771,9 @@
         <Class IRI="#shock_compression"/>
     </Declaration>
     <Declaration>
+        <Class IRI="#simultaneous_reference"/>
+    </Declaration>
+    <Declaration>
         <Class IRI="#simultanious_reference"/>
     </Declaration>
     <Declaration>
@@ -2500,7 +2503,7 @@
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_as_a_function_of"/>
-                <Class IRI="#simultanious_reference"/>
+                <Class IRI="#simultaneous_reference"/>
             </ObjectSomeValuesFrom>
             <ObjectSomeValuesFrom>
                 <ObjectProperty IRI="#measures_result_of_interaction"/>
@@ -2847,6 +2850,10 @@
                 <Class IRI="#x-ray"/>
             </ObjectSomeValuesFrom>
         </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#simultaneous_reference"/>
+        <Class IRI="#simultanious_reference"/>
     </EquivalentClasses>
     <SubClassOf>
         <Class IRI="#ARPES"/>
@@ -3471,6 +3478,10 @@
     <SubClassOf>
         <Class IRI="#shock_compression"/>
         <Class IRI="#sample_compression"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#simultaneous_reference"/>
+        <Class IRI="#space_time"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#simultanious_reference"/>
@@ -7003,13 +7014,28 @@ and remove this class</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#simultanious_reference</IRI>
-        <Literal>Detect a reference compound or primary beam profile at the same time as measuring the actual sample.</Literal>
+        <IRI>#simultaneous_reference</IRI>
+        <Literal>The technique measures a reference at the same time as the sample. For example, a reference compound or the profile of the primary beam.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#simultanious_reference</IRI>
+        <IRI>#simultaneous_reference</IRI>
         <Literal>simultaneous reference</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="terms:isReplacedBy"/>
+        <IRI>#simultanious_reference</IRI>
+        <IRI>#simultaneous_reference</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#simultanious_reference</IRI>
+        <Literal>Deprecated because of a spelling mistake in the IRI.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="owl:deprecated"/>
+        <IRI>#simultanious_reference</IRI>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
