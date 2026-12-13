@@ -8,7 +8,6 @@
 
 <https://w3id.org/PaN/ESRFET> rdf:type owl:Ontology ;
                                owl:versionIRI <https://w3id.org/PaN/ESRFET/v0.1.0> ;
-                               owl:imports <http://purl.org/pan-science/PaNET/PaNET.owl> ;
                                <http://purl.org/dc/terms/abstract> "The ESRFET ontology describes beamline experimental techniques at ESRF to enhance the FAIRness of experimental metadata. It supports semantic interoperability and reasoning over relationships between techniques." ;
                                <http://purl.org/dc/terms/contributor> <https://w3id.org/PaN/ESRFET#person/LBroche> ,
                                                                       <https://w3id.org/PaN/ESRFET#person/MBodin> ,
@@ -64,6 +63,10 @@
 <http://purl.org/vocab/vann/preferredNamespaceUri> rdf:type owl:AnnotationProperty .
 
 
+###  http://schema.org/affiliation
+<http://schema.org/affiliation> rdf:type owl:AnnotationProperty .
+
+
 ###  http://www.w3.org/2004/02/skos/core#altLabel
 <http://www.w3.org/2004/02/skos/core#altLabel> rdf:type owl:AnnotationProperty .
 
@@ -72,8 +75,16 @@
 <http://www.w3.org/2004/02/skos/core#prefLabel> rdf:type owl:AnnotationProperty .
 
 
+###  http://xmlns.com/foaf/0.1/homepage
+<http://xmlns.com/foaf/0.1/homepage> rdf:type owl:AnnotationProperty .
+
+
 ###  http://xmlns.com/foaf/0.1/mbox
 <http://xmlns.com/foaf/0.1/mbox> rdf:type owl:AnnotationProperty .
+
+
+###  http://xmlns.com/foaf/0.1/name
+<http://xmlns.com/foaf/0.1/name> rdf:type owl:AnnotationProperty .
 
 
 #################################################################
@@ -149,27 +160,15 @@ xsd:date rdf:type rdfs:Datatype .
 
 
 #################################################################
-#    Data properties
-#################################################################
-
-###  https://w3id.org/PaN/ESRFET#energy_range_unit
-:energy_range_unit rdf:type owl:DatatypeProperty ;
-                   rdfs:range xsd:string ;
-                   rdfs:label "has energy range unit" .
-
-
-###  https://w3id.org/PaN/ESRFET#energy_range_value
-:energy_range_value rdf:type owl:DatatypeProperty ;
-                    rdfs:range xsd:float ;
-                    rdfs:label "has energy range value" .
-
-
-#################################################################
 #    Classes
 #################################################################
 
 ###  http://xmlns.com/foaf/0.1/Organization
 <http://xmlns.com/foaf/0.1/Organization> rdf:type owl:Class .
+
+
+###  http://xmlns.com/foaf/0.1/Person
+<http://xmlns.com/foaf/0.1/Person> rdf:type owl:Class .
 
 
 ###  https://w3id.org/PaN/ESRFET#ARPES
@@ -1143,11 +1142,11 @@ xsd:date rdf:type rdfs:Datatype .
      owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
                                                 [ rdf:type owl:Restriction ;
                                                   owl:onProperty :measures_as_a_function_of ;
-                                                  owl:someValuesFrom <http://purl.org/pan-science/PaNET/PaNET01106>
+                                                  owl:someValuesFrom :detection_as_a_function_of_limited_number_of_incident_energies
                                                 ]
                                                 [ rdf:type owl:Restriction ;
                                                   owl:onProperty :measures_as_a_function_of ;
-                                                  owl:someValuesFrom :detection_as_a_function_of_limited_number_of_incident_energies
+                                                  owl:someValuesFrom :imaging
                                                 ]
                                                 [ rdf:type owl:Restriction ;
                                                   owl:onProperty :measures_result_of_interaction ;
@@ -1513,7 +1512,7 @@ xsd:date rdf:type rdfs:Datatype .
          owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
                                                     [ rdf:type owl:Restriction ;
                                                       owl:onProperty :measures_as_a_function_of ;
-                                                      owl:someValuesFrom <http://purl.org/pan-science/PaNET/PaNET01106>
+                                                      owl:someValuesFrom :imaging
                                                     ]
                                                     [ rdf:type owl:Restriction ;
                                                       owl:onProperty :measures_result_of_interaction ;
@@ -1575,7 +1574,7 @@ xsd:date rdf:type rdfs:Datatype .
      owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
                                                 [ rdf:type owl:Restriction ;
                                                   owl:onProperty :measures_as_a_function_of ;
-                                                  owl:someValuesFrom <http://purl.org/pan-science/PaNET/PaNET01106>
+                                                  owl:someValuesFrom :imaging
                                                 ]
                                                 [ rdf:type owl:Restriction ;
                                                   owl:onProperty :measures_result_of_interaction ;
@@ -2450,7 +2449,7 @@ The second definition is chosen for this technique.""" ;
      owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
                                                 [ rdf:type owl:Restriction ;
                                                   owl:onProperty :measures_as_a_function_of ;
-                                                  owl:someValuesFrom <http://purl.org/pan-science/PaNET/PaNET01106>
+                                                  owl:someValuesFrom :imaging
                                                 ]
                                                 [ rdf:type owl:Restriction ;
                                                   owl:onProperty :measures_as_a_function_of ;
@@ -2836,7 +2835,7 @@ The second definition is chosen for this technique.""" ;
        owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
                                                   [ rdf:type owl:Restriction ;
                                                     owl:onProperty :measures_as_a_function_of ;
-                                                    owl:someValuesFrom <http://purl.org/pan-science/PaNET/PaNET01106>
+                                                    owl:someValuesFrom :imaging
                                                   ]
                                                   [ rdf:type owl:Restriction ;
                                                     owl:onProperty :measures_result_of_interaction ;
@@ -3150,8 +3149,7 @@ In addition, experimental techniques are semantically defined by
 
 ###  https://w3id.org/PaN/ESRFET#hard_x-ray
 :hard_x-ray rdf:type owl:Class ;
-            rdfs:subClassOf :named_photon_energy_ranges ;
-            rdfs:comment "Defined using an object property (has_photon_energy_range) to connect to another class (photon_energy_range) that has the data properties (value and unit). It creates a chain where the characteristics of other classes included in the definition define the class. Works with the reasoner!" .
+            rdfs:subClassOf :named_photon_energy_ranges .
 
 
 ###  https://w3id.org/PaN/ESRFET#high_angular_resolution
@@ -3543,23 +3541,6 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
 
 ###  https://w3id.org/PaN/ESRFET#soft_x-ray
 :soft_x-ray rdf:type owl:Class ;
-            owl:equivalentClass [ owl:intersectionOf ( :named_photon_energy_ranges
-                                                       [ rdf:type owl:Restriction ;
-                                                         owl:onProperty :energy_range_value ;
-                                                         owl:someValuesFrom [ rdf:type rdfs:Datatype ;
-                                                                              owl:onDatatype xsd:float ;
-                                                                              owl:withRestrictions ( [ xsd:minInclusive "5.0"^^xsd:float
-                                                                                                     ]
-                                                                                                   )
-                                                                            ]
-                                                       ]
-                                                       [ rdf:type owl:Restriction ;
-                                                         owl:onProperty :energy_range_unit ;
-                                                         owl:hasValue "eV"
-                                                       ]
-                                                     ) ;
-                                  rdf:type owl:Class
-                                ] ;
             rdfs:subClassOf :named_photon_energy_ranges .
 
 
@@ -3724,16 +3705,6 @@ Ultra Large structural features: large aggregates, clusters, and larger pores"""
       <http://xmlns.com/foaf/0.1/name> "ESRF" .
 
 
-###  https://w3id.org/PaN/ESRFET#example_photon_count
-:example_photon_count rdf:type owl:NamedIndividual ,
-                               :photon_count .
-
-
-###  https://w3id.org/PaN/ESRFET#wrong
-:wrong rdf:type owl:NamedIndividual ;
-       :measures_interaction_result_property :example_photon_count .
-
-
 ###  https://w3id.org/PaN/ESRFET#person/GKoumoutsos
 <https://w3id.org/PaN/ESRFET#person/GKoumoutsos> rdf:type owl:NamedIndividual ,
                                                           <http://xmlns.com/foaf/0.1/Person> ;
@@ -3778,30 +3749,20 @@ Ultra Large structural features: large aggregates, clusters, and larger pores"""
                                              <http://xmlns.com/foaf/0.1/name> "Wout De Nolf" .
 
 
-[ <http://xmlns.com/foaf/0.1/name> "Giannis Koumoutsos"
-] .
-
-_:genid881 <http://schema.org/affiliation> _:genid882 ;
-            <http://xmlns.com/foaf/0.1/name> "Wout De Nolf" .
-
-_:genid882 rdfs:seeAlso "https://ror.org/02550n020"^^xsd:anyURI ;
-            <http://xmlns.com/foaf/0.1/homepage> "http://www.esrf.fr"^^xsd:anyURI ;
-            <http://xmlns.com/foaf/0.1/name> "ESRF" .
-
 #################################################################
 #    General axioms
 #################################################################
 
 [ rdf:type owl:AllDisjointClasses ;
-   owl:members ( :cascade_of_events_being_detected
-                 :detected_cascade_of_events_property
-                 :detector_type
-                 :sample_input
-                 :sample_input_property
-                 :sample_type
-                 :space_time
-               )
- ] .
+  owl:members ( :cascade_of_events_being_detected
+                :detected_cascade_of_events_property
+                :detector_type
+                :sample_input
+                :sample_input_property
+                :sample_type
+                :space_time
+              )
+] .
 
 
 [ rdf:type owl:AllDisjointClasses ;

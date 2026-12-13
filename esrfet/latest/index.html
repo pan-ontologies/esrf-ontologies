@@ -81,9 +81,6 @@ $(function(){
 <dt>Contributors:</dt>
 <dd><a href="https://w3id.org/PaN/ESRFET#person/LBroche">Ludovic Broche</a>, <a href="http://www.esrf.fr">ESRF</a><a href="mailto:dau-pydev@esrf.fr">&#9993;</a></dd><dd><a href="https://w3id.org/PaN/ESRFET#person/MBodin">Marjolaine Bodin Ligeon</a>, <a href="http://www.esrf.fr">ESRF</a><a href="mailto:dau-pydev@esrf.fr">&#9993;</a></dd><dd><a href="https://w3id.org/PaN/ESRFET#person/POAutran">Pierre-Olivier Autran</a>, <a href="http://www.esrf.fr">ESRF</a><a href="mailto:dau-pydev@esrf.fr">&#9993;</a></dd>
 
-<dt>Imported Ontologies:</dt>
-<dd><a href="http://purl.org/pan-science/PaNET/PaNET.owl">PaNET.owl</a></dd>
-
 <dt>Download serialization:</dt><dd><span><a href="ontology.jsonld" target="_blank"><img src="https://img.shields.io/badge/Format-JSON_LD-blue.svg" alt="JSON-LD" /></a> </span><span><a href="ontology.owl" target="_blank"><img src="https://img.shields.io/badge/Format-RDF/XML-blue.svg" alt="RDF/XML" /></a> </span><span><a href="ontology.nt" target="_blank"><img src="https://img.shields.io/badge/Format-N_Triples-blue.svg" alt="N-Triples" /></a> </span><span><a href="ontology.ttl" target="_blank"><img src="https://img.shields.io/badge/Format-TTL-blue.svg" alt="TTL" /></a> </span></dd><dt>License:</dt><dd><a href="http://creativecommons.org/licenses/by/4.0/" target="_blank"><img src="https://img.shields.io/badge/License-http://creativecommons.org/licenses/by/4.0/-blue.svg" alt="http://creativecommons.org/licenses/by/4.0/" /></a>
 </dd><dt>Visualization:</dt><dd><a href="webvowl/index.html#" target="_blank"><img src="https://img.shields.io/badge/Visualize_with-WebVowl-blue.svg" alt="Visualize with WebVowl" /></a></dd>
 <!-- <dt>Evaluation:</dt><dd><a href="OOPSevaluation/oopsEval.html#" target="_blank"><img src="https://img.shields.io/badge/Evaluate_with-OOPS! (OntOlogy Pitfall Scanner!)-blue.svg" alt="Evaluate with OOPS!" /></a></dd> --><dt>Cite as:</dt>
@@ -1225,21 +1222,17 @@ This ontology has the following classes and properties.</span>
          <span>requires sample type</span>
       </a>
    </li>
-</ul><h4>Data Properties</h4><ul xmlns:widoco="https://w3id.org/widoco/vocab#"
-    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-    class="hlist">
-   <li>
-      <a href="#energy_range_unit" title="https://w3id.org/PaN/ESRFET#energy_range_unit">has energy range unit</a>
-   </li>
-   <li>
-      <a href="#energy_range_value" title="https://w3id.org/PaN/ESRFET#energy_range_value">has energy range value</a>
-   </li>
 </ul><h4>Annotation Properties</h4><ul xmlns:widoco="https://w3id.org/widoco/vocab#"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     class="hlist">
    <li>
       <a href="#http://purl.org/dc/terms/abstract" title="http://purl.org/dc/terms/abstract">
          <span>abstract</span>
+      </a>
+   </li>
+   <li>
+      <a href="#http://schema.org/affiliation" title="http://schema.org/affiliation">
+         <span>affiliation</span>
       </a>
    </li>
    <li>
@@ -1263,6 +1256,11 @@ This ontology has the following classes and properties.</span>
       </a>
    </li>
    <li>
+      <a href="#http://xmlns.com/foaf/0.1/homepage" title="http://xmlns.com/foaf/0.1/homepage">
+         <span>homepage</span>
+      </a>
+   </li>
+   <li>
       <a href="#http://purl.org/dc/terms/license" title="http://purl.org/dc/terms/license">
          <span>license</span>
       </a>
@@ -1275,6 +1273,11 @@ This ontology has the following classes and properties.</span>
    <li>
       <a href="#http://purl.org/dc/terms/modified" title="http://purl.org/dc/terms/modified">
          <span>modified</span>
+      </a>
+   </li>
+   <li>
+      <a href="#http://xmlns.com/foaf/0.1/name" title="http://xmlns.com/foaf/0.1/name">
+         <span>name</span>
       </a>
    </li>
    <li>
@@ -1307,12 +1310,6 @@ This ontology has the following classes and properties.</span>
       </a>
    </li>
    <li>
-      <a href="#example_photon_count"
-         title="https://w3id.org/PaN/ESRFET#example_photon_count">
-         <span>example photon count</span>
-      </a>
-   </li>
-   <li>
       <a href="#person/GKoumoutsos" title="https://w3id.org/PaN/ESRFET#person/GKoumoutsos">
          <span>person/ G Koumoutsos</span>
       </a>
@@ -1335,11 +1332,6 @@ This ontology has the following classes and properties.</span>
    <li>
       <a href="#person/WDeNolf" title="https://w3id.org/PaN/ESRFET#person/WDeNolf">
          <span>person/ W De Nolf</span>
-      </a>
-   </li>
-   <li>
-      <a href="#wrong" title="https://w3id.org/PaN/ESRFET#wrong">
-         <span>wrong</span>
       </a>
    </li>
 </ul><iframe src="webvowl/index.html"></iframe> 
@@ -2826,9 +2818,6 @@ This section provides details for each class and property defined by The ESRF Ex
  <div class="entity" id="hard_x-ray">
   <h3>hard x ray<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/PaN/ESRFET#hard_x-ray</p>
-  <div class="comment">
-   <span class="markdown">Defined using an object property (has_photon_energy_range) to connect to another class (photon_energy_range) that has the data properties (value and unit). It creates a chain where the characteristics of other classes included in the definition define the class. Works with the reasoner!</span>
-  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -3119,7 +3108,7 @@ This section provides details for each class and property defined by The ESRF Ex
     is equivalent to
    </dt>
    <dd>
-    <a href="#experimental_technique" title="https://w3id.org/PaN/ESRFET#experimental_technique">experimental technique</a> <sup class="type-c" title="class">c</sup> <span class="logic">and</span> (<a href="#measures_as_a_function_of" title="https://w3id.org/PaN/ESRFET#measures_as_a_function_of">measures as a function of</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="http://purl.org/pan-science/PaNET/PaNET01106" target="_blank" title="http://purl.org/pan-science/PaNET/PaNET01106">Pa N E T01106</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#measures_as_a_function_of" title="https://w3id.org/PaN/ESRFET#measures_as_a_function_of">measures as a function of</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#detection_as_a_function_of_limited_number_of_incident_energies" title="https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_incident_energies">detection as a function of limited number of incident energies</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#measures_result_of_interaction" title="https://w3id.org/PaN/ESRFET#measures_result_of_interaction">measures result of interaction</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#transmission" title="https://w3id.org/PaN/ESRFET#transmission">transmission</a> <sup class="type-c" title="class">c</sup>)
+    <a href="#experimental_technique" title="https://w3id.org/PaN/ESRFET#experimental_technique">experimental technique</a> <sup class="type-c" title="class">c</sup> <span class="logic">and</span> (<a href="#measures_as_a_function_of" title="https://w3id.org/PaN/ESRFET#measures_as_a_function_of">measures as a function of</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#detection_as_a_function_of_limited_number_of_incident_energies" title="https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_incident_energies">detection as a function of limited number of incident energies</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#measures_as_a_function_of" title="https://w3id.org/PaN/ESRFET#measures_as_a_function_of">measures as a function of</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#imaging" title="https://w3id.org/PaN/ESRFET#imaging">imaging</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#measures_result_of_interaction" title="https://w3id.org/PaN/ESRFET#measures_result_of_interaction">measures result of interaction</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#transmission" title="https://w3id.org/PaN/ESRFET#transmission">transmission</a> <sup class="type-c" title="class">c</sup>)
    </dd>
   </dl>
  </div>
@@ -3695,7 +3684,7 @@ This section provides details for each class and property defined by The ESRF Ex
     is equivalent to
    </dt>
    <dd>
-    <a href="#experimental_technique" title="https://w3id.org/PaN/ESRFET#experimental_technique">experimental technique</a> <sup class="type-c" title="class">c</sup> <span class="logic">and</span> (<a href="#measures_as_a_function_of" title="https://w3id.org/PaN/ESRFET#measures_as_a_function_of">measures as a function of</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="http://purl.org/pan-science/PaNET/PaNET01106" target="_blank" title="http://purl.org/pan-science/PaNET/PaNET01106">Pa N E T01106</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#measures_result_of_interaction" title="https://w3id.org/PaN/ESRFET#measures_result_of_interaction">measures result of interaction</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#refraction" title="https://w3id.org/PaN/ESRFET#refraction">refraction</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#measures_result_of_interaction" title="https://w3id.org/PaN/ESRFET#measures_result_of_interaction">measures result of interaction</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#transmission" title="https://w3id.org/PaN/ESRFET#transmission">transmission</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#requires_sample_input" title="https://w3id.org/PaN/ESRFET#requires_sample_input">requires sample input</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#x-ray" title="https://w3id.org/PaN/ESRFET#x-ray">x ray</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#requires_sample_input_property" title="https://w3id.org/PaN/ESRFET#requires_sample_input_property">requires sample input property</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#unmodified_beam" title="https://w3id.org/PaN/ESRFET#unmodified_beam">unmodified beam</a> <sup class="type-c" title="class">c</sup>)
+    <a href="#experimental_technique" title="https://w3id.org/PaN/ESRFET#experimental_technique">experimental technique</a> <sup class="type-c" title="class">c</sup> <span class="logic">and</span> (<a href="#measures_as_a_function_of" title="https://w3id.org/PaN/ESRFET#measures_as_a_function_of">measures as a function of</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#imaging" title="https://w3id.org/PaN/ESRFET#imaging">imaging</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#measures_result_of_interaction" title="https://w3id.org/PaN/ESRFET#measures_result_of_interaction">measures result of interaction</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#refraction" title="https://w3id.org/PaN/ESRFET#refraction">refraction</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#measures_result_of_interaction" title="https://w3id.org/PaN/ESRFET#measures_result_of_interaction">measures result of interaction</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#transmission" title="https://w3id.org/PaN/ESRFET#transmission">transmission</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#requires_sample_input" title="https://w3id.org/PaN/ESRFET#requires_sample_input">requires sample input</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#x-ray" title="https://w3id.org/PaN/ESRFET#x-ray">x ray</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#requires_sample_input_property" title="https://w3id.org/PaN/ESRFET#requires_sample_input_property">requires sample input property</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#unmodified_beam" title="https://w3id.org/PaN/ESRFET#unmodified_beam">unmodified beam</a> <sup class="type-c" title="class">c</sup>)
    </dd>
   </dl>
  </div>
@@ -3725,7 +3714,7 @@ This section provides details for each class and property defined by The ESRF Ex
     is equivalent to
    </dt>
    <dd>
-    <a href="#experimental_technique" title="https://w3id.org/PaN/ESRFET#experimental_technique">experimental technique</a> <sup class="type-c" title="class">c</sup> <span class="logic">and</span> (<a href="#measures_as_a_function_of" title="https://w3id.org/PaN/ESRFET#measures_as_a_function_of">measures as a function of</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="http://purl.org/pan-science/PaNET/PaNET01106" target="_blank" title="http://purl.org/pan-science/PaNET/PaNET01106">Pa N E T01106</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#measures_result_of_interaction" title="https://w3id.org/PaN/ESRFET#measures_result_of_interaction">measures result of interaction</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#refraction" title="https://w3id.org/PaN/ESRFET#refraction">refraction</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#requires_sample_input" title="https://w3id.org/PaN/ESRFET#requires_sample_input">requires sample input</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#x-ray" title="https://w3id.org/PaN/ESRFET#x-ray">x ray</a> <sup class="type-c" title="class">c</sup>)
+    <a href="#experimental_technique" title="https://w3id.org/PaN/ESRFET#experimental_technique">experimental technique</a> <sup class="type-c" title="class">c</sup> <span class="logic">and</span> (<a href="#measures_as_a_function_of" title="https://w3id.org/PaN/ESRFET#measures_as_a_function_of">measures as a function of</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#imaging" title="https://w3id.org/PaN/ESRFET#imaging">imaging</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#measures_result_of_interaction" title="https://w3id.org/PaN/ESRFET#measures_result_of_interaction">measures result of interaction</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#refraction" title="https://w3id.org/PaN/ESRFET#refraction">refraction</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#requires_sample_input" title="https://w3id.org/PaN/ESRFET#requires_sample_input">requires sample input</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#x-ray" title="https://w3id.org/PaN/ESRFET#x-ray">x ray</a> <sup class="type-c" title="class">c</sup>)
    </dd>
   </dl>
  </div>
@@ -3783,12 +3772,6 @@ This section provides details for each class and property defined by The ESRF Ex
    </dt>
    <dd>
     <a href="#detected_photon_property" title="https://w3id.org/PaN/ESRFET#detected_photon_property">detected photon property</a> <sup class="type-c" title="class">c</sup>
-   </dd>
-   <dt>
-    has members
-   </dt>
-   <dd>
-    <a href="#example_photon_count" title="https://w3id.org/PaN/ESRFET#example_photon_count">example photon count</a> <sup class="type-ni" title="named individual">ni</sup>
    </dd>
   </dl>
  </div>
@@ -4559,12 +4542,6 @@ This section provides details for each class and property defined by The ESRF Ex
   <p><strong>IRI:</strong> https://w3id.org/PaN/ESRFET#soft_x-ray</p>
   <dl class="description">
    <dt>
-    is equivalent to
-   </dt>
-   <dd>
-    <a href="#named_photon_energy_ranges" title="https://w3id.org/PaN/ESRFET#named_photon_energy_ranges">named photon energy ranges</a> <sup class="type-c" title="class">c</sup> <span class="logic">and</span> (<a href="#energy_range_value" title="https://w3id.org/PaN/ESRFET#energy_range_value">has energy range value</a> <sup class="type-dp" title="data property">dp</sup> <span class="logic">some</span> ) <span class="logic">and</span> (<a href="#energy_range_unit" title="https://w3id.org/PaN/ESRFET#energy_range_unit">has energy range unit</a> <sup class="type-dp" title="data property">dp</sup> <span class="logic">value</span> eV)
-   </dd>
-   <dt>
     has super-classes
    </dt>
    <dd>
@@ -5318,7 +5295,7 @@ This section provides details for each class and property defined by The ESRF Ex
     is equivalent to
    </dt>
    <dd>
-    <a href="#experimental_technique" title="https://w3id.org/PaN/ESRFET#experimental_technique">experimental technique</a> <sup class="type-c" title="class">c</sup> <span class="logic">and</span> (<a href="#measures_as_a_function_of" title="https://w3id.org/PaN/ESRFET#measures_as_a_function_of">measures as a function of</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="http://purl.org/pan-science/PaNET/PaNET01106" target="_blank" title="http://purl.org/pan-science/PaNET/PaNET01106">Pa N E T01106</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#measures_as_a_function_of" title="https://w3id.org/PaN/ESRFET#measures_as_a_function_of">measures as a function of</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#simultanious_reference" title="https://w3id.org/PaN/ESRFET#simultanious_reference">simultanious reference</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#measures_result_of_interaction" title="https://w3id.org/PaN/ESRFET#measures_result_of_interaction">measures result of interaction</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#diffusion" title="https://w3id.org/PaN/ESRFET#diffusion">diffusion</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#measures_result_of_interaction" title="https://w3id.org/PaN/ESRFET#measures_result_of_interaction">measures result of interaction</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#refraction" title="https://w3id.org/PaN/ESRFET#refraction">refraction</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#measures_result_of_interaction" title="https://w3id.org/PaN/ESRFET#measures_result_of_interaction">measures result of interaction</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#transmission" title="https://w3id.org/PaN/ESRFET#transmission">transmission</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#requires_sample_input" title="https://w3id.org/PaN/ESRFET#requires_sample_input">requires sample input</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#x-ray" title="https://w3id.org/PaN/ESRFET#x-ray">x ray</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#requires_sample_input_property" title="https://w3id.org/PaN/ESRFET#requires_sample_input_property">requires sample input property</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#speckle_pattern" title="https://w3id.org/PaN/ESRFET#speckle_pattern">speckle pattern</a> <sup class="type-c" title="class">c</sup>)
+    <a href="#experimental_technique" title="https://w3id.org/PaN/ESRFET#experimental_technique">experimental technique</a> <sup class="type-c" title="class">c</sup> <span class="logic">and</span> (<a href="#measures_as_a_function_of" title="https://w3id.org/PaN/ESRFET#measures_as_a_function_of">measures as a function of</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#imaging" title="https://w3id.org/PaN/ESRFET#imaging">imaging</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#measures_as_a_function_of" title="https://w3id.org/PaN/ESRFET#measures_as_a_function_of">measures as a function of</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#simultanious_reference" title="https://w3id.org/PaN/ESRFET#simultanious_reference">simultanious reference</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#measures_result_of_interaction" title="https://w3id.org/PaN/ESRFET#measures_result_of_interaction">measures result of interaction</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#diffusion" title="https://w3id.org/PaN/ESRFET#diffusion">diffusion</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#measures_result_of_interaction" title="https://w3id.org/PaN/ESRFET#measures_result_of_interaction">measures result of interaction</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#refraction" title="https://w3id.org/PaN/ESRFET#refraction">refraction</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#measures_result_of_interaction" title="https://w3id.org/PaN/ESRFET#measures_result_of_interaction">measures result of interaction</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#transmission" title="https://w3id.org/PaN/ESRFET#transmission">transmission</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#requires_sample_input" title="https://w3id.org/PaN/ESRFET#requires_sample_input">requires sample input</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#x-ray" title="https://w3id.org/PaN/ESRFET#x-ray">x ray</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#requires_sample_input_property" title="https://w3id.org/PaN/ESRFET#requires_sample_input_property">requires sample input property</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#speckle_pattern" title="https://w3id.org/PaN/ESRFET#speckle_pattern">speckle pattern</a> <sup class="type-c" title="class">c</sup>)
    </dd>
    <dt>
     has super-classes
@@ -5651,7 +5628,7 @@ This section provides details for each class and property defined by The ESRF Ex
     is equivalent to
    </dt>
    <dd>
-    <a href="#experimental_technique" title="https://w3id.org/PaN/ESRFET#experimental_technique">experimental technique</a> <sup class="type-c" title="class">c</sup> <span class="logic">and</span> (<a href="#measures_as_a_function_of" title="https://w3id.org/PaN/ESRFET#measures_as_a_function_of">measures as a function of</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="http://purl.org/pan-science/PaNET/PaNET01106" target="_blank" title="http://purl.org/pan-science/PaNET/PaNET01106">Pa N E T01106</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#measures_result_of_interaction" title="https://w3id.org/PaN/ESRFET#measures_result_of_interaction">measures result of interaction</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#diffusion" title="https://w3id.org/PaN/ESRFET#diffusion">diffusion</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#measures_result_of_interaction" title="https://w3id.org/PaN/ESRFET#measures_result_of_interaction">measures result of interaction</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#refraction" title="https://w3id.org/PaN/ESRFET#refraction">refraction</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#measures_result_of_interaction" title="https://w3id.org/PaN/ESRFET#measures_result_of_interaction">measures result of interaction</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#transmission" title="https://w3id.org/PaN/ESRFET#transmission">transmission</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#requires_sample_input" title="https://w3id.org/PaN/ESRFET#requires_sample_input">requires sample input</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#x-ray" title="https://w3id.org/PaN/ESRFET#x-ray">x ray</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#requires_sample_input_property" title="https://w3id.org/PaN/ESRFET#requires_sample_input_property">requires sample input property</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#speckle_pattern" title="https://w3id.org/PaN/ESRFET#speckle_pattern">speckle pattern</a> <sup class="type-c" title="class">c</sup>)
+    <a href="#experimental_technique" title="https://w3id.org/PaN/ESRFET#experimental_technique">experimental technique</a> <sup class="type-c" title="class">c</sup> <span class="logic">and</span> (<a href="#measures_as_a_function_of" title="https://w3id.org/PaN/ESRFET#measures_as_a_function_of">measures as a function of</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#imaging" title="https://w3id.org/PaN/ESRFET#imaging">imaging</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#measures_result_of_interaction" title="https://w3id.org/PaN/ESRFET#measures_result_of_interaction">measures result of interaction</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#diffusion" title="https://w3id.org/PaN/ESRFET#diffusion">diffusion</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#measures_result_of_interaction" title="https://w3id.org/PaN/ESRFET#measures_result_of_interaction">measures result of interaction</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#refraction" title="https://w3id.org/PaN/ESRFET#refraction">refraction</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#measures_result_of_interaction" title="https://w3id.org/PaN/ESRFET#measures_result_of_interaction">measures result of interaction</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#transmission" title="https://w3id.org/PaN/ESRFET#transmission">transmission</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#requires_sample_input" title="https://w3id.org/PaN/ESRFET#requires_sample_input">requires sample input</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#x-ray" title="https://w3id.org/PaN/ESRFET#x-ray">x ray</a> <sup class="type-c" title="class">c</sup>) <span class="logic">and</span> (<a href="#requires_sample_input_property" title="https://w3id.org/PaN/ESRFET#requires_sample_input_property">requires sample input property</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#speckle_pattern" title="https://w3id.org/PaN/ESRFET#speckle_pattern">speckle pattern</a> <sup class="type-c" title="class">c</sup>)
    </dd>
   </dl>
  </div>
@@ -5857,51 +5834,20 @@ This section provides details for each class and property defined by The ESRF Ex
    </dl>
   </div>
  </div>
-</div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="dataproperties">
- <h3 id="dataproperties-headline" class="list">Data Properties</h3>
- <ul class="hlist">
-  <li><a href="#energy_range_unit" title="https://w3id.org/PaN/ESRFET#energy_range_unit">has energy range unit</a></li>
-  <li><a href="#energy_range_value" title="https://w3id.org/PaN/ESRFET#energy_range_value">has energy range value</a></li>
- </ul>
- <div class="entity" id="energy_range_unit">
-  <h3>has energy range unit<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://w3id.org/PaN/ESRFET#energy_range_unit</p>
-  <div class="description">
-   <dl>
-    <dt>
-     has range
-    </dt>
-    <dd>
-     <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
-    </dd>
-   </dl>
-  </div>
- </div>
- <div class="entity" id="energy_range_value">
-  <h3>has energy range value<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://w3id.org/PaN/ESRFET#energy_range_value</p>
-  <div class="description">
-   <dl>
-    <dt>
-     has range
-    </dt>
-    <dd>
-     <a href="http://www.w3.org/2001/XMLSchema#float" target="_blank" title="http://www.w3.org/2001/XMLSchema#float">float</a>
-    </dd>
-   </dl>
-  </div>
- </div>
 </div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="annotationproperties">
  <h3 id="annotationproperties" class="list">Annotation Properties</h3>
  <ul class="hlist">
   <li><a href="#http://purl.org/dc/terms/abstract" title="http://purl.org/dc/terms/abstract"> <span>abstract</span> </a></li>
+  <li><a href="#http://schema.org/affiliation" title="http://schema.org/affiliation"> <span>affiliation</span> </a></li>
   <li><a href="#http://www.w3.org/2004/02/skos/core#altLabel" title="http://www.w3.org/2004/02/skos/core#altLabel"> <span>alt Label</span> </a></li>
   <li><a href="#http://purl.org/dc/terms/contributor" title="http://purl.org/dc/terms/contributor"> <span>contributor</span> </a></li>
   <li><a href="#http://purl.org/dc/terms/created" title="http://purl.org/dc/terms/created"> <span>created</span> </a></li>
   <li><a href="#http://purl.org/dc/terms/creator" title="http://purl.org/dc/terms/creator"> <span>creator</span> </a></li>
+  <li><a href="#http://xmlns.com/foaf/0.1/homepage" title="http://xmlns.com/foaf/0.1/homepage"> <span>homepage</span> </a></li>
   <li><a href="#http://purl.org/dc/terms/license" title="http://purl.org/dc/terms/license"> <span>license</span> </a></li>
   <li><a href="#http://xmlns.com/foaf/0.1/mbox" title="http://xmlns.com/foaf/0.1/mbox"> <span>mbox</span> </a></li>
   <li><a href="#http://purl.org/dc/terms/modified" title="http://purl.org/dc/terms/modified"> <span>modified</span> </a></li>
+  <li><a href="#http://xmlns.com/foaf/0.1/name" title="http://xmlns.com/foaf/0.1/name"> <span>name</span> </a></li>
   <li><a href="#http://www.w3.org/2004/02/skos/core#prefLabel" title="http://www.w3.org/2004/02/skos/core#prefLabel"> <span>pref Label</span> </a></li>
   <li><a href="#http://purl.org/vocab/vann/preferredNamespacePrefix" title="http://purl.org/vocab/vann/preferredNamespacePrefix"> <span>preferred Namespace Prefix</span> </a></li>
   <li><a href="#http://purl.org/vocab/vann/preferredNamespaceUri" title="http://purl.org/vocab/vann/preferredNamespaceUri"> <span>preferred Namespace Uri</span> </a></li>
@@ -5910,6 +5856,10 @@ This section provides details for each class and property defined by The ESRF Ex
  <div class="entity" id="http://purl.org/dc/terms/abstract">
   <h3>abstract<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://purl.org/dc/terms/abstract</p>
+ </div>
+ <div class="entity" id="http://schema.org/affiliation">
+  <h3>affiliation<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://schema.org/affiliation</p>
  </div>
  <div class="entity" id="http://www.w3.org/2004/02/skos/core#altLabel">
   <h3>alt Label<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
@@ -5927,6 +5877,10 @@ This section provides details for each class and property defined by The ESRF Ex
   <h3>creator<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://purl.org/dc/terms/creator</p>
  </div>
+ <div class="entity" id="http://xmlns.com/foaf/0.1/homepage">
+  <h3>homepage<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://xmlns.com/foaf/0.1/homepage</p>
+ </div>
  <div class="entity" id="http://purl.org/dc/terms/license">
   <h3>license<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://purl.org/dc/terms/license</p>
@@ -5938,6 +5892,10 @@ This section provides details for each class and property defined by The ESRF Ex
  <div class="entity" id="http://purl.org/dc/terms/modified">
   <h3>modified<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://purl.org/dc/terms/modified</p>
+ </div>
+ <div class="entity" id="http://xmlns.com/foaf/0.1/name">
+  <h3>name<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://xmlns.com/foaf/0.1/name</p>
  </div>
  <div class="entity" id="http://www.w3.org/2004/02/skos/core#prefLabel">
   <h3>pref Label<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
@@ -5959,13 +5917,11 @@ This section provides details for each class and property defined by The ESRF Ex
  <h3 id="namedindividuals" class="list">Named Individuals</h3>
  <ul class="hlist">
   <li><a href="#ESRF" title="https://w3id.org/PaN/ESRFET#ESRF"> <span>E S R F</span> </a></li>
-  <li><a href="#example_photon_count" title="https://w3id.org/PaN/ESRFET#example_photon_count"> <span>example photon count</span> </a></li>
   <li><a href="#person/GKoumoutsos" title="https://w3id.org/PaN/ESRFET#person/GKoumoutsos"> <span>person/ G Koumoutsos</span> </a></li>
   <li><a href="#person/LBroche" title="https://w3id.org/PaN/ESRFET#person/LBroche"> <span>person/ L Broche</span> </a></li>
   <li><a href="#person/MBodin" title="https://w3id.org/PaN/ESRFET#person/MBodin"> <span>person/ M Bodin</span> </a></li>
   <li><a href="#person/POAutran" title="https://w3id.org/PaN/ESRFET#person/POAutran"> <span>person/ P O Autran</span> </a></li>
   <li><a href="#person/WDeNolf" title="https://w3id.org/PaN/ESRFET#person/WDeNolf"> <span>person/ W De Nolf</span> </a></li>
-  <li><a href="#wrong" title="https://w3id.org/PaN/ESRFET#wrong"> <span>wrong</span> </a></li>
  </ul>
  <div class="entity" id="ESRF">
   <h3>E S R F<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
@@ -5985,18 +5941,6 @@ This section provides details for each class and property defined by The ESRF Ex
    </dd>
    <dd>
     <a href="http://xmlns.com/foaf/0.1/name" target="_blank" title="http://xmlns.com/foaf/0.1/name">name</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"ESRF"</span>
-   </dd>
-  </dl>
- </div>
- <div class="entity" id="example_photon_count">
-  <h3>example photon count<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://w3id.org/PaN/ESRFET#example_photon_count</p>
-  <dl class="description">
-   <dt>
-    belongs to
-   </dt>
-   <dd>
-    <a href="#photon_count" title="https://w3id.org/PaN/ESRFET#photon_count">photon count</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -6117,24 +6061,11 @@ This section provides details for each class and property defined by The ESRF Ex
    </dd>
   </dl>
  </div>
- <div class="entity" id="wrong">
-  <h3>wrong<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://w3id.org/PaN/ESRFET#wrong</p>
-  <dl class="description">
-   <dt>
-    has facts
-   </dt>
-   <dd>
-    <a href="#measures_interaction_result_property" title="https://w3id.org/PaN/ESRFET#measures_interaction_result_property">measures interaction result property</a> <sup class="type-op" title="object property">op</sup> <a href="#example_photon_count" title="https://w3id.org/PaN/ESRFET#example_photon_count">example photon count</a> <sup class="type-ni" title="named individual">ni</sup>
-   </dd>
-  </dl>
- </div>
 </div><div id="legend">
 <h2>Legend <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
 <div   class="entity">
 <sup class="type-c" title="Classes">c</sup>: Classes <br/>
 <sup class="type-op" title="Object Properties">op</sup>: Object Properties <br/>
-<sup class="type-dp" title="Data Properties">dp</sup>: Data Properties <br/>
 <sup class="type-ni" title="Named Individuals">ni</sup>: Named Individuals <br/>
 <sup class="type-ep" title="External Properties">ep</sup>: External Properties
 </div>

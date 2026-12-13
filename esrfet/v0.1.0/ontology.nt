@@ -1,6 +1,5 @@
 <https://w3id.org/PaN/ESRFET> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
 <https://w3id.org/PaN/ESRFET> <http://www.w3.org/2002/07/owl#versionIRI> <https://w3id.org/PaN/ESRFET/v0.1.0> .
-<https://w3id.org/PaN/ESRFET> <http://www.w3.org/2002/07/owl#imports> <http://purl.org/pan-science/PaNET/PaNET.owl> .
 <https://w3id.org/PaN/ESRFET> <http://purl.org/dc/terms/abstract> "The ESRFET ontology describes beamline experimental techniques at ESRF to enhance the FAIRness of experimental metadata. It supports semantic interoperability and reasoning over relationships between techniques." .
 <https://w3id.org/PaN/ESRFET> <http://purl.org/dc/terms/contributor> <https://w3id.org/PaN/ESRFET#person/LBroche> .
 <https://w3id.org/PaN/ESRFET> <http://purl.org/dc/terms/contributor> <https://w3id.org/PaN/ESRFET#person/MBodin> .
@@ -51,14 +50,23 @@
 # http://purl.org/vocab/vann/preferredNamespaceUri
 <http://purl.org/vocab/vann/preferredNamespaceUri> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
+# http://schema.org/affiliation
+<http://schema.org/affiliation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
 # http://www.w3.org/2004/02/skos/core#altLabel
 <http://www.w3.org/2004/02/skos/core#altLabel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
 # http://www.w3.org/2004/02/skos/core#prefLabel
 <http://www.w3.org/2004/02/skos/core#prefLabel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
+# http://xmlns.com/foaf/0.1/homepage
+<http://xmlns.com/foaf/0.1/homepage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
 # http://xmlns.com/foaf/0.1/mbox
 <http://xmlns.com/foaf/0.1/mbox> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://xmlns.com/foaf/0.1/name
+<http://xmlns.com/foaf/0.1/name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
 # 
 # 
@@ -130,25 +138,6 @@
 # 
 # #################################################################
 # #
-# #    Data properties
-# #
-# #################################################################
-# 
-# 
-# https://w3id.org/PaN/ESRFET#energy_range_unit
-<https://w3id.org/PaN/ESRFET#energy_range_unit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://w3id.org/PaN/ESRFET#energy_range_unit> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
-<https://w3id.org/PaN/ESRFET#energy_range_unit> <http://www.w3.org/2000/01/rdf-schema#label> "has energy range unit" .
-# 
-# https://w3id.org/PaN/ESRFET#energy_range_value
-<https://w3id.org/PaN/ESRFET#energy_range_value> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://w3id.org/PaN/ESRFET#energy_range_value> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#float> .
-<https://w3id.org/PaN/ESRFET#energy_range_value> <http://www.w3.org/2000/01/rdf-schema#label> "has energy range value" .
-# 
-# 
-# 
-# #################################################################
-# #
 # #    Classes
 # #
 # #################################################################
@@ -156,6 +145,9 @@
 # 
 # http://xmlns.com/foaf/0.1/Organization
 <http://xmlns.com/foaf/0.1/Organization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# http://xmlns.com/foaf/0.1/Person
+<http://xmlns.com/foaf/0.1/Person> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 # 
 # https://w3id.org/PaN/ESRFET#ARPES
 <https://w3id.org/PaN/ESRFET#ARPES> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -1427,12 +1419,12 @@ _:genid334 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRF
 _:genid334 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid333 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid335 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid336 .
-_:genid336 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_incident_energies> .
+_:genid336 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#imaging> .
 _:genid336 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_as_a_function_of> .
 _:genid336 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid335 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid337 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid338 .
-_:genid338 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://purl.org/pan-science/PaNET/PaNET01106> .
+_:genid338 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_incident_energies> .
 _:genid338 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_as_a_function_of> .
 _:genid338 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid337 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
@@ -1903,7 +1895,7 @@ _:genid448 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRF
 _:genid448 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid447 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid449 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid450 .
-_:genid450 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://purl.org/pan-science/PaNET/PaNET01106> .
+_:genid450 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#imaging> .
 _:genid450 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_as_a_function_of> .
 _:genid450 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid449 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
@@ -1975,7 +1967,7 @@ _:genid468 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRF
 _:genid468 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid467 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid469 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid470 .
-_:genid470 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://purl.org/pan-science/PaNET/PaNET01106> .
+_:genid470 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#imaging> .
 _:genid470 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_as_a_function_of> .
 _:genid470 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid469 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
@@ -3082,7 +3074,7 @@ _:genid734 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRF
 _:genid734 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid733 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid735 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid736 .
-_:genid736 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://purl.org/pan-science/PaNET/PaNET01106> .
+_:genid736 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#imaging> .
 _:genid736 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_as_a_function_of> .
 _:genid736 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid735 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
@@ -3551,7 +3543,7 @@ _:genid842 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRF
 _:genid842 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid841 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid843 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid844 .
-_:genid844 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://purl.org/pan-science/PaNET/PaNET01106> .
+_:genid844 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#imaging> .
 _:genid844 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_as_a_function_of> .
 _:genid844 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid843 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
@@ -3815,7 +3807,6 @@ _:genid860 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/PaN/ESRFET#hard_x-ray
 <https://w3id.org/PaN/ESRFET#hard_x-ray> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#hard_x-ray> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#named_photon_energy_ranges> .
-<https://w3id.org/PaN/ESRFET#hard_x-ray> <http://www.w3.org/2000/01/rdf-schema#comment> "Defined using an object property (has_photon_energy_range) to connect to another class (photon_energy_range) that has the data properties (value and unit). It creates a chain where the characteristics of other classes included in the definition define the class. Works with the reasoner!" .
 # 
 # https://w3id.org/PaN/ESRFET#high_angular_resolution
 <https://w3id.org/PaN/ESRFET#high_angular_resolution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4127,31 +4118,6 @@ _:genid860 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # https://w3id.org/PaN/ESRFET#soft_x-ray
 <https://w3id.org/PaN/ESRFET#soft_x-ray> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/PaN/ESRFET#soft_x-ray> <http://www.w3.org/2002/07/owl#equivalentClass> _:genid861 .
-_:genid861 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-_:genid861 <http://www.w3.org/2002/07/owl#intersectionOf> _:genid869 .
-_:genid869 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid864 .
-_:genid864 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid862 .
-_:genid862 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid862 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid863 .
-_:genid863 <http://www.w3.org/2002/07/owl#hasValue> "eV" .
-_:genid863 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#energy_range_unit> .
-_:genid863 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-_:genid862 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid864 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid865 .
-_:genid865 <http://www.w3.org/2002/07/owl#someValuesFrom> _:genid866 .
-_:genid866 <http://www.w3.org/2002/07/owl#withRestrictions> _:genid867 .
-_:genid867 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid867 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid868 .
-_:genid868 <http://www.w3.org/2001/XMLSchema#minInclusive> "5.0"^^<http://www.w3.org/2001/XMLSchema#float> .
-_:genid867 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid866 <http://www.w3.org/2002/07/owl#onDatatype> <http://www.w3.org/2001/XMLSchema#float> .
-_:genid866 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
-_:genid865 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#energy_range_value> .
-_:genid865 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-_:genid864 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid869 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/PaN/ESRFET#named_photon_energy_ranges> .
-_:genid869 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 <https://w3id.org/PaN/ESRFET#soft_x-ray> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#named_photon_energy_ranges> .
 # 
 # https://w3id.org/PaN/ESRFET#space_time
@@ -4255,36 +4221,36 @@ _:genid869 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # https://w3id.org/PaN/ESRFET#3DXRD
 <https://w3id.org/PaN/ESRFET#3DXRD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/PaN/ESRFET#3DXRD> <http://www.w3.org/2002/07/owl#equivalentClass> _:genid870 .
-_:genid870 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-_:genid870 <http://www.w3.org/2002/07/owl#intersectionOf> _:genid879 .
-_:genid879 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid877 .
-_:genid877 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid875 .
-_:genid875 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid873 .
-_:genid873 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid871 .
-_:genid871 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid871 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid872 .
-_:genid872 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#polycrystalline_sample> .
-_:genid872 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#requires_sample_type> .
-_:genid872 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-_:genid871 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid873 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid874 .
-_:genid874 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#x-ray> .
-_:genid874 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#requires_sample_input> .
-_:genid874 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-_:genid873 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid875 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid876 .
-_:genid876 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering> .
-_:genid876 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_result_of_interaction> .
-_:genid876 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-_:genid875 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid877 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid878 .
-_:genid878 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#tomography> .
-_:genid878 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_as_a_function_of> .
-_:genid878 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-_:genid877 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid879 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/PaN/ESRFET#experimental_technique> .
-_:genid879 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+<https://w3id.org/PaN/ESRFET#3DXRD> <http://www.w3.org/2002/07/owl#equivalentClass> _:genid861 .
+_:genid861 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid861 <http://www.w3.org/2002/07/owl#intersectionOf> _:genid870 .
+_:genid870 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid868 .
+_:genid868 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid866 .
+_:genid866 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid864 .
+_:genid864 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid862 .
+_:genid862 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid862 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid863 .
+_:genid863 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#polycrystalline_sample> .
+_:genid863 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#requires_sample_type> .
+_:genid863 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid862 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid864 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid865 .
+_:genid865 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#x-ray> .
+_:genid865 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#requires_sample_input> .
+_:genid865 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid864 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid866 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid867 .
+_:genid867 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering> .
+_:genid867 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_result_of_interaction> .
+_:genid867 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid866 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid868 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid869 .
+_:genid869 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#tomography> .
+_:genid869 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_as_a_function_of> .
+_:genid869 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid868 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid870 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/PaN/ESRFET#experimental_technique> .
+_:genid870 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 <https://w3id.org/PaN/ESRFET#3DXRD> <http://www.w3.org/2000/01/rdf-schema#comment> "3DXRD is a far field diffraction technique capable of reconstructing polycrystalline materials from the individual diffraction spots recorded in the diffraction pattern given that the crystallographic parameters of the material are known. The success of the technique is based on the ability of the individual diffraction spots to be separated. This means there is a trade off between the number of grains and the degree of strain that is measurable." .
 <https://w3id.org/PaN/ESRFET#3DXRD> <http://www.w3.org/2000/01/rdf-schema#label> "3DXRD" .
 <https://w3id.org/PaN/ESRFET#3DXRD> <http://www.w3.org/2004/02/skos/core#prefLabel> "3D X-ray Diffraction" .
@@ -4304,14 +4270,6 @@ _:genid879 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://w3id.org/PaN/ESRFET#ESRF> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://ror.org/02550n020> .
 <https://w3id.org/PaN/ESRFET#ESRF> <http://xmlns.com/foaf/0.1/homepage> <http://www.esrf.fr> .
 <https://w3id.org/PaN/ESRFET#ESRF> <http://xmlns.com/foaf/0.1/name> "ESRF" .
-# 
-# https://w3id.org/PaN/ESRFET#example_photon_count
-<https://w3id.org/PaN/ESRFET#example_photon_count> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<https://w3id.org/PaN/ESRFET#example_photon_count> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/PaN/ESRFET#photon_count> .
-# 
-# https://w3id.org/PaN/ESRFET#wrong
-<https://w3id.org/PaN/ESRFET#wrong> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<https://w3id.org/PaN/ESRFET#wrong> <https://w3id.org/PaN/ESRFET#measures_interaction_result_property> <https://w3id.org/PaN/ESRFET#example_photon_count> .
 # 
 # https://w3id.org/PaN/ESRFET#person/GKoumoutsos
 <https://w3id.org/PaN/ESRFET#person/GKoumoutsos> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
@@ -4352,12 +4310,6 @@ _:genid879 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://w3id.org/PaN/ESRFET#person/WDeNolf> <http://xmlns.com/foaf/0.1/mbox> "dau-pydev@esrf.fr"^^<http://www.w3.org/2000/01/rdf-schema#Literal> .
 <https://w3id.org/PaN/ESRFET#person/WDeNolf> <http://xmlns.com/foaf/0.1/name> "Wout De Nolf" .
 # 
-_:genid880 <http://xmlns.com/foaf/0.1/name> "Giannis Koumoutsos" .
-_:genid881 <http://schema.org/affiliation> _:genid882 .
-_:genid882 <http://xmlns.com/foaf/0.1/name> "ESRF" .
-_:genid882 <http://xmlns.com/foaf/0.1/homepage> "http://www.esrf.fr"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
-_:genid882 <http://www.w3.org/2000/01/rdf-schema#seeAlso> "https://ror.org/02550n020"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
-_:genid881 <http://xmlns.com/foaf/0.1/name> "Wout De Nolf" .
 # 
 # 
 # #################################################################
@@ -4367,40 +4319,40 @@ _:genid881 <http://xmlns.com/foaf/0.1/name> "Wout De Nolf" .
 # #################################################################
 # 
 # 
-_:genid883 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .
-_:genid883 <http://www.w3.org/2002/07/owl#members> _:genid890 .
-_:genid890 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid889 .
-_:genid889 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid888 .
-_:genid888 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid887 .
-_:genid887 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid886 .
-_:genid886 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid885 .
-_:genid885 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid884 .
-_:genid884 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid884 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/PaN/ESRFET#space_time> .
-_:genid884 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid885 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/PaN/ESRFET#sample_type> .
-_:genid885 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid886 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/PaN/ESRFET#sample_input_property> .
-_:genid886 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid887 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/PaN/ESRFET#sample_input> .
-_:genid887 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid888 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/PaN/ESRFET#detector_type> .
-_:genid888 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid889 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/PaN/ESRFET#detected_cascade_of_events_property> .
-_:genid889 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid890 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected> .
-_:genid890 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid871 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .
+_:genid871 <http://www.w3.org/2002/07/owl#members> _:genid878 .
+_:genid878 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid877 .
+_:genid877 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid876 .
+_:genid876 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid875 .
+_:genid875 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid874 .
+_:genid874 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid873 .
+_:genid873 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid872 .
+_:genid872 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid872 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/PaN/ESRFET#space_time> .
+_:genid872 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid873 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/PaN/ESRFET#sample_type> .
+_:genid873 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid874 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/PaN/ESRFET#sample_input_property> .
+_:genid874 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid875 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/PaN/ESRFET#sample_input> .
+_:genid875 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid876 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/PaN/ESRFET#detector_type> .
+_:genid876 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid877 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/PaN/ESRFET#detected_cascade_of_events_property> .
+_:genid877 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid878 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected> .
+_:genid878 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 # 
-_:genid891 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .
-_:genid891 <http://www.w3.org/2002/07/owl#members> _:genid894 .
-_:genid894 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid893 .
-_:genid893 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid892 .
-_:genid892 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid892 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/PaN/ESRFET#partial_photon_energy_window> .
-_:genid892 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid893 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/PaN/ESRFET#narrow_photon_energy_window> .
-_:genid893 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid894 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/PaN/ESRFET#full_photon_energy_window> .
-_:genid894 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid879 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .
+_:genid879 <http://www.w3.org/2002/07/owl#members> _:genid882 .
+_:genid882 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid881 .
+_:genid881 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid880 .
+_:genid880 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid880 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/PaN/ESRFET#partial_photon_energy_window> .
+_:genid880 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid881 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/PaN/ESRFET#narrow_photon_energy_window> .
+_:genid881 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid882 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/PaN/ESRFET#full_photon_energy_window> .
+_:genid882 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 # 
 # Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/
