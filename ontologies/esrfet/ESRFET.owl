@@ -6567,7 +6567,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#monochromatic_beam</IRI>
-        <Literal>Photon energy bandwidth is smaller than ???</Literal>
+        <Literal>Relative photon energy bandwidth (ΔE/E) smaller than approximately 1e-3. For example, the beam after a Si(111) crystal monochromator (ΔE/E of approximately 1e-4).</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6652,7 +6652,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#photon_direction_with_respect_to_primary_beam</IRI>
-        <Literal>Not sure we need this. This was XRPD (angular dispersive) vs. ED-XRPD (energy dispersive).</Literal>
+        <Literal>The technique measures the direction of the detected photons with respect to the primary beam (scattering angle). For example, an angle-dispersive measurement records the scattered photons as a function of this angle. An energy-dispersive measurement keeps the angle fixed and measures the photon energy instead.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6682,7 +6682,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#pink_beam</IRI>
-        <Literal>Photon energy bandwidth is between ???</Literal>
+        <Literal>Relative photon energy bandwidth (ΔE/E) of approximately 1e-3 to 1e-1, typically 1e-2. For example, one undulator harmonic without a crystal monochromator, or the beam after a multilayer monochromator.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -7231,7 +7231,7 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</L
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#white_beam</IRI>
-        <Literal>Photon energy bandwidth is greater than ???</Literal>
+        <Literal>Relative photon energy bandwidth (ΔE/E) greater than approximately 1e-1. For example, the beam of a bending magnet or a wiggler with only filters or mirrors. Energy-dispersive measurements at a fixed scattering angle can use a white beam.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
