@@ -25,6 +25,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - HR-XRPD: add `analyzer_crystal` and use `high_angular_resolution` instead of `high_precision_in_Q_space`.
 - `soft_x-ray` and `hard_x-ray`: subclasses of `x-ray`.
 - Vacuum ranges follow ISO 3529-1.
+- `macro_sample_spatial_resolution`: more than 500 µm instead of more than 100 µm.
+- `ramp_compression` and `shock_compression`: defined by the absence or presence of a shock front instead of strain rates.
 
 ### Deprecated
 
@@ -45,6 +47,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `total_electrons`: no longer equivalent to `auger_electrons` or `photo_electrons`, it means all emitted electrons together.
 - TFY-XAS, PFY-XAS and HERFD-XAS are no longer equivalent.
 - SIXES: no longer inferred to be a child of HERFD-XAS.
+- `small_length_scales`, `large_length_scales` and `ultra_large_length_scales`: the Q ranges agree with the d ranges (Q = 2π/d).
 
 ## [2.1.0]
 

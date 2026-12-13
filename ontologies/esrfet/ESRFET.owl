@@ -6371,11 +6371,7 @@ Resolving power (Δ2θ/2θ)</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#large_length_scales</IRI>
-        <Literal>Length Scale d (Å) = 10 – 1000
-
-Q-Range (Å−1) = 0.01 – 0.1
-
-Large structural features: supramolecular structures, particle sizes, and shapes</Literal>
+        <Literal>The technique resolves structures with a size d of 10 Å to 1000 Å (Q = 2π/d of approximately 0.0063 Å⁻¹ to 0.63 Å⁻¹): the size range of 1 nm to 100 nm of ISO 17867 (small-angle X-ray scattering). For example, supramolecular structures and the size and shape of particles.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6460,7 +6456,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#macro_sample_spatial_resolution</IRI>
-        <Literal>Sample properties are measured with a resolution in space greater than 100 micron.</Literal>
+        <Literal>The technique measures sample properties with a spatial resolution of more than 500 µm.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6755,7 +6751,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#ramp_compression</IRI>
-        <Literal>Lower strain rates (~10^3 to 10^6 s⁻¹)</Literal>
+        <Literal>Compression of the sample by a smooth increase of pressure, without a shock front. Ramp compression heats the sample less than shock compression.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6971,7 +6967,7 @@ and remove this class</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#shock_compression</IRI>
-        <Literal>High strain rates (~10^6 to 10^9 s⁻¹).</Literal>
+        <Literal>Compression of the sample by a shock wave: a sudden jump of pressure, density and temperature.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -7001,11 +6997,7 @@ and remove this class</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#small_length_scales</IRI>
-        <Literal>Length Scale d (Å) = 1 – 10
-
-Q-Range (Å−1) = 0.1 – 2.5
-
-Small structural features: Atomic distances, crystal lattice spacings, molecular packing</Literal>
+        <Literal>The technique resolves structures with a size d of 1 Å to 10 Å (Q = 2π/d of approximately 0.63 Å⁻¹ to 6.3 Å⁻¹): below the size range of ISO 17867 (small-angle X-ray scattering). For example, atomic distances, crystal lattice spacings and molecular packing.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -7150,11 +7142,7 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#ultra_large_length_scales</IRI>
-        <Literal>Length Scale d (Å) = 1000 - 10000
-
-Q-Range (Å−1) = 0.0001 - 0.01
-
-Ultra Large structural features: large aggregates, clusters, and larger pores</Literal>
+        <Literal>The technique resolves structures with a size d of 1000 Å to 10000 Å (Q = 2π/d of approximately 0.00063 Å⁻¹ to 0.0063 Å⁻¹): above the size range of ISO 17867 (small-angle X-ray scattering). For example, large aggregates, clusters and large pores.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
