@@ -1261,6 +1261,11 @@ This ontology has the following classes and properties.</span>
       </a>
    </li>
    <li>
+      <a href="#http://purl.org/dc/terms/isReplacedBy" title="http://purl.org/dc/terms/isReplacedBy">
+         <span>is Replaced By</span>
+      </a>
+   </li>
+   <li>
       <a href="#http://purl.org/dc/terms/license" title="http://purl.org/dc/terms/license">
          <span>license</span>
       </a>
@@ -2861,7 +2866,7 @@ This section provides details for each class and property defined by The ESRF Ex
   <h3>high angular resolution<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/PaN/ESRFET#high_angular_resolution</p>
   <div class="comment">
-   <span class="markdown">For example min(ΔQ) = 1e-4 Å-1 to 5e-4 Å-1 Angular resolution: min(Δ2θ) = 0.001° to 0.005° Resolving power (Δ2θ/2θ)</span>
+   <span class="markdown">Relative angular resolution (Δ2θ/2θ) &lt;= 5e-4. The angle is the scattering angle with respect to the primary beam.</span>
   </div>
   <dl class="description">
    <dt>
@@ -2899,6 +2904,14 @@ This section provides details for each class and property defined by The ESRF Ex
   <div class="comment">
    <span class="markdown">Deprecated as a relative resolution in scattering angle is a more common way, in which can we talk about angles and not Q which should be reflected in the name of the property.</span>
   </div>
+  <dl>
+   <dt>
+    Is deprecated
+   </dt>
+   <dd>
+    true
+   </dd>
+  </dl>
   <dl class="description">
    <dt>
     has super-classes
@@ -5844,6 +5857,7 @@ This section provides details for each class and property defined by The ESRF Ex
   <li><a href="#http://purl.org/dc/terms/created" title="http://purl.org/dc/terms/created"> <span>created</span> </a></li>
   <li><a href="#http://purl.org/dc/terms/creator" title="http://purl.org/dc/terms/creator"> <span>creator</span> </a></li>
   <li><a href="#http://xmlns.com/foaf/0.1/homepage" title="http://xmlns.com/foaf/0.1/homepage"> <span>homepage</span> </a></li>
+  <li><a href="#http://purl.org/dc/terms/isReplacedBy" title="http://purl.org/dc/terms/isReplacedBy"> <span>is Replaced By</span> </a></li>
   <li><a href="#http://purl.org/dc/terms/license" title="http://purl.org/dc/terms/license"> <span>license</span> </a></li>
   <li><a href="#http://xmlns.com/foaf/0.1/mbox" title="http://xmlns.com/foaf/0.1/mbox"> <span>mbox</span> </a></li>
   <li><a href="#http://purl.org/dc/terms/modified" title="http://purl.org/dc/terms/modified"> <span>modified</span> </a></li>
@@ -5880,6 +5894,10 @@ This section provides details for each class and property defined by The ESRF Ex
  <div class="entity" id="http://xmlns.com/foaf/0.1/homepage">
   <h3>homepage<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://xmlns.com/foaf/0.1/homepage</p>
+ </div>
+ <div class="entity" id="http://purl.org/dc/terms/isReplacedBy">
+  <h3>is Replaced By<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.org/dc/terms/isReplacedBy</p>
  </div>
  <div class="entity" id="http://purl.org/dc/terms/license">
   <h3>license<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>

@@ -4599,6 +4599,9 @@
   "@id" : "http://purl.org/dc/terms/creator",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
+  "@id" : "http://purl.org/dc/terms/isReplacedBy",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
   "@id" : "http://purl.org/dc/terms/license",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
@@ -7139,7 +7142,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#high_angular_resolution",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "For example min(ΔQ) = 1e-4 Å-1 to 5e-4 Å-1\n\nAngular resolution: min(Δ2θ) = 0.001° to 0.005°\n\nResolving power (Δ2θ/2θ)"
+    "@value" : "Relative angular resolution (Δ2θ/2θ) <= 5e-4. The angle is the scattering angle with respect to the primary beam."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#detection_resolution"
@@ -7159,13 +7162,20 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#high_precision_in_Q_space",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://purl.org/dc/terms/isReplacedBy" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#high_angular_resolution"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "Deprecated as a relative resolution in scattering angle is a more common way, in which can we talk about angles and not Q which should be reflected in the name of the property."
   }, {
-    "@value" : "Relative angular resolution (Δ2θ/2θ) <= 5e-4. The angle is the scattering angle with respect to the primary beam."
+    "@value" : "For example min(ΔQ) = 1e-4 Å-1 to 5e-4 Å-1\n\nAngular resolution: min(Δ2θ) = 0.001° to 0.005°\n\nResolving power (Δ2θ/2θ)"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#detection_resolution"
+  } ],
+  "http://www.w3.org/2002/07/owl#deprecated" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
   } ]
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#high_pressure",

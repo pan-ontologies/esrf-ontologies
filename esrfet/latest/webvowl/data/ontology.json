@@ -22,18 +22,18 @@
       "creator" : [ {
         "identifier" : "creator",
         "language" : "undefined",
-        "value" : "https://w3id.org/PaN/ESRFET#person/WDeNolf",
+        "value" : "https://w3id.org/PaN/ESRFET#person/GKoumoutsos",
         "type" : "iri"
       }, {
         "identifier" : "creator",
         "language" : "undefined",
-        "value" : "https://w3id.org/PaN/ESRFET#person/GKoumoutsos",
+        "value" : "https://w3id.org/PaN/ESRFET#person/WDeNolf",
         "type" : "iri"
       } ],
       "contributor" : [ {
         "identifier" : "contributor",
         "language" : "undefined",
-        "value" : "https://w3id.org/PaN/ESRFET#person/MBodin",
+        "value" : "https://w3id.org/PaN/ESRFET#person/LBroche",
         "type" : "iri"
       }, {
         "identifier" : "contributor",
@@ -43,7 +43,7 @@
       }, {
         "identifier" : "contributor",
         "language" : "undefined",
-        "value" : "https://w3id.org/PaN/ESRFET#person/LBroche",
+        "value" : "https://w3id.org/PaN/ESRFET#person/MBodin",
         "type" : "iri"
       } ],
       "created" : [ {
@@ -111,42 +111,42 @@
     "type" : "owl:Class"
   }, {
     "id" : "29",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "30",
     "type" : "owl:Class"
+  }, {
+    "id" : "31",
+    "type" : "owl:intersectionOf"
   }, {
     "id" : "32",
     "type" : "owl:Class"
   }, {
     "id" : "33",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "34",
     "type" : "owl:Class"
   }, {
-    "id" : "36",
+    "id" : "41",
     "type" : "owl:Class"
   }, {
     "id" : "42",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "40",
     "type" : "owl:Class"
   }, {
     "id" : "53",
     "type" : "owl:Class"
   }, {
     "id" : "56",
-    "type" : "owl:intersectionOf"
+    "type" : "owl:Class"
   }, {
     "id" : "57",
     "type" : "owl:intersectionOf"
   }, {
     "id" : "58",
-    "type" : "owl:Class"
+    "type" : "owl:intersectionOf"
   }, {
     "id" : "75",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "39",
+    "id" : "36",
     "type" : "owl:Class"
   }, {
     "id" : "80",
@@ -176,7 +176,7 @@
     "id" : "93",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "31",
+    "id" : "30",
     "type" : "owl:Class"
   }, {
     "id" : "101",
@@ -251,14 +251,14 @@
     "id" : "154",
     "type" : "owl:Class"
   }, {
-    "id" : "156",
+    "id" : "155",
     "type" : "owl:Class"
   }, {
     "id" : "157",
-    "type" : "owl:intersectionOf"
+    "type" : "owl:Class"
   }, {
     "id" : "158",
-    "type" : "owl:Class"
+    "type" : "owl:intersectionOf"
   }, {
     "id" : "78",
     "type" : "owl:Class"
@@ -299,10 +299,10 @@
     "id" : "208",
     "type" : "owl:Class"
   }, {
-    "id" : "14",
+    "id" : "211",
     "type" : "owl:Class"
   }, {
-    "id" : "211",
+    "id" : "14",
     "type" : "owl:Class"
   }, {
     "id" : "176",
@@ -362,11 +362,11 @@
     "id" : "118",
     "type" : "owl:Class"
   }, {
-    "id" : "134",
-    "type" : "owl:Class"
-  }, {
     "id" : "72",
     "type" : "owl:intersectionOf"
+  }, {
+    "id" : "134",
+    "type" : "owl:Class"
   }, {
     "id" : "256",
     "type" : "owl:Class"
@@ -404,7 +404,7 @@
     "id" : "48",
     "type" : "owl:Class"
   }, {
-    "id" : "35",
+    "id" : "38",
     "type" : "owl:Class"
   }, {
     "id" : "293",
@@ -443,11 +443,11 @@
     "id" : "288",
     "type" : "owl:Class"
   }, {
-    "id" : "331",
-    "type" : "owl:intersectionOf"
-  }, {
     "id" : "88",
     "type" : "owl:Class"
+  }, {
+    "id" : "331",
+    "type" : "owl:intersectionOf"
   }, {
     "id" : "332",
     "type" : "owl:intersectionOf"
@@ -524,26 +524,26 @@
     "id" : "50",
     "type" : "owl:Class"
   }, {
-    "id" : "37",
+    "id" : "34",
     "type" : "owl:Class"
   }, {
     "id" : "372",
     "type" : "owl:Class"
   }, {
-    "id" : "373",
-    "type" : "owl:intersectionOf"
-  }, {
     "id" : "25",
     "type" : "owl:Class"
+  }, {
+    "id" : "373",
+    "type" : "owl:intersectionOf"
   }, {
     "id" : "175",
     "type" : "owl:Class"
   }, {
-    "id" : "374",
-    "type" : "owl:intersectionOf"
-  }, {
     "id" : "178",
     "type" : "owl:Class"
+  }, {
+    "id" : "374",
+    "type" : "owl:intersectionOf"
   }, {
     "id" : "91",
     "type" : "owl:Class"
@@ -635,10 +635,10 @@
     "id" : "384",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "385",
+    "id" : "174",
     "type" : "owl:Class"
   }, {
-    "id" : "174",
+    "id" : "385",
     "type" : "owl:Class"
   }, {
     "id" : "386",
@@ -650,7 +650,7 @@
     "id" : "387",
     "type" : "owl:Class"
   }, {
-    "id" : "41",
+    "id" : "39",
     "type" : "owl:Class"
   }, {
     "id" : "351",
@@ -722,14 +722,14 @@
     "id" : "263",
     "type" : "owl:Class"
   }, {
-    "id" : "38",
+    "id" : "35",
+    "type" : "owl:Class"
+  }, {
+    "id" : "22",
     "type" : "owl:Class"
   }, {
     "id" : "418",
     "type" : "owl:intersectionOf"
-  }, {
-    "id" : "22",
-    "type" : "owl:Class"
   }, {
     "id" : "291",
     "type" : "owl:Class"
@@ -749,7 +749,7 @@
     "id" : "433",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "40",
+    "id" : "37",
     "type" : "owl:Class"
   }, {
     "id" : "316",
@@ -788,7 +788,7 @@
     "id" : "356",
     "type" : "owl:Class"
   }, {
-    "id" : "155",
+    "id" : "156",
     "type" : "owl:Class"
   }, {
     "id" : "345",
@@ -809,14 +809,14 @@
     "id" : "170",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "448",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "450",
+    "id" : "449",
     "type" : "owl:intersectionOf"
   }, {
     "id" : "45",
     "type" : "owl:Class"
+  }, {
+    "id" : "450",
+    "type" : "owl:intersectionOf"
   }, {
     "id" : "55",
     "type" : "owl:Class"
@@ -824,20 +824,20 @@
     "id" : "284",
     "type" : "owl:Class"
   }, {
-    "id" : "406",
+    "id" : "358",
     "type" : "owl:Class"
   }, {
-    "id" : "358",
+    "id" : "406",
     "type" : "owl:Class"
   }, {
     "id" : "62",
     "type" : "owl:Class"
   }, {
-    "id" : "451",
-    "type" : "owl:intersectionOf"
-  }, {
     "id" : "292",
     "type" : "owl:Class"
+  }, {
+    "id" : "451",
+    "type" : "owl:intersectionOf"
   }, {
     "id" : "457",
     "type" : "owl:intersectionOf"
@@ -936,7 +936,7 @@
       "IRI-based" : "extreme_temperature"
     },
     "comment" : {
-      "undefined" : "Fusion plasmas, stellar photospheres, inertial confinement"
+      "undefined" : "5,000 – 10⁷ K"
     },
     "id" : "26",
     "superClasses" : [ "27" ]
@@ -962,6 +962,15 @@
     "id" : "28",
     "superClasses" : [ "4" ]
   }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#right_circular_polarization",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "right_circular_polarization"
+    },
+    "id" : "29",
+    "superClasses" : [ "30" ]
+  }, {
     "iri" : "https://w3id.org/PaN/ESRFET#3DXRD",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
@@ -982,16 +991,7 @@
       "undefined" : "3DXRD is a far field diffraction technique capable of reconstructing polycrystalline materials from the individual diffraction spots recorded in the diffraction pattern given that the crystallographic parameters of the material are known. The success of the technique is based on the ability of the individual diffraction spots to be separated. This means there is a trade off between the number of grains and the degree of strain that is measurable."
     },
     "attributes" : [ "intersection" ],
-    "id" : "29"
-  }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#right_circular_polarization",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "right_circular_polarization"
-    },
-    "id" : "30",
-    "superClasses" : [ "31" ]
+    "id" : "31"
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#ultra_cryogenic_temperature",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -1000,10 +1000,34 @@
       "IRI-based" : "ultra_cryogenic_temperature"
     },
     "comment" : {
-      "undefined" : "< 1 K"
+      "undefined" : "Dilution refrigerators, quantum experiments"
     },
     "id" : "32",
     "superClasses" : [ "27" ]
+  }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#technique_property",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "technique_property"
+    },
+    "subClasses" : [ "34", "35", "36", "37", "38", "39", "40" ],
+    "comment" : {
+      "undefined" : "A characteristic or feature that describes what an experimental technique can do, how it works, or what kind of information it provides (like resolution, sensitivity, or the type of data it collects)."
+    },
+    "id" : "33"
+  }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#powder_sample",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "powder_sample"
+    },
+    "comment" : {
+      "undefined" : "A powder is a collection of tiny, separate crystalline particles with random orientations."
+    },
+    "id" : "41",
+    "superClasses" : [ "38" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#LDDS-XAS",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -1025,31 +1049,7 @@
       "undefined" : "Laser-Driven Dynamic Compression X-ray Absorption Spectroscopy (LDDC-XAS) measures X-ray absorption spectra of materials compressed by laser-driven dynamic pressure pulses, providing time-resolved insights into electronic and structural changes under extreme conditions."
     },
     "attributes" : [ "intersection" ],
-    "id" : "33"
-  }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#powder_sample",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "powder_sample"
-    },
-    "comment" : {
-      "undefined" : "A powder is a collection of tiny, separate crystalline particles with random orientations."
-    },
-    "id" : "34",
-    "superClasses" : [ "35" ]
-  }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#technique_property",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "technique_property"
-    },
-    "subClasses" : [ "37", "38", "39", "40", "35", "41", "42" ],
-    "comment" : {
-      "undefined" : "All the ranges of the object properties with experimental technique as domain."
-    },
-    "id" : "36"
+    "id" : "42"
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#detector_type",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -1061,8 +1061,8 @@
     "comment" : {
       "undefined" : "The interaction between the sample and sample input(s) leads to a cascade of events, the result has properties which are being detected with a detector that has certain characteristics."
     },
-    "id" : "42",
-    "superClasses" : [ "36" ]
+    "id" : "40",
+    "superClasses" : [ "33" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#detection_as_a_function_of_time",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -1074,29 +1074,28 @@
       "undefined" : "Used to describe techniques that involve time-resolved measurements"
     },
     "id" : "53",
-    "superClasses" : [ "38" ]
+    "superClasses" : [ "35" ]
   }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#XSPCT",
+    "iri" : "https://w3id.org/PaN/ESRFET#XDS",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "annotations" : {
       "prefLabel" : [ {
         "identifier" : "prefLabel",
         "language" : "undefined",
-        "value" : "X-ray Speckle Phase-Contrast Tomography",
+        "value" : "X-ray Diffuse Scattering",
         "type" : "label"
       } ]
     },
     "label" : {
-      "IRI-based" : "XSPCT",
-      "undefined" : "XSPCT"
+      "IRI-based" : "XDS",
+      "undefined" : "XDS"
     },
-    "intersection" : [ "4" ],
     "comment" : {
-      "undefined" : "X-ray Speckle Phase-Contrast Tomography (XSPCT) measures phase shifts by tracking speckle pattern distortions as the sample rotates, enabling 3D imaging of weakly absorbing materials and providing both phase and dark-field contrast, which is a measure for sample (in)homogeneity within one detector pixel."
+      "undefined" : "X-ray Diffuse Scattering (XDS) measures scattered X-rays away from Bragg peaks to probe local disorder, defects, thermal vibrations, and nanoscale structural fluctuations in materials."
     },
-    "attributes" : [ "intersection" ],
-    "id" : "56"
+    "id" : "56",
+    "superClasses" : [ "4" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#HiP-CT",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -1120,26 +1119,27 @@
     "attributes" : [ "intersection" ],
     "id" : "57"
   }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#XDS",
+    "iri" : "https://w3id.org/PaN/ESRFET#XSPCT",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
     "annotations" : {
       "prefLabel" : [ {
         "identifier" : "prefLabel",
         "language" : "undefined",
-        "value" : "X-ray Diffuse Scattering",
+        "value" : "X-ray Speckle Phase-Contrast Tomography",
         "type" : "label"
       } ]
     },
     "label" : {
-      "IRI-based" : "XDS",
-      "undefined" : "XDS"
+      "IRI-based" : "XSPCT",
+      "undefined" : "XSPCT"
     },
+    "intersection" : [ "4" ],
     "comment" : {
-      "undefined" : "X-ray Diffuse Scattering (XDS) measures scattered X-rays away from Bragg peaks to probe local disorder, defects, thermal vibrations, and nanoscale structural fluctuations in materials."
+      "undefined" : "X-ray Speckle Phase-Contrast Tomography (XSPCT) measures phase shifts by tracking speckle pattern distortions as the sample rotates, enabling 3D imaging of weakly absorbing materials and providing both phase and dark-field contrast, which is a measure for sample (in)homogeneity within one detector pixel."
     },
-    "id" : "58",
-    "superClasses" : [ "4" ]
+    "attributes" : [ "intersection" ],
+    "id" : "58"
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#WAXS",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -1173,8 +1173,8 @@
     "comment" : {
       "undefined" : "Properties of everything that influences the sample during an experiment."
     },
-    "id" : "39",
-    "superClasses" : [ "36" ]
+    "id" : "36",
+    "superClasses" : [ "33" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#XSPCI",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -1271,7 +1271,7 @@
       "undefined" : "A solid material in which the component atoms are arranged in a definite pattern and whose surface regularity reflects its internal symmetry."
     },
     "id" : "85",
-    "superClasses" : [ "35" ]
+    "superClasses" : [ "38" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#detected_photon_property",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -1279,12 +1279,12 @@
     "label" : {
       "IRI-based" : "detected_photon_property"
     },
-    "subClasses" : [ "31", "11", "86", "87", "88" ],
+    "subClasses" : [ "30", "11", "86", "87", "88" ],
     "comment" : {
       "undefined" : "The interaction between the sample and sample input(s) leads to a cascade of events, the result being photons which properties are being measured."
     },
     "id" : "12",
-    "superClasses" : [ "41" ]
+    "superClasses" : [ "39" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#NANO-XRD",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -1327,7 +1327,7 @@
       "IRI-based" : "high_angular_resolution"
     },
     "comment" : {
-      "undefined" : "For example min(ΔQ) = 1e-4 Å-1 to 5e-4 Å-1\n\nAngular resolution: min(Δ2θ) = 0.001° to 0.005°\n\nResolving power (Δ2θ/2θ)"
+      "undefined" : "Relative angular resolution (Δ2θ/2θ) <= 5e-4. The angle is the scattering angle with respect to the primary beam."
     },
     "attributes" : [ "equivalent" ],
     "id" : "90",
@@ -1361,8 +1361,8 @@
     "label" : {
       "IRI-based" : "polarization"
     },
-    "subClasses" : [ "98", "99", "30", "100" ],
-    "id" : "31",
+    "subClasses" : [ "98", "99", "29", "100" ],
+    "id" : "30",
     "superClasses" : [ "12" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#S-XRF",
@@ -1398,7 +1398,7 @@
       "undefined" : "The angle between the incident wave (photons or particles) and the sample surface."
     },
     "id" : "76",
-    "superClasses" : [ "39" ]
+    "superClasses" : [ "36" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#S-XRD",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -1418,12 +1418,12 @@
       }, {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "SXDM",
+        "value" : "Scanning X-ray Diffraction Microscopy",
         "type" : "label"
       }, {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "Scanning X-ray Diffraction Microscopy",
+        "value" : "SXDM",
         "type" : "label"
       } ]
     },
@@ -1591,17 +1591,17 @@
       "altLabel" : [ {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "SXRD",
-        "type" : "label"
-      }, {
-        "identifier" : "altLabel",
-        "language" : "undefined",
         "value" : "SCD",
         "type" : "label"
       }, {
         "identifier" : "altLabel",
         "language" : "undefined",
         "value" : "SC-XRD",
+        "type" : "label"
+      }, {
+        "identifier" : "altLabel",
+        "language" : "undefined",
+        "value" : "SXRD",
         "type" : "label"
       } ]
     },
@@ -1740,7 +1740,7 @@
       "IRI-based" : "extreme_pressure"
     },
     "comment" : {
-      "undefined" : "Planetary interiors, shock compression studies"
+      "undefined" : "> 1 × 10¹¹ Pa"
     },
     "id" : "128",
     "superClasses" : [ "79" ]
@@ -1755,7 +1755,7 @@
       "undefined" : "Detector that cannot distinguish the position of the waves (photons or particles) in space."
     },
     "id" : "49",
-    "superClasses" : [ "42" ]
+    "superClasses" : [ "40" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#PFY-XAS",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -1786,7 +1786,7 @@
       "IRI-based" : "sample_spatial_resolution_achieved_on_detection"
     },
     "comment" : {
-      "undefined" : "Sample properties are measured with a resolution in space determined by the detection mechanism (e.g. detector resolution or beam size)."
+      "undefined" : "achieved_on could be an object property of the  \"sample_spatial_resolution\" in this case:\n\n\"sample_spatial_resolution\"\n     achieved_on\n\"detection\"\n\nand remove this class"
     },
     "id" : "130",
     "superClasses" : [ "124" ]
@@ -1803,7 +1803,7 @@
     },
     "attributes" : [ "equivalent" ],
     "id" : "147",
-    "superClasses" : [ "37" ]
+    "superClasses" : [ "34" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#XHT",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -1827,18 +1827,6 @@
     "attributes" : [ "intersection" ],
     "id" : "151"
   }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#white_beam",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "white_beam"
-    },
-    "comment" : {
-      "undefined" : "Photon energy bandwidth is greater than ???"
-    },
-    "id" : "154",
-    "superClasses" : [ "155" ]
-  }, {
     "iri" : "https://w3id.org/PaN/ESRFET#DAC",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
@@ -1848,8 +1836,41 @@
     "comment" : {
       "undefined" : "Diamond Anvil Cell to apply pressure on the sample"
     },
-    "id" : "156",
-    "superClasses" : [ "40" ]
+    "id" : "154",
+    "superClasses" : [ "37" ]
+  }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#white_beam",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "white_beam"
+    },
+    "comment" : {
+      "undefined" : "Photon energy bandwidth is greater than ???"
+    },
+    "id" : "155",
+    "superClasses" : [ "156" ]
+  }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#FPDI",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "annotations" : {
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "undefined",
+        "value" : "Fabry-Pérot displacement interferometry",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "FPDI",
+      "undefined" : "FPDI"
+    },
+    "comment" : {
+      "undefined" : "Fabry-Pérot displacement interferometry (FPDI) measures minute changes in position by tracking shifts in the resonant frequencies of an optical cavity formed by two reflective surfaces. This technique provides sub-nanometer accuracy and resolution for dynamic displacement metrology."
+    },
+    "id" : "157",
+    "superClasses" : [ "4" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#FF-XANES",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -1871,28 +1892,7 @@
       "undefined" : "FF-XANES measures the near-edge region of the absorption spectrum across a 2D sample area using broad X-ray beam and an area detector, providing spatially resolved information on chemical state and electronic structure."
     },
     "attributes" : [ "intersection" ],
-    "id" : "157"
-  }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#FPDI",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "annotations" : {
-      "prefLabel" : [ {
-        "identifier" : "prefLabel",
-        "language" : "undefined",
-        "value" : "Fabry-Pérot displacement interferometry",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "FPDI",
-      "undefined" : "FPDI"
-    },
-    "comment" : {
-      "undefined" : "Fabry-Pérot displacement interferometry (FPDI) measures minute changes in position by tracking shifts in the resonant frequencies of an optical cavity formed by two reflective surfaces. This technique provides sub-nanometer accuracy and resolution for dynamic displacement metrology."
-    },
-    "id" : "158",
-    "superClasses" : [ "4" ]
+    "id" : "158"
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#primary_beam_modification",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -1902,7 +1902,7 @@
     },
     "subClasses" : [ "159", "160", "161" ],
     "id" : "78",
-    "superClasses" : [ "39" ]
+    "superClasses" : [ "36" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#CRYO-EM",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -1936,7 +1936,7 @@
       "undefined" : "Any material taken from a living organism or made of biological molecules, such as cells, tissues, membranes, proteins, nucleic acid, DNA, or viruses"
     },
     "id" : "163",
-    "superClasses" : [ "35" ]
+    "superClasses" : [ "38" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#ARPES",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -1965,9 +1965,9 @@
     "label" : {
       "IRI-based" : "experimental_technique"
     },
-    "subClasses" : [ "164", "111", "165", "23", "125", "28", "166", "167", "168", "58", "158", "169", "170", "83", "55", "60", "62", "64", "66", "68", "70", "72", "74", "44", "52", "3", "6", "8", "10", "17", "19", "22", "25", "171", "172", "173", "174", "175", "176", "177", "178", "103", "179", "180", "181", "182", "183", "184", "185", "186", "187", "188", "189", "190", "108", "109", "191" ],
+    "subClasses" : [ "164", "111", "165", "23", "125", "28", "166", "167", "168", "56", "157", "169", "170", "83", "55", "60", "62", "64", "66", "68", "70", "72", "74", "44", "52", "3", "6", "8", "10", "17", "19", "22", "25", "171", "172", "173", "174", "175", "176", "177", "178", "103", "179", "180", "181", "182", "183", "184", "185", "186", "187", "188", "189", "190", "108", "109", "191" ],
     "comment" : {
-      "undefined" : "A specific method or procedure used to perform experiments and gather data to investigate scientific questions."
+      "undefined" : "Every technique has a short description that tells what we measure and what you get out of it.\n\nIn addition, experimental techniques are semantically defined by\n- *what* a technique measures\n- *what* inputs it requires\n- *how* the measurement"
     },
     "id" : "4"
   }, {
@@ -2047,7 +2047,7 @@
       "undefined" : "Disperse incident wave photons in space with a polychromator (e.g. elliptically curved crystal in Bragg or Laue geometry)."
     },
     "id" : "77",
-    "superClasses" : [ "39" ]
+    "superClasses" : [ "36" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#MRT",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -2080,7 +2080,7 @@
       "undefined" : "A method of data collection where measuring one sample providse enough data that can be analyzed. You don't necessarily need many. Although might still do it for static purposes (e.g. measuring several lungs)."
     },
     "id" : "207",
-    "superClasses" : [ "38" ]
+    "superClasses" : [ "35" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#XGI",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -2117,18 +2117,6 @@
     "id" : "208",
     "superClasses" : [ "124" ]
   }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#full_photon_energy_window",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "full_photon_energy_window"
-    },
-    "comment" : {
-      "undefined" : "All detected photons are counted, without selecting a specific emission line."
-    },
-    "id" : "14",
-    "superClasses" : [ "11" ]
-  }, {
     "iri" : "https://w3id.org/PaN/ESRFET#scanning_imaging",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
@@ -2140,6 +2128,18 @@
     },
     "id" : "211",
     "superClasses" : [ "212" ]
+  }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#full_photon_energy_window",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "full_photon_energy_window"
+    },
+    "comment" : {
+      "undefined" : "All detected photons are counted, without selecting a specific emission line."
+    },
+    "id" : "14",
+    "superClasses" : [ "11" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#XMχD",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -2191,7 +2191,7 @@
       "IRI-based" : "vertical_linear_polarization"
     },
     "id" : "100",
-    "superClasses" : [ "31" ]
+    "superClasses" : [ "30" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#electrons",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -2200,7 +2200,7 @@
       "IRI-based" : "electrons"
     },
     "id" : "223",
-    "superClasses" : [ "40" ]
+    "superClasses" : [ "37" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#XFH",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -2255,7 +2255,7 @@
       "undefined" : "The interaction between the sample and sample input(s) leads to a cascade of events, the result being electrons which properties are being measured."
     },
     "id" : "114",
-    "superClasses" : [ "41" ]
+    "superClasses" : [ "39" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#atmospheric_pressure",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -2310,7 +2310,7 @@
       "IRI-based" : "full-field_imaging"
     },
     "comment" : {
-      "undefined" : "Image of the sample in a single measurement (no motion of beam, sample or detector)"
+      "undefined" : "Measure sample characteristics in a 2D plane in space by why of detection."
     },
     "id" : "232",
     "superClasses" : [ "212" ]
@@ -2406,7 +2406,7 @@
       "undefined" : "Detector that distinguishes the position of the waves (photons or particles) in a 1D strip (line with a certain thickness) in space by using an array of pixels which measure the waves independently."
     },
     "id" : "47",
-    "superClasses" : [ "42" ]
+    "superClasses" : [ "40" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#refraction",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -2418,7 +2418,7 @@
       "undefined" : "Detect waves (photons or particles) which are redirected as a result of passing from one medium to another."
     },
     "id" : "244",
-    "superClasses" : [ "37" ]
+    "superClasses" : [ "34" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#shock_compression",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -2440,19 +2440,7 @@
     },
     "subClasses" : [ "117", "121" ],
     "id" : "118",
-    "superClasses" : [ "38" ]
-  }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#low_temperature",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "low_temperature"
-    },
-    "comment" : {
-      "undefined" : "Liquid N₂ (77 K) up to room temperature (~293 K)"
-    },
-    "id" : "134",
-    "superClasses" : [ "27" ]
+    "superClasses" : [ "35" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#XRPD",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -2476,6 +2464,18 @@
     "attributes" : [ "intersection" ],
     "id" : "72",
     "superClasses" : [ "4" ]
+  }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#low_temperature",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "low_temperature"
+    },
+    "comment" : {
+      "undefined" : "Liquid N₂ (77 K) up to room temperature (~293 K)"
+    },
+    "id" : "134",
+    "superClasses" : [ "27" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#hard_x-ray",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -2502,13 +2502,21 @@
     "equivalent" : [ "90" ],
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
+    "annotations" : {
+      "isReplacedBy" : [ {
+        "identifier" : "isReplacedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/PaN/ESRFET#high_angular_resolution",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "high_precision_in_Q_space"
     },
     "comment" : {
-      "undefined" : "Relative angular resolution (Δ2θ/2θ) <= 5e-4. The angle is the scattering angle with respect to the primary beam."
+      "undefined" : "Deprecated as a relative resolution in scattering angle is a more common way, in which can we talk about angles and not Q which should be reflected in the name of the property."
     },
-    "attributes" : [ "equivalent" ],
+    "attributes" : [ "deprecated", "equivalent" ],
     "id" : "92",
     "superClasses" : [ "91" ]
   }, {
@@ -2635,7 +2643,7 @@
     },
     "intersection" : [ "4" ],
     "comment" : {
-      "undefined" : "Two definitions seem to exist for SIXES:\nSakurai et al. (1988): XAS with a Si(Li) detector.\nSimionovici et al. (2000): XRF maps at a few incident energies.\nThe second definition is chosen for this technique."
+      "undefined" : "Selectively Induced X-ray Emission Spectroscopy (SIXES) measures element- and state-specific X-ray emission by selectively exciting particular electronic states, recording a limited number of scanning X-ray fluorescence (S-XRF) maps at selected incident energies. This approach provides detailed insights into the electronic structure and chemical environment of complex materials while reducing data volume compared to full XANES mapping."
     },
     "attributes" : [ "intersection" ],
     "id" : "276"
@@ -2693,7 +2701,7 @@
       "undefined" : "Detector that distinguishes the position of the waves (photons or particles) in a 2D plane in space by using an array of pixels which measure the waves independently."
     },
     "id" : "48",
-    "superClasses" : [ "42" ]
+    "superClasses" : [ "40" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#sample_type",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -2701,12 +2709,12 @@
     "label" : {
       "IRI-based" : "sample_type"
     },
-    "subClasses" : [ "163", "34", "85", "291", "292" ],
+    "subClasses" : [ "163", "41", "85", "291", "292" ],
     "comment" : {
       "undefined" : "Charateristics of the sample being investigated."
     },
-    "id" : "35",
-    "superClasses" : [ "36" ]
+    "id" : "38",
+    "superClasses" : [ "33" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#MICRO-XRF",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -2721,12 +2729,12 @@
       "altLabel" : [ {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "μ-XRF",
+        "value" : "Micro-XRF",
         "type" : "label"
       }, {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "Micro-XRF",
+        "value" : "μ-XRF",
         "type" : "label"
       } ]
     },
@@ -2760,7 +2768,7 @@
       "IRI-based" : "left_circular_polarization"
     },
     "id" : "98",
-    "superClasses" : [ "31" ]
+    "superClasses" : [ "30" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#MICRO-XRD",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -2775,12 +2783,12 @@
       "altLabel" : [ {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "μ-XRD",
+        "value" : "Micro-XRD",
         "type" : "label"
       }, {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "Micro-XRD",
+        "value" : "μ-XRD",
         "type" : "label"
       } ]
     },
@@ -2861,7 +2869,7 @@
       "undefined" : "Detecting one result after atomic core excitation (fluorescence)"
     },
     "id" : "312",
-    "superClasses" : [ "37" ]
+    "superClasses" : [ "34" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#photon_count",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -2904,7 +2912,7 @@
       "undefined" : "Also referred to as \"dark-field\"."
     },
     "id" : "305",
-    "superClasses" : [ "37" ]
+    "superClasses" : [ "34" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#small_length_scales",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -2917,6 +2925,18 @@
     },
     "id" : "288",
     "superClasses" : [ "91" ]
+  }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#photon_energy",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "photon_energy"
+    },
+    "comment" : {
+      "undefined" : "Counting photons and their energy by semiconductors"
+    },
+    "id" : "88",
+    "superClasses" : [ "12" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#XAPCT",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -2939,18 +2959,6 @@
     },
     "attributes" : [ "intersection" ],
     "id" : "331"
-  }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#photon_energy",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "photon_energy"
-    },
-    "comment" : {
-      "undefined" : "Counting photons and their energy by semiconductors"
-    },
-    "id" : "88",
-    "superClasses" : [ "12" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#ED-XAS",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -3054,7 +3062,7 @@
       "IRI-based" : "ambient_temperature"
     },
     "comment" : {
-      "undefined" : "Reference: 20–25 °C"
+      "undefined" : "~300 K"
     },
     "id" : "139",
     "superClasses" : [ "27" ]
@@ -3110,7 +3118,7 @@
     },
     "subClasses" : [ "128", "355", "272", "356", "228", "357", "358", "81", "95", "97" ],
     "id" : "79",
-    "superClasses" : [ "39" ]
+    "superClasses" : [ "36" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#IXS",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -3265,7 +3273,7 @@
       "undefined" : "Detect as a function of the incident photon or particle energy"
     },
     "id" : "1",
-    "superClasses" : [ "38" ]
+    "superClasses" : [ "35" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#NR-XMLD",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -3428,7 +3436,7 @@
       "undefined" : "Detector that distinguishes the energy of the waves (photons or particles) it measures with a crystal monochromator which separates the energies in space."
     },
     "id" : "50",
-    "superClasses" : [ "42" ]
+    "superClasses" : [ "40" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -3440,8 +3448,8 @@
     "comment" : {
       "undefined" : "The interaction between the sample and sample input(s) leads to a cascade of events, the result of which is being detected."
     },
-    "id" : "37",
-    "superClasses" : [ "36" ]
+    "id" : "34",
+    "superClasses" : [ "33" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#serial_screening",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -3453,29 +3461,7 @@
       "undefined" : "A method of data collection where many samples of the same kind are streaming through the sample input (e.g. X-ray beam), one at a time. Measuring only one does not provide enough data that can be analyzed, you need many."
     },
     "id" : "372",
-    "superClasses" : [ "38" ]
-  }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#PCI",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "annotations" : {
-      "prefLabel" : [ {
-        "identifier" : "prefLabel",
-        "language" : "undefined",
-        "value" : "Phase-Contrast X-ray Imaging",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "PCI",
-      "undefined" : "PCI"
-    },
-    "intersection" : [ "4" ],
-    "comment" : {
-      "undefined" : "Phase-Contrast X-ray Imaging (PCI) measures phase shifts of X-rays transmitted through a sample to generate 2D images with enhanced contrast for weakly absorbing or low-Z materials. By exploiting phase variations rather than absorption, PCI reveals fine structural details such as internal boundaries, fibers, and low-density regions that are invisible in conventional absorption-based X-ray imaging."
-    },
-    "attributes" : [ "intersection" ],
-    "id" : "373"
+    "superClasses" : [ "35" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#XPCI",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -3509,6 +3495,28 @@
     "id" : "25",
     "superClasses" : [ "4" ]
   }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#PCI",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "annotations" : {
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "undefined",
+        "value" : "Phase-Contrast X-ray Imaging",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "PCI",
+      "undefined" : "PCI"
+    },
+    "intersection" : [ "4" ],
+    "comment" : {
+      "undefined" : "Phase-Contrast X-ray Imaging (PCI) measures phase shifts of X-rays transmitted through a sample to generate 2D images with enhanced contrast for weakly absorbing or low-Z materials. By exploiting phase variations rather than absorption, PCI reveals fine structural details such as internal boundaries, fibers, and low-density regions that are invisible in conventional absorption-based X-ray imaging."
+    },
+    "attributes" : [ "intersection" ],
+    "id" : "373"
+  }, {
     "iri" : "https://w3id.org/PaN/ESRFET#XDMR",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
@@ -3528,6 +3536,27 @@
       "undefined" : "X-ray Detected Magnetic Resonance (XDMR) measures changes in X-ray absorption or emission induced by magnetic resonance excitation, providing element-specific information on spin dynamics and magnetic excitations."
     },
     "id" : "175",
+    "superClasses" : [ "4" ]
+  }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#MPES",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "annotations" : {
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "undefined",
+        "value" : "Momentum-Resolved Photoemission Spectroscopy",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "MPES",
+      "undefined" : "MPES"
+    },
+    "comment" : {
+      "undefined" : "Momentum-Resolved Photoemission Spectroscopy (MPES) measures electron emission as a function of momentum and energy to reveal the dispersion and symmetry of electronic states in solids."
+    },
+    "id" : "178",
     "superClasses" : [ "4" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#EM",
@@ -3552,27 +3581,6 @@
     "attributes" : [ "intersection" ],
     "id" : "374"
   }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#MPES",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "annotations" : {
-      "prefLabel" : [ {
-        "identifier" : "prefLabel",
-        "language" : "undefined",
-        "value" : "Momentum-Resolved Photoemission Spectroscopy",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "MPES",
-      "undefined" : "MPES"
-    },
-    "comment" : {
-      "undefined" : "Momentum-Resolved Photoemission Spectroscopy (MPES) measures electron emission as a function of momentum and energy to reveal the dispersion and symmetry of electronic states in solids."
-    },
-    "id" : "178",
-    "superClasses" : [ "4" ]
-  }, {
     "iri" : "https://w3id.org/PaN/ESRFET#detection_resolution",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
@@ -3584,7 +3592,7 @@
       "undefined" : "The interaction between the sample and sample input(s) leads to a cascade of events, the resolution of the certain result properties are measured."
     },
     "id" : "91",
-    "superClasses" : [ "41" ]
+    "superClasses" : [ "39" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#diffraction",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -3597,7 +3605,7 @@
       "undefined" : "Detecting interference of elastically scattering photons or particles"
     },
     "id" : "309",
-    "superClasses" : [ "37" ]
+    "superClasses" : [ "34" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#XEOL",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -3688,12 +3696,12 @@
       "altLabel" : [ {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "XDT",
+        "value" : "X-ray Diffraction Topography",
         "type" : "label"
       }, {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "X-ray Diffraction Topography",
+        "value" : "XDT",
         "type" : "label"
       } ]
     },
@@ -3801,7 +3809,7 @@
     },
     "subClasses" : [ "349", "256", "354", "334", "345", "106" ],
     "id" : "107",
-    "superClasses" : [ "40" ]
+    "superClasses" : [ "37" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#USA-XPCS",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -3834,7 +3842,7 @@
       "undefined" : "Detect a reference compound or primary beam profile at the same time as measuring the actual sample."
     },
     "id" : "379",
-    "superClasses" : [ "38" ]
+    "superClasses" : [ "35" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#reflection",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -3854,7 +3862,7 @@
       "undefined" : "Detect waves (photons or particles) which are reflected of the interface between two media."
     },
     "id" : "307",
-    "superClasses" : [ "37" ]
+    "superClasses" : [ "34" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#energy_dispersive_detector",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -3866,7 +3874,7 @@
       "undefined" : "Detector that distinguishes the energy of the waves (photons or particles) it measures with a semiconductor material which seperates energies based on the electrical current they generate in the semiconductor material."
     },
     "id" : "46",
-    "superClasses" : [ "42" ]
+    "superClasses" : [ "40" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#laser",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -3875,7 +3883,7 @@
       "IRI-based" : "laser"
     },
     "id" : "380",
-    "superClasses" : [ "40" ]
+    "superClasses" : [ "37" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#imaging",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -3885,7 +3893,7 @@
     },
     "subClasses" : [ "232", "211" ],
     "id" : "212",
-    "superClasses" : [ "38" ]
+    "superClasses" : [ "35" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#ramp_compression",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -3909,7 +3917,7 @@
       "undefined" : "Detect incident photon or particles after passing through the sample without interaction"
     },
     "id" : "303",
-    "superClasses" : [ "37" ]
+    "superClasses" : [ "34" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#FF-XAS",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -4028,7 +4036,7 @@
       "undefined" : "Detecting one result after atomic core excitation (photo electrons)"
     },
     "id" : "319",
-    "superClasses" : [ "37" ]
+    "superClasses" : [ "34" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#very_high_temperature",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -4037,7 +4045,7 @@
       "IRI-based" : "very_high_temperature"
     },
     "comment" : {
-      "undefined" : "Arc plasmas, re-entry heating"
+      "undefined" : "2,000 – 5,000 K"
     },
     "id" : "132",
     "superClasses" : [ "27" ]
@@ -4115,18 +4123,6 @@
     "attributes" : [ "intersection" ],
     "id" : "384"
   }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#sample_spatial_resolution_achieved_on_input",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "sample_spatial_resolution_achieved_on_input"
-    },
-    "comment" : {
-      "undefined" : "Sample properties are measured with a resolution in space determined by the sample input."
-    },
-    "id" : "385",
-    "superClasses" : [ "124" ]
-  }, {
     "iri" : "https://w3id.org/PaN/ESRFET#CMS",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
@@ -4147,6 +4143,18 @@
     },
     "id" : "174",
     "superClasses" : [ "4" ]
+  }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#sample_spatial_resolution_achieved_on_input",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "sample_spatial_resolution_achieved_on_input"
+    },
+    "comment" : {
+      "undefined" : "Sample properties are measured with a resolution in space determined by the sample input."
+    },
+    "id" : "385",
+    "superClasses" : [ "124" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#FF-EXAFS",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -4201,7 +4209,7 @@
       "undefined" : "Photon energy bandwidth is between ???"
     },
     "id" : "387",
-    "superClasses" : [ "155" ]
+    "superClasses" : [ "156" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#detected_cascade_of_events_property",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -4213,8 +4221,8 @@
     "comment" : {
       "undefined" : "The interaction between the sample and sample input(s) leads to a cascade of events, the result has properties which are being detected."
     },
-    "id" : "41",
-    "superClasses" : [ "36" ]
+    "id" : "39",
+    "superClasses" : [ "33" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -4252,7 +4260,7 @@
       "IRI-based" : "magnetic_field"
     },
     "id" : "388",
-    "superClasses" : [ "40" ]
+    "superClasses" : [ "37" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_sample_to_detector_distance",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -4271,7 +4279,7 @@
     },
     "subClasses" : [ "145" ],
     "id" : "146",
-    "superClasses" : [ "38" ]
+    "superClasses" : [ "35" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#CDI",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -4286,7 +4294,7 @@
       "altLabel" : [ {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "Coherent X-ray Diffraction",
+        "value" : "Coherent X-ray Diffraction Imaging",
         "type" : "label"
       }, {
         "identifier" : "altLabel",
@@ -4301,7 +4309,7 @@
       }, {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "Coherent X-ray Diffraction Imaging",
+        "value" : "Coherent X-ray Diffraction",
         "type" : "label"
       } ]
     },
@@ -4323,7 +4331,7 @@
     },
     "subClasses" : [ "150", "153", "132", "134", "26", "137", "139", "141", "32" ],
     "id" : "27",
-    "superClasses" : [ "39" ]
+    "superClasses" : [ "36" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#monochromatic_beam",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -4335,7 +4343,7 @@
       "undefined" : "Photon energy bandwidth is smaller than ???"
     },
     "id" : "390",
-    "superClasses" : [ "155" ]
+    "superClasses" : [ "156" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#unmodified_beam",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -4382,7 +4390,7 @@
       "IRI-based" : "high_pressure"
     },
     "comment" : {
-      "undefined" : "geophysics, diamond anvil cells"
+      "undefined" : "1 × 10⁷ – 1 × 10⁹ Pa"
     },
     "id" : "357",
     "superClasses" : [ "79" ]
@@ -4462,7 +4470,7 @@
       "IRI-based" : "cryogenic_temperature"
     },
     "comment" : {
-      "undefined" : "1 - 77 K"
+      "undefined" : "Liquid He (4.2 K), superconductivity, quantum devices"
     },
     "id" : "137",
     "superClasses" : [ "27" ]
@@ -4738,8 +4746,29 @@
     "comment" : {
       "undefined" : "Things that happen during the experiment as a function of space and time"
     },
-    "id" : "38",
-    "superClasses" : [ "36" ]
+    "id" : "35",
+    "superClasses" : [ "33" ]
+  }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#SAD",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "annotations" : {
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "undefined",
+        "value" : "Single-wavelength Anomalous Diffraction",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "SAD",
+      "undefined" : "SAD"
+    },
+    "comment" : {
+      "undefined" : "Single-wavelength Anomalous Diffraction (SAD) measures diffraction at one specific X-ray wavelength near an absorption edge to exploit anomalous scattering for phase determination in crystallography."
+    },
+    "id" : "22",
+    "superClasses" : [ "4" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#DCT",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -4763,27 +4792,6 @@
     "attributes" : [ "intersection" ],
     "id" : "418"
   }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#SAD",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "annotations" : {
-      "prefLabel" : [ {
-        "identifier" : "prefLabel",
-        "language" : "undefined",
-        "value" : "Single-wavelength Anomalous Diffraction",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "SAD",
-      "undefined" : "SAD"
-    },
-    "comment" : {
-      "undefined" : "Single-wavelength Anomalous Diffraction (SAD) measures diffraction at one specific X-ray wavelength near an absorption edge to exploit anomalous scattering for phase determination in crystallography."
-    },
-    "id" : "22",
-    "superClasses" : [ "4" ]
-  }, {
     "iri" : "https://w3id.org/PaN/ESRFET#polycrystalline_sample",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
@@ -4794,7 +4802,7 @@
       "undefined" : "A polycrystalline material is composed of many small single crystals (grains) with different orientations joined together."
     },
     "id" : "291",
-    "superClasses" : [ "35" ]
+    "superClasses" : [ "38" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#GIWAXS",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -4848,7 +4856,7 @@
     },
     "attributes" : [ "equivalent" ],
     "id" : "148",
-    "superClasses" : [ "37" ]
+    "superClasses" : [ "34" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#KESCT",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -4900,12 +4908,12 @@
     "label" : {
       "IRI-based" : "sample_input"
     },
-    "subClasses" : [ "223", "156", "422", "155", "380", "107", "388" ],
+    "subClasses" : [ "223", "154", "422", "156", "380", "107", "388" ],
     "comment" : {
       "undefined" : "Everything that influences the sample during an experiment."
     },
-    "id" : "40",
-    "superClasses" : [ "36" ]
+    "id" : "37",
+    "superClasses" : [ "33" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#auger_electrons",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -4917,7 +4925,7 @@
       "undefined" : "Detecting one result after atomic core excitation (auger electrons)"
     },
     "id" : "316",
-    "superClasses" : [ "37" ]
+    "superClasses" : [ "34" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#EDS",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -4952,7 +4960,7 @@
       "undefined" : "Sample properties are measured with a resolution in space."
     },
     "id" : "124",
-    "superClasses" : [ "38" ]
+    "superClasses" : [ "35" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#HR-XRPD",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -5016,7 +5024,7 @@
       "IRI-based" : "high_temperature"
     },
     "comment" : {
-      "undefined" : "Metallurgy, refractory studies"
+      "undefined" : "1,000 – 2,000 K"
     },
     "id" : "150",
     "superClasses" : [ "27" ]
@@ -5056,12 +5064,12 @@
       "altLabel" : [ {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "MA-XRF",
+        "value" : "Macro-XRF",
         "type" : "label"
       }, {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "Macro-XRF",
+        "value" : "MA-XRF",
         "type" : "label"
       } ]
     },
@@ -5105,7 +5113,7 @@
       "IRI-based" : "horizontal_linear_polarization"
     },
     "id" : "99",
-    "superClasses" : [ "31" ]
+    "superClasses" : [ "30" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#very_high_pressure",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -5133,9 +5141,9 @@
     "label" : {
       "IRI-based" : "photon_energy_bandwidth"
     },
-    "subClasses" : [ "154", "390", "387" ],
-    "id" : "155",
-    "superClasses" : [ "40" ]
+    "subClasses" : [ "155", "390", "387" ],
+    "id" : "156",
+    "superClasses" : [ "37" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#soft_x-ray",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -5154,10 +5162,10 @@
     },
     "subClasses" : [ "363" ],
     "comment" : {
-      "undefined" : "Many images of the sample under different orientations from which a 3D volume can be reconstructed"
+      "undefined" : "Measure sample characteristics is 3D by measuring characteristics in 2D or 1D projection under many orientations."
     },
     "id" : "364",
-    "superClasses" : [ "38" ]
+    "superClasses" : [ "35" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#charged_particles",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -5169,7 +5177,7 @@
       "undefined" : "For example protons or helium ions"
     },
     "id" : "422",
-    "superClasses" : [ "40" ]
+    "superClasses" : [ "37" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#GIXRD",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -5258,7 +5266,19 @@
       "undefined" : "Visible Light Microscopy (VLM) captures images of a sample using visible light illumination and optical lenses, providing spatially resolved information about surface morphology, color, and structure at micrometer-scale resolution."
     },
     "attributes" : [ "intersection" ],
-    "id" : "448"
+    "id" : "449"
+  }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#analyzer_crystal",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "analyzer_crystal"
+    },
+    "comment" : {
+      "undefined" : "Detect photons with an analyzer crystal set at the Bragg diffraction condition which reduces the angular and energy spread of the photons before they reach the detector."
+    },
+    "id" : "45",
+    "superClasses" : [ "40" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#XGPCT",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -5281,18 +5301,6 @@
     },
     "attributes" : [ "intersection" ],
     "id" : "450"
-  }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#analyzer_crystal",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "analyzer_crystal"
-    },
-    "comment" : {
-      "undefined" : "Detect photons with an analyzer crystal set at the Bragg diffraction condition which reduces the angular and energy spread of the photons before they reach the detector."
-    },
-    "id" : "45",
-    "superClasses" : [ "42" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#CXDI",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -5327,18 +5335,6 @@
     "id" : "284",
     "superClasses" : [ "91" ]
   }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#nano_sample_spatial_resolution",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "nano_sample_spatial_resolution"
-    },
-    "comment" : {
-      "undefined" : "Sample properties are measured with a resolution in space between 0.5 and 500 nanometer."
-    },
-    "id" : "406",
-    "superClasses" : [ "124" ]
-  }, {
     "iri" : "https://w3id.org/PaN/ESRFET#extreme_high_vacuum",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
@@ -5354,10 +5350,22 @@
       "IRI-based" : "extreme_high_vacuum"
     },
     "comment" : {
-      "undefined" : "< 1 × 10⁻¹⁰ Pa"
+      "undefined" : "Used in fundamental physics, surface science"
     },
     "id" : "358",
     "superClasses" : [ "79" ]
+  }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#nano_sample_spatial_resolution",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "nano_sample_spatial_resolution"
+    },
+    "comment" : {
+      "undefined" : "Sample properties are measured with a resolution in space between 0.5 and 500 nanometer."
+    },
+    "id" : "406",
+    "superClasses" : [ "124" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#XPS",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -5380,6 +5388,18 @@
     "id" : "62",
     "superClasses" : [ "4" ]
   }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#chemical_solution",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "chemical_solution"
+    },
+    "comment" : {
+      "undefined" : "A homogeneous mixture of solutes dissolved in a solvent."
+    },
+    "id" : "292",
+    "superClasses" : [ "38" ]
+  }, {
     "iri" : "https://w3id.org/PaN/ESRFET#TXRF",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
@@ -5401,18 +5421,6 @@
     },
     "attributes" : [ "intersection" ],
     "id" : "451"
-  }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#chemical_solution",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "chemical_solution"
-    },
-    "comment" : {
-      "undefined" : "A homogeneous mixture of solutes dissolved in a solvent."
-    },
-    "id" : "292",
-    "superClasses" : [ "35" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#ED-XRF",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -5490,7 +5498,7 @@
       "undefined" : "Detecting all electrons emitted after atomic core excitation together (photo-electrons, Auger electrons and secondary electrons)"
     },
     "id" : "323",
-    "superClasses" : [ "37" ]
+    "superClasses" : [ "34" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#x-ray",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -6148,7 +6156,7 @@
     "id" : "442",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "449",
+    "id" : "448",
     "type" : "owl:objectProperty"
   }, {
     "id" : "452",
@@ -6184,117 +6192,117 @@
   "propertyAttribute" : [ {
     "range" : "4",
     "domain" : "3",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "2"
   }, {
     "range" : "4",
     "domain" : "6",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "5"
   }, {
     "range" : "4",
     "domain" : "8",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "7"
   }, {
     "range" : "4",
     "domain" : "10",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "9"
   }, {
     "range" : "4",
     "domain" : "17",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "16"
   }, {
     "range" : "4",
     "domain" : "19",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "18"
   }, {
     "range" : "4",
     "domain" : "22",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "21"
   }, {
     "range" : "4",
     "domain" : "25",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "24"
   }, {
     "range" : "4",
     "domain" : "44",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "43"
   }, {
     "range" : "4",
     "domain" : "52",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "51"
   }, {
     "range" : "4",
     "domain" : "55",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "54"
   }, {
     "range" : "4",
     "domain" : "60",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "59"
   }, {
     "range" : "4",
     "domain" : "62",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "61"
   }, {
     "range" : "4",
     "domain" : "64",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "63"
   }, {
     "range" : "4",
     "domain" : "66",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "65"
   }, {
     "range" : "4",
     "domain" : "68",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "67"
   }, {
     "range" : "4",
     "domain" : "70",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "69"
   }, {
     "range" : "4",
     "domain" : "72",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "71"
   }, {
     "range" : "4",
     "domain" : "74",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "73"
   }, {
     "range" : "4",
     "domain" : "83",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "82"
   }, {
     "range" : "79",
     "domain" : "95",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "94"
   }, {
     "range" : "79",
     "domain" : "97",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "96"
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "range" : "41",
+    "range" : "39",
     "label" : {
       "IRI-based" : "measures_interaction_result_property"
     },
@@ -6307,27 +6315,27 @@
   }, {
     "range" : "27",
     "domain" : "32",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "110"
   }, {
     "range" : "114",
     "domain" : "113",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "112"
   }, {
     "range" : "118",
     "domain" : "117",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "116"
   }, {
     "range" : "118",
     "domain" : "121",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "120"
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "range" : "37",
+    "range" : "34",
     "label" : {
       "IRI-based" : "measures_result_of_interaction"
     },
@@ -6340,62 +6348,62 @@
   }, {
     "range" : "27",
     "domain" : "132",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "131"
   }, {
     "range" : "27",
     "domain" : "134",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "133"
   }, {
     "range" : "27",
     "domain" : "26",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "135"
   }, {
     "range" : "27",
     "domain" : "137",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "136"
   }, {
     "range" : "27",
     "domain" : "139",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "138"
   }, {
     "range" : "27",
     "domain" : "141",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "140"
   }, {
-    "range" : "41",
+    "range" : "39",
     "domain" : "114",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "142"
   }, {
-    "range" : "41",
+    "range" : "39",
     "domain" : "91",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "143"
   }, {
     "range" : "146",
     "domain" : "145",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "144"
   }, {
     "range" : "27",
     "domain" : "150",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "149"
   }, {
     "range" : "27",
     "domain" : "153",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "152"
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#measures_with_a_detector_type",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "range" : "42",
+    "range" : "40",
     "label" : {
       "IRI-based" : "measures_with_a_detector_type"
     },
@@ -6405,557 +6413,557 @@
   }, {
     "range" : "4",
     "domain" : "190",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "194"
   }, {
     "range" : "4",
     "domain" : "108",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "195"
   }, {
     "range" : "4",
     "domain" : "109",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "196"
   }, {
     "range" : "4",
     "domain" : "191",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "197"
   }, {
-    "range" : "41",
+    "range" : "39",
     "domain" : "12",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "198"
   }, {
     "range" : "4",
     "domain" : "184",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "199"
   }, {
     "range" : "4",
     "domain" : "185",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "201"
   }, {
     "range" : "4",
     "domain" : "186",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "203"
   }, {
     "range" : "4",
     "domain" : "187",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "204"
   }, {
     "range" : "4",
     "domain" : "188",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "205"
   }, {
     "range" : "4",
     "domain" : "189",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "206"
   }, {
     "range" : "4",
     "domain" : "180",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "209"
   }, {
     "range" : "4",
     "domain" : "181",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "210"
   }, {
     "range" : "4",
     "domain" : "182",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "213"
   }, {
     "range" : "4",
     "domain" : "183",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "214"
   }, {
     "range" : "4",
     "domain" : "174",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "215"
   }, {
     "range" : "4",
     "domain" : "175",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "216"
   }, {
     "range" : "4",
     "domain" : "176",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "217"
   }, {
     "range" : "4",
     "domain" : "177",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "218"
   }, {
     "range" : "4",
     "domain" : "178",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "219"
   }, {
     "range" : "4",
     "domain" : "103",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "220"
   }, {
     "range" : "4",
     "domain" : "179",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "222"
   }, {
     "range" : "4",
     "domain" : "171",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "224"
   }, {
     "range" : "4",
     "domain" : "172",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "225"
   }, {
     "range" : "4",
     "domain" : "173",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "226"
   }, {
-    "range" : "36",
-    "domain" : "40",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "33",
+    "domain" : "37",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "227"
   }, {
-    "range" : "36",
-    "domain" : "39",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "33",
+    "domain" : "36",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "230"
   }, {
-    "range" : "36",
-    "domain" : "38",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "33",
+    "domain" : "35",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "231"
   }, {
     "range" : "11",
     "domain" : "14",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "233"
   }, {
     "range" : "11",
     "domain" : "13",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "234"
   }, {
-    "range" : "36",
-    "domain" : "37",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "33",
+    "domain" : "34",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "235"
   }, {
     "range" : "11",
     "domain" : "15",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "237"
   }, {
     "range" : "13",
     "domain" : "14",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "238"
   }, {
-    "range" : "38",
-    "domain" : "35",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "35",
+    "domain" : "38",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "239"
   }, {
     "range" : "15",
     "domain" : "13",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "240"
   }, {
     "range" : "15",
     "domain" : "14",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "241"
   }, {
-    "range" : "35",
-    "domain" : "39",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "38",
+    "domain" : "36",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "242"
   }, {
-    "range" : "38",
-    "domain" : "40",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "35",
+    "domain" : "37",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "243"
   }, {
-    "range" : "38",
-    "domain" : "39",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "35",
+    "domain" : "36",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "245"
   }, {
-    "range" : "38",
-    "domain" : "42",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "35",
+    "domain" : "40",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "246"
   }, {
-    "range" : "35",
-    "domain" : "42",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "38",
+    "domain" : "40",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "247"
   }, {
-    "range" : "35",
-    "domain" : "40",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "38",
+    "domain" : "37",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "248"
   }, {
-    "range" : "39",
-    "domain" : "40",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "36",
+    "domain" : "37",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "249"
   }, {
-    "range" : "38",
-    "domain" : "41",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "35",
+    "domain" : "39",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "250"
   }, {
-    "range" : "39",
-    "domain" : "42",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "36",
+    "domain" : "40",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "251"
   }, {
-    "range" : "40",
-    "domain" : "42",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "37",
+    "domain" : "40",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "252"
   }, {
     "range" : "12",
     "domain" : "86",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "253"
   }, {
     "range" : "12",
     "domain" : "88",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "254"
   }, {
     "range" : "12",
     "domain" : "87",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "255"
   }, {
-    "range" : "39",
+    "range" : "36",
     "domain" : "79",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "257"
   }, {
-    "range" : "39",
+    "range" : "36",
     "domain" : "78",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "258"
   }, {
     "range" : "12",
     "domain" : "11",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "259"
   }, {
     "range" : "12",
-    "domain" : "31",
-    "attributes" : [ "object", "anonymous" ],
+    "domain" : "30",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "260"
   }, {
-    "range" : "39",
+    "range" : "36",
     "domain" : "27",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "261"
   }, {
     "range" : "1",
     "domain" : "263",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "262"
   }, {
-    "range" : "39",
+    "range" : "36",
     "domain" : "77",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "264"
   }, {
-    "range" : "39",
+    "range" : "36",
     "domain" : "76",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "265"
   }, {
     "range" : "1",
     "domain" : "267",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "266"
   }, {
     "range" : "1",
     "domain" : "0",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "268"
   }, {
-    "range" : "42",
+    "range" : "40",
     "domain" : "50",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "273"
   }, {
-    "range" : "42",
+    "range" : "40",
     "domain" : "47",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "274"
   }, {
-    "range" : "42",
+    "range" : "40",
     "domain" : "46",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "275"
   }, {
-    "range" : "42",
+    "range" : "40",
     "domain" : "49",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "277"
   }, {
-    "range" : "42",
+    "range" : "40",
     "domain" : "48",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "278"
   }, {
-    "range" : "36",
-    "domain" : "41",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "33",
+    "domain" : "39",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "279"
   }, {
-    "range" : "36",
-    "domain" : "35",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "33",
+    "domain" : "38",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "280"
   }, {
-    "range" : "42",
+    "range" : "40",
     "domain" : "45",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "281"
   }, {
-    "range" : "36",
-    "domain" : "42",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "33",
+    "domain" : "40",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "282"
   }, {
     "range" : "91",
     "domain" : "284",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "283"
   }, {
     "range" : "91",
     "domain" : "90",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "285"
   }, {
     "range" : "91",
     "domain" : "288",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "287"
   }, {
     "range" : "91",
     "domain" : "92",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "289"
   }, {
     "range" : "91",
     "domain" : "119",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "290"
   }, {
     "range" : "91",
     "domain" : "296",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "295"
   }, {
     "range" : "76",
     "domain" : "102",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "297"
   }, {
-    "range" : "31",
+    "range" : "30",
     "domain" : "99",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "298"
   }, {
-    "range" : "31",
+    "range" : "30",
     "domain" : "98",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "299"
   }, {
-    "range" : "31",
+    "range" : "30",
     "domain" : "100",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "300"
   }, {
-    "range" : "31",
-    "domain" : "30",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "30",
+    "domain" : "29",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "301"
   }, {
-    "range" : "37",
+    "range" : "34",
     "domain" : "303",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "302"
   }, {
-    "range" : "37",
+    "range" : "34",
     "domain" : "305",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "304"
   }, {
-    "range" : "37",
+    "range" : "34",
     "domain" : "307",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "306"
   }, {
-    "range" : "37",
+    "range" : "34",
     "domain" : "309",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "308"
   }, {
-    "range" : "37",
+    "range" : "34",
     "domain" : "244",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "313"
   }, {
-    "range" : "37",
+    "range" : "34",
     "domain" : "312",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "314"
   }, {
-    "range" : "37",
+    "range" : "34",
     "domain" : "316",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "315"
   }, {
-    "range" : "37",
+    "range" : "34",
     "domain" : "148",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "317"
   }, {
-    "range" : "37",
+    "range" : "34",
     "domain" : "319",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "318"
   }, {
-    "range" : "37",
+    "range" : "34",
     "domain" : "147",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "320"
   }, {
-    "range" : "37",
+    "range" : "34",
     "domain" : "323",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "322"
   }, {
     "range" : "4",
     "domain" : "167",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "324"
   }, {
     "range" : "4",
     "domain" : "166",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "325"
   }, {
     "range" : "4",
-    "domain" : "58",
-    "attributes" : [ "object", "anonymous" ],
+    "domain" : "56",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "326"
   }, {
     "range" : "4",
     "domain" : "168",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "327"
   }, {
     "range" : "4",
     "domain" : "23",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "328"
   }, {
     "range" : "4",
     "domain" : "28",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "329"
   }, {
     "range" : "4",
     "domain" : "125",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "330"
   }, {
     "range" : "4",
     "domain" : "164",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "335"
   }, {
     "range" : "212",
     "domain" : "211",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "336"
   }, {
     "range" : "4",
     "domain" : "165",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "337"
   }, {
     "range" : "4",
     "domain" : "111",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "338"
   }, {
     "range" : "78",
     "domain" : "160",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "339"
   }, {
     "range" : "78",
     "domain" : "159",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "340"
   }, {
     "range" : "212",
     "domain" : "232",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "341"
   }, {
     "range" : "78",
     "domain" : "161",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "342"
   }, {
     "range" : "107",
     "domain" : "106",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "343"
   }, {
     "range" : "107",
     "domain" : "345",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "344"
   }, {
     "range" : "107",
     "domain" : "334",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "347"
   }, {
     "range" : "107",
     "domain" : "349",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "348"
   }, {
     "range" : "309",
     "domain" : "351",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "350"
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "range" : "38",
+    "range" : "35",
     "label" : {
       "IRI-based" : "measures_as_a_function_of"
     },
@@ -6968,17 +6976,17 @@
   }, {
     "range" : "107",
     "domain" : "354",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "353"
   }, {
     "range" : "107",
     "domain" : "256",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "359"
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#requires_sample_input_property",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "range" : "39",
+    "range" : "36",
     "label" : {
       "IRI-based" : "requires_sample_input_property"
     },
@@ -6988,22 +6996,22 @@
   }, {
     "range" : "4",
     "domain" : "169",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "368"
   }, {
     "range" : "4",
-    "domain" : "158",
-    "attributes" : [ "object", "anonymous" ],
+    "domain" : "157",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "369"
   }, {
     "range" : "4",
     "domain" : "170",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "370"
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#measures_transmission_with_detector_type",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "range" : "42",
+    "range" : "40",
     "label" : {
       "IRI-based" : "measures_transmission_with_detector_type"
     },
@@ -7013,7 +7021,7 @@
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#requires_sample_input",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "range" : "40",
+    "range" : "37",
     "label" : {
       "IRI-based" : "requires_sample_input"
     },
@@ -7024,209 +7032,209 @@
     "attributes" : [ "object" ],
     "id" : "389"
   }, {
-    "range" : "155",
+    "range" : "156",
     "domain" : "387",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "391"
   }, {
     "range" : "364",
     "domain" : "363",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "392"
   }, {
     "range" : "79",
     "domain" : "128",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "393"
   }, {
     "range" : "79",
     "domain" : "355",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "394"
   }, {
     "range" : "79",
     "domain" : "272",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "395"
   }, {
     "range" : "79",
     "domain" : "356",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "396"
   }, {
     "range" : "79",
     "domain" : "228",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "398"
   }, {
     "range" : "79",
     "domain" : "357",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "399"
   }, {
     "range" : "79",
     "domain" : "358",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "400"
   }, {
     "range" : "79",
     "domain" : "81",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "401"
   }, {
-    "range" : "155",
+    "range" : "156",
     "domain" : "390",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "403"
   }, {
     "range" : "124",
     "domain" : "123",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "404"
   }, {
     "range" : "124",
     "domain" : "406",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "405"
   }, {
     "range" : "124",
     "domain" : "130",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "407"
   }, {
-    "range" : "35",
+    "range" : "38",
     "domain" : "163",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "408"
   }, {
-    "range" : "35",
-    "domain" : "34",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "38",
+    "domain" : "41",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "409"
   }, {
-    "range" : "35",
+    "range" : "38",
     "domain" : "85",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "410"
   }, {
-    "range" : "35",
+    "range" : "38",
     "domain" : "291",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "411"
   }, {
-    "range" : "35",
+    "range" : "38",
     "domain" : "292",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "413"
   }, {
-    "range" : "155",
-    "domain" : "154",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "156",
+    "domain" : "155",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "415"
   }, {
     "range" : "124",
     "domain" : "208",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "416"
   }, {
     "range" : "124",
     "domain" : "269",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "417"
   }, {
-    "range" : "40",
+    "range" : "37",
     "domain" : "223",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "419"
   }, {
-    "range" : "40",
-    "domain" : "156",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "37",
+    "domain" : "154",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "420"
   }, {
-    "range" : "40",
+    "range" : "37",
     "domain" : "422",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "421"
   }, {
-    "range" : "40",
-    "domain" : "155",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "37",
+    "domain" : "156",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "423"
   }, {
-    "range" : "40",
+    "range" : "37",
     "domain" : "380",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "424"
   }, {
-    "range" : "40",
+    "range" : "37",
     "domain" : "107",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "426"
   }, {
-    "range" : "40",
+    "range" : "37",
     "domain" : "388",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "427"
   }, {
     "range" : "124",
     "domain" : "385",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "428"
   }, {
-    "range" : "38",
+    "range" : "35",
     "domain" : "212",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "429"
   }, {
-    "range" : "38",
+    "range" : "35",
     "domain" : "146",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "430"
   }, {
-    "range" : "38",
+    "range" : "35",
     "domain" : "207",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "432"
   }, {
-    "range" : "38",
+    "range" : "35",
     "domain" : "53",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "435"
   }, {
-    "range" : "38",
+    "range" : "35",
     "domain" : "1",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "436"
   }, {
-    "range" : "38",
+    "range" : "35",
     "domain" : "118",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "438"
   }, {
-    "range" : "38",
+    "range" : "35",
     "domain" : "372",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "439"
   }, {
-    "range" : "38",
+    "range" : "35",
     "domain" : "364",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "440"
   }, {
-    "range" : "38",
+    "range" : "35",
     "domain" : "124",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "441"
   }, {
-    "range" : "38",
+    "range" : "35",
     "domain" : "379",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "442"
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#requires_sample_type",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "range" : "35",
+    "range" : "38",
     "label" : {
       "IRI-based" : "requires_sample_type"
     },
@@ -7235,56 +7243,56 @@
       "undefined" : "Example: XRPD requires powder\n                XRD does not require any sample type\n\n                Another way of looking at it:\n                diffraction (cascade of events being detected) requires 'any of' single crystal, powder, fiber\n                X-ray powder diffraction (technique) requires 'exactly' powder"
     },
     "attributes" : [ "object" ],
-    "id" : "449"
+    "id" : "448"
   }, {
-    "range" : "40",
-    "domain" : "37",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "37",
+    "domain" : "34",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "452"
   }, {
-    "range" : "39",
-    "domain" : "37",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "36",
+    "domain" : "34",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "453"
   }, {
-    "range" : "35",
-    "domain" : "37",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "38",
+    "domain" : "34",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "454"
   }, {
-    "range" : "38",
-    "domain" : "37",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "35",
+    "domain" : "34",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "455"
   }, {
-    "range" : "42",
-    "domain" : "41",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "40",
+    "domain" : "39",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "456"
   }, {
-    "range" : "40",
-    "domain" : "41",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "37",
+    "domain" : "39",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "458"
   }, {
-    "range" : "39",
-    "domain" : "41",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "36",
+    "domain" : "39",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "459"
   }, {
-    "range" : "35",
-    "domain" : "41",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "38",
+    "domain" : "39",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "461"
   }, {
-    "range" : "41",
-    "domain" : "37",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "39",
+    "domain" : "34",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "463"
   }, {
-    "range" : "42",
-    "domain" : "37",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "40",
+    "domain" : "34",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "464"
   } ]
 }

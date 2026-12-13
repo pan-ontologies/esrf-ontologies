@@ -43,6 +43,10 @@
 <http://purl.org/dc/terms/creator> rdf:type owl:AnnotationProperty .
 
 
+###  http://purl.org/dc/terms/isReplacedBy
+<http://purl.org/dc/terms/isReplacedBy> rdf:type owl:AnnotationProperty .
+
+
 ###  http://purl.org/dc/terms/license
 <http://purl.org/dc/terms/license> rdf:type owl:AnnotationProperty .
 
@@ -3156,11 +3160,7 @@ In addition, experimental techniques are semantically defined by
 :high_angular_resolution rdf:type owl:Class ;
                          owl:equivalentClass :high_precision_in_Q_space ;
                          rdfs:subClassOf :detection_resolution ;
-                         rdfs:comment """For example min(ΔQ) = 1e-4 Å-1 to 5e-4 Å-1
-
-Angular resolution: min(Δ2θ) = 0.001° to 0.005°
-
-Resolving power (Δ2θ/2θ)""" .
+                         rdfs:comment "Relative angular resolution (Δ2θ/2θ) <= 5e-4. The angle is the scattering angle with respect to the primary beam." .
 
 
 ###  https://w3id.org/PaN/ESRFET#high_detected_photon_energy_resolution
@@ -3172,8 +3172,14 @@ Resolving power (Δ2θ/2θ)""" .
 ###  https://w3id.org/PaN/ESRFET#high_precision_in_Q_space
 :high_precision_in_Q_space rdf:type owl:Class ;
                            rdfs:subClassOf :detection_resolution ;
+                           <http://purl.org/dc/terms/isReplacedBy> :high_angular_resolution ;
                            rdfs:comment "Deprecated as a relative resolution in scattering angle is a more common way, in which can we talk about angles and not Q which should be reflected in the name of the property." ,
-                                        "Relative angular resolution (Δ2θ/2θ) <= 5e-4. The angle is the scattering angle with respect to the primary beam." .
+                                        """For example min(ΔQ) = 1e-4 Å-1 to 5e-4 Å-1
+
+Angular resolution: min(Δ2θ) = 0.001° to 0.005°
+
+Resolving power (Δ2θ/2θ)""" ;
+                           owl:deprecated "true"^^xsd:boolean .
 
 
 ###  https://w3id.org/PaN/ESRFET#high_pressure

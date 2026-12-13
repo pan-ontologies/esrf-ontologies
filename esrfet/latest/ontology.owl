@@ -71,6 +71,13 @@
     
 
 
+    <!-- http://purl.org/dc/terms/isReplacedBy -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/isReplacedBy"/>
+    
+
+
     <!-- http://purl.org/dc/terms/license -->
 
 
@@ -4213,11 +4220,7 @@ In addition, experimental techniques are semantically defined by
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#high_angular_resolution">
         <owl:equivalentClass rdf:resource="https://w3id.org/PaN/ESRFET#high_precision_in_Q_space"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detection_resolution"/>
-        <rdfs:comment>For example min(ΔQ) = 1e-4 Å-1 to 5e-4 Å-1
-
-Angular resolution: min(Δ2θ) = 0.001° to 0.005°
-
-Resolving power (Δ2θ/2θ)</rdfs:comment>
+        <rdfs:comment>Relative angular resolution (Δ2θ/2θ) &lt;= 5e-4. The angle is the scattering angle with respect to the primary beam.</rdfs:comment>
     </owl:Class>
     
 
@@ -4237,8 +4240,14 @@ Resolving power (Δ2θ/2θ)</rdfs:comment>
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#high_precision_in_Q_space">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detection_resolution"/>
+        <terms:isReplacedBy rdf:resource="https://w3id.org/PaN/ESRFET#high_angular_resolution"/>
         <rdfs:comment>Deprecated as a relative resolution in scattering angle is a more common way, in which can we talk about angles and not Q which should be reflected in the name of the property.</rdfs:comment>
-        <rdfs:comment>Relative angular resolution (Δ2θ/2θ) &lt;= 5e-4. The angle is the scattering angle with respect to the primary beam.</rdfs:comment>
+        <rdfs:comment>For example min(ΔQ) = 1e-4 Å-1 to 5e-4 Å-1
+
+Angular resolution: min(Δ2θ) = 0.001° to 0.005°
+
+Resolving power (Δ2θ/2θ)</rdfs:comment>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </owl:Class>
     
 
