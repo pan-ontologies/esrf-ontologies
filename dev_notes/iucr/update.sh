@@ -15,6 +15,8 @@ if [ ! -f iucr_dictionary.xml ]; then
     echo "   iucr_dictionary.xml is missing. Run this script again after the download."
     exit 1
 fi
+echo "   Not downloaded again: using the existing iucr_dictionary.xml of $(date -r iucr_dictionary.xml +%Y-%m-%d)."
+echo "   To refresh it, delete it and run this script again."
 
 echo "2. Write SHA256SUMS"
 sha256sum iucr_dictionary.xml > SHA256SUMS

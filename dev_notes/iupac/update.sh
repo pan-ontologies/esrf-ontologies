@@ -16,6 +16,8 @@ if [ ! -f goldbook_terms.json ]; then
     echo "   goldbook_terms.json is missing. Run this script again after the download."
     exit 1
 fi
+echo "   Not downloaded again: using the existing goldbook_terms.json of $(date -r goldbook_terms.json +%Y-%m-%d)."
+echo "   To refresh it, delete it and run this script again."
 
 echo "2. Download goldbook.owl"
 curl -fsSL -o goldbook.owl "$OWL_URL"
