@@ -22,9 +22,6 @@ ONTOLOGY_FILES = [
 
 ROBOT_DIR = ONTOLOGIES_DIR / "robot"
 
-# Resolve imports to local files instead of downloading them.
-CATALOG = ROBOT_DIR / "catalog.xml"
-
 # Report rules adapted to our conventions (skos:prefLabel, rdfs:comment, ...).
 # Custom rules in the profile are relative to ROBOT_DIR.
 REPORT_PROFILE = ROBOT_DIR / "profile.txt"
@@ -33,7 +30,7 @@ REPORT_PROFILE = ROBOT_DIR / "profile.txt"
 def run_robot(
     robot: List[str], args: List[str], log_file: Optional[Path] = None
 ) -> bool:
-    cmd = robot + ["--catalog", str(CATALOG)] + args
+    cmd = robot + args
     print(f"$ {shlex.join(cmd)}", flush=True)
     # Run from ROBOT_DIR so relative custom rules in the profile are found.
     result = subprocess.run(  # noqa: S603 (fixed command)
