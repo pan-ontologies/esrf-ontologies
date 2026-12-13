@@ -5822,7 +5822,7 @@ The second definition is chosen for this technique.</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#atmospheric_pressure</IRI>
-        <Literal>~1 × 10⁵ Pa (101 325 Pa)</Literal>
+        <Literal>~1 × 10⁵ Pa. The standard atmosphere is 101 325 Pa (IUPAC Gold Book S05906).</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -5892,7 +5892,7 @@ The second definition is chosen for this technique.</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#cryogenic_temperature</IRI>
-        <Literal>1 - 77 K</Literal>
+        <Literal>1 – 77 K: the temperatures of liquid helium and liquid nitrogen (IUPAC Gold Book C01424, cryogenic)</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6117,7 +6117,7 @@ In addition, experimental techniques are semantically defined by
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#extreme_high_vacuum</IRI>
-        <Literal>&lt; 1 × 10⁻¹⁰ Pa</Literal>
+        <Literal>&lt; 1 × 10⁻⁹ Pa (ISO 3529-1)</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6301,7 +6301,7 @@ Resolving power (Δ2θ/2θ)</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#high_vacuum</IRI>
-        <Literal>1 × 10⁻⁷ – 1 × 10⁻³ Pa</Literal>
+        <Literal>1 × 10⁻⁶ – 1 × 10⁻¹ Pa (ISO 3529-1)</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6440,7 +6440,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#low_vacuum</IRI>
-        <Literal>100 – 1 × 10⁵ Pa</Literal>
+        <Literal>1 × 10² Pa – atmospheric pressure (ISO 3529-1)</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -6530,7 +6530,7 @@ Large structural features: supramolecular structures, particle sizes, and shapes
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#medium_vacuum</IRI>
-        <Literal>1 × 10⁻³ – 100 Pa</Literal>
+        <Literal>1 × 10⁻¹ – 1 × 10² Pa (ISO 3529-1)</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -7130,12 +7130,12 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#ultra_high_vacuum</IRI>
-        <Literal>1 × 10⁻¹⁰ – 1 × 10⁻⁷ Pa</Literal>
+        <Literal>1 × 10⁻⁹ – 1 × 10⁻⁶ Pa (ISO 3529-1)</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#ultra_high_vacuum</IRI>
-        <Literal>Particle accelerators, electron microscopy</Literal>
+        <Literal>Particle accelerators, electron microscopes</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>

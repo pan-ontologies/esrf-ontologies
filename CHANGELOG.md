@@ -24,6 +24,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - KES, PB-XPCI, PCI, XGI and XSPCI: use `imaging` instead of the PaNET `imaging` technique.
 - HR-XRPD: add `analyzer_crystal` and use `high_angular_resolution` instead of `high_precision_in_Q_space`.
 - `soft_x-ray` and `hard_x-ray`: subclasses of `x-ray`.
+- Vacuum ranges follow ISO 3529-1.
 
 ### Deprecated
 
