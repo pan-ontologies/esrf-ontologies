@@ -1,6 +1,6 @@
 # # Missing Preferred Label
 #
-# **Problem:** A class has an rdfs:label but no skos:prefLabel.
+# **Problem:** An experimental technique has an rdfs:label but no skos:prefLabel.
 #
 # **Solution:** Add a skos:prefLabel.
 
@@ -8,11 +8,14 @@ PREFIX owl: <http://www.w3.org/2002/07/owl#>
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX esrfet: <https://w3id.org/PaN/ESRFET#>
 
 SELECT DISTINCT ?entity ?property ?value WHERE {
   VALUES ?property { skos:prefLabel }
   ?entity rdf:type owl:Class ;
           rdfs:label ?label .
+  # Techniques are defined as subclasses of experimental_technique or of another technique.
+  ?entity (rdfs:subClassOf|owl:equivalentClass/owl:intersectionOf/rdf:rest*/rdf:first)+ esrfet:experimental_technique .
   FILTER NOT EXISTS { ?entity ?property ?value }
   FILTER NOT EXISTS { ?entity owl:deprecated true }
   FILTER (!isBlank(?entity))
