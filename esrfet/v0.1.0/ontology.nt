@@ -96,53 +96,56 @@
 <https://w3id.org/PaN/ESRFET#measures_as_a_function_of> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/PaN/ESRFET#measures_as_a_function_of> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/PaN/ESRFET#experimental_technique> .
 <https://w3id.org/PaN/ESRFET#measures_as_a_function_of> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/PaN/ESRFET#space_time> .
-<https://w3id.org/PaN/ESRFET#measures_as_a_function_of> <http://www.w3.org/2000/01/rdf-schema#comment> "Example: XAS measures as function of incident X-ray photon energy\n                X-ray absorption tomography measures as function of sample orientation\n                Scanning Micro X-ray fluorescence measures as function of sample translation" .
+<https://w3id.org/PaN/ESRFET#measures_as_a_function_of> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates an experimental technique to what it varies or resolves during the measurement. For example, the incident photon energy, the sample orientation or the sample position." .
 <https://w3id.org/PaN/ESRFET#measures_as_a_function_of> <http://www.w3.org/2000/01/rdf-schema#label> "measures as a function of" .
 # 
 # https://w3id.org/PaN/ESRFET#measures_interaction_result_property
 <https://w3id.org/PaN/ESRFET#measures_interaction_result_property> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/PaN/ESRFET#measures_interaction_result_property> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/PaN/ESRFET#experimental_technique> .
 <https://w3id.org/PaN/ESRFET#measures_interaction_result_property> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/PaN/ESRFET#detected_cascade_of_events_property> .
-<https://w3id.org/PaN/ESRFET#measures_interaction_result_property> <http://www.w3.org/2000/01/rdf-schema#comment> "Example: XRF measures photon energy" .
+<https://w3id.org/PaN/ESRFET#measures_interaction_result_property> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates an experimental technique to a property of the detected result of the interaction. For example, the energy or the number of the detected photons." .
 <https://w3id.org/PaN/ESRFET#measures_interaction_result_property> <http://www.w3.org/2000/01/rdf-schema#label> "measures interaction result property" .
 # 
 # https://w3id.org/PaN/ESRFET#measures_result_of_interaction
 <https://w3id.org/PaN/ESRFET#measures_result_of_interaction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/PaN/ESRFET#measures_result_of_interaction> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/PaN/ESRFET#experimental_technique> .
 <https://w3id.org/PaN/ESRFET#measures_result_of_interaction> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected> .
-<https://w3id.org/PaN/ESRFET#measures_result_of_interaction> <http://www.w3.org/2000/01/rdf-schema#comment> "Example: XRF measures fluorscence" .
+<https://w3id.org/PaN/ESRFET#measures_result_of_interaction> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates an experimental technique to the result of the interaction that it detects. For example, characteristic X-ray emission or diffraction." .
 <https://w3id.org/PaN/ESRFET#measures_result_of_interaction> <http://www.w3.org/2000/01/rdf-schema#label> "measures result of interaction" .
 # 
 # https://w3id.org/PaN/ESRFET#measures_transmission_with_detector_type
 <https://w3id.org/PaN/ESRFET#measures_transmission_with_detector_type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/PaN/ESRFET#measures_transmission_with_detector_type> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/PaN/ESRFET#transmission> .
 <https://w3id.org/PaN/ESRFET#measures_transmission_with_detector_type> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/PaN/ESRFET#detector_type> .
+<https://w3id.org/PaN/ESRFET#measures_transmission_with_detector_type> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates the detected transmission to the type of detector that measures it. For example, an area detector that records the transmitted beam." .
 <https://w3id.org/PaN/ESRFET#measures_transmission_with_detector_type> <http://www.w3.org/2000/01/rdf-schema#label> "measures transmission with detector type" .
 # 
 # https://w3id.org/PaN/ESRFET#measures_with_a_detector_type
 <https://w3id.org/PaN/ESRFET#measures_with_a_detector_type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/PaN/ESRFET#measures_with_a_detector_type> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/PaN/ESRFET#experimental_technique> .
 <https://w3id.org/PaN/ESRFET#measures_with_a_detector_type> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/PaN/ESRFET#detector_type> .
+<https://w3id.org/PaN/ESRFET#measures_with_a_detector_type> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates an experimental technique to the type of detector that it uses. For example, an energy-dispersive detector." .
 <https://w3id.org/PaN/ESRFET#measures_with_a_detector_type> <http://www.w3.org/2000/01/rdf-schema#label> "measures with a detector type" .
 # 
 # https://w3id.org/PaN/ESRFET#requires_sample_input
 <https://w3id.org/PaN/ESRFET#requires_sample_input> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/PaN/ESRFET#requires_sample_input> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/PaN/ESRFET#experimental_technique> .
 <https://w3id.org/PaN/ESRFET#requires_sample_input> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/PaN/ESRFET#sample_input> .
-<https://w3id.org/PaN/ESRFET#requires_sample_input> <http://www.w3.org/2000/01/rdf-schema#comment> "Example: Soft X-ray Absorption Spectroscopy uses soft X-ray as sample input" .
+<https://w3id.org/PaN/ESRFET#requires_sample_input> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates an experimental technique to a sample input that it requires. For example, soft X-rays or a laser." .
 <https://w3id.org/PaN/ESRFET#requires_sample_input> <http://www.w3.org/2000/01/rdf-schema#label> "requires sample input" .
 # 
 # https://w3id.org/PaN/ESRFET#requires_sample_input_property
 <https://w3id.org/PaN/ESRFET#requires_sample_input_property> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/PaN/ESRFET#requires_sample_input_property> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/PaN/ESRFET#experimental_technique> .
 <https://w3id.org/PaN/ESRFET#requires_sample_input_property> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/PaN/ESRFET#sample_input_property> .
+<https://w3id.org/PaN/ESRFET#requires_sample_input_property> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates an experimental technique to a property of the sample input that it requires. For example, an unmodified beam or a monochromatic beam." .
 <https://w3id.org/PaN/ESRFET#requires_sample_input_property> <http://www.w3.org/2000/01/rdf-schema#label> "requires sample input property" .
 # 
 # https://w3id.org/PaN/ESRFET#requires_sample_type
 <https://w3id.org/PaN/ESRFET#requires_sample_type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/PaN/ESRFET#requires_sample_type> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/PaN/ESRFET#experimental_technique> .
 <https://w3id.org/PaN/ESRFET#requires_sample_type> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/PaN/ESRFET#sample_type> .
-<https://w3id.org/PaN/ESRFET#requires_sample_type> <http://www.w3.org/2000/01/rdf-schema#comment> "Example: XRPD requires powder\n                XRD does not require any sample type\n\n                Another way of looking at it:\n                diffraction (cascade of events being detected) requires 'any of' single crystal, powder, fiber\n                X-ray powder diffraction (technique) requires 'exactly' powder" .
+<https://w3id.org/PaN/ESRFET#requires_sample_type> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates an experimental technique to the type of sample that it requires. For example, a powder sample or a single-crystal sample. A technique that works with any type of sample has no such relation." .
 <https://w3id.org/PaN/ESRFET#requires_sample_type> <http://www.w3.org/2000/01/rdf-schema#label> "requires sample type" .
 # 
 # 
@@ -364,7 +367,7 @@ _:genid46 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1
 # https://w3id.org/PaN/ESRFET#DAC
 <https://w3id.org/PaN/ESRFET#DAC> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#DAC> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_input> .
-<https://w3id.org/PaN/ESRFET#DAC> <http://www.w3.org/2000/01/rdf-schema#comment> "Diamond Anvil Cell to apply pressure on the sample" .
+<https://w3id.org/PaN/ESRFET#DAC> <http://www.w3.org/2000/01/rdf-schema#comment> "A diamond anvil cell that applies pressure to the sample." .
 <https://w3id.org/PaN/ESRFET#DAC> <http://www.w3.org/2000/01/rdf-schema#label> "diamond anvil cell" .
 # 
 # https://w3id.org/PaN/ESRFET#DAFS
@@ -610,7 +613,7 @@ _:genid110 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRF
 _:genid110 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid109 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid111 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid112 .
-_:genid112 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#fluorescence> .
+_:genid112 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission> .
 _:genid112 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_result_of_interaction> .
 _:genid112 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid111 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
@@ -694,7 +697,7 @@ _:genid134 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRF
 _:genid134 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid133 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid135 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid136 .
-_:genid136 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#fluorescence> .
+_:genid136 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission> .
 _:genid136 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_result_of_interaction> .
 _:genid136 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid135 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
@@ -710,7 +713,7 @@ _:genid140 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 _:genid139 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid141 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/PaN/ESRFET#experimental_technique> .
 _:genid141 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-<https://w3id.org/PaN/ESRFET#EDS> <http://www.w3.org/2000/01/rdf-schema#comment> "EDS measures X-ray photons coming from a sample during electron irradition  with an energy dispersive detector and derives elemental composition from the energy of the fluorescence photons" .
+<https://w3id.org/PaN/ESRFET#EDS> <http://www.w3.org/2000/01/rdf-schema#comment> "EDS measures X-ray photons coming from a sample during electron irradiation with an energy dispersive detector and derives elemental composition from the energy of the characteristic X-ray photons" .
 <https://w3id.org/PaN/ESRFET#EDS> <http://www.w3.org/2000/01/rdf-schema#label> "EDS" .
 <https://w3id.org/PaN/ESRFET#EDS> <http://www.w3.org/2004/02/skos/core#prefLabel> "Energy Dispersive X-ray Spectroscopy" .
 # 
@@ -917,7 +920,7 @@ _:genid196 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRF
 _:genid196 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid195 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid197 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid198 .
-_:genid198 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#fluorescence> .
+_:genid198 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission> .
 _:genid198 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_result_of_interaction> .
 _:genid198 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid197 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
@@ -1227,7 +1230,7 @@ _:genid278 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRF
 _:genid278 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid277 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid279 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid280 .
-_:genid280 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#fluorescence> .
+_:genid280 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission> .
 _:genid280 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_result_of_interaction> .
 _:genid280 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid279 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
@@ -1596,7 +1599,7 @@ _:genid380 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRF
 _:genid380 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid379 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid381 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid382 .
-_:genid382 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#fluorescence> .
+_:genid382 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission> .
 _:genid382 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_result_of_interaction> .
 _:genid382 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid381 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
@@ -1698,7 +1701,7 @@ _:genid404 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRF
 _:genid404 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid403 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid405 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid406 .
-_:genid406 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#fluorescence> .
+_:genid406 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission> .
 _:genid406 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_result_of_interaction> .
 _:genid406 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid405 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
@@ -1807,7 +1810,7 @@ _:genid428 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRF
 _:genid428 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid427 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid429 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid430 .
-_:genid430 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#fluorescence> .
+_:genid430 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission> .
 _:genid430 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_result_of_interaction> .
 _:genid430 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid429 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
@@ -2014,7 +2017,7 @@ _:genid474 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRF
 _:genid474 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid473 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid475 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid476 .
-_:genid476 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#fluorescence> .
+_:genid476 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission> .
 _:genid476 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_result_of_interaction> .
 _:genid476 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid475 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
@@ -2060,7 +2063,7 @@ _:genid488 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRF
 _:genid488 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid487 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid489 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid490 .
-_:genid490 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#fluorescence> .
+_:genid490 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission> .
 _:genid490 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_result_of_interaction> .
 _:genid490 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid489 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
@@ -2173,7 +2176,7 @@ _:genid506 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRF
 _:genid506 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid505 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid507 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid508 .
-_:genid508 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#fluorescence> .
+_:genid508 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission> .
 _:genid508 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_result_of_interaction> .
 _:genid508 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid507 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
@@ -2287,7 +2290,7 @@ _:genid534 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRF
 _:genid534 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid533 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid535 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid536 .
-_:genid536 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#fluorescence> .
+_:genid536 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission> .
 _:genid536 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_result_of_interaction> .
 _:genid536 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid535 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
@@ -2458,7 +2461,7 @@ _:genid576 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRF
 _:genid576 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid575 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid577 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid578 .
-_:genid578 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#fluorescence> .
+_:genid578 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission> .
 _:genid578 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_result_of_interaction> .
 _:genid578 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid577 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
@@ -2574,7 +2577,7 @@ _:genid602 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRF
 _:genid602 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid601 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid603 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid604 .
-_:genid604 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#fluorescence> .
+_:genid604 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission> .
 _:genid604 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_result_of_interaction> .
 _:genid604 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid603 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
@@ -2634,6 +2637,7 @@ _:genid617 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/PaN/ESRFET#UV
 <https://w3id.org/PaN/ESRFET#UV> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#UV> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#named_photon_energy_ranges> .
+<https://w3id.org/PaN/ESRFET#UV> <http://www.w3.org/2000/01/rdf-schema#comment> "Ultraviolet photons, with wavelengths of 10 nm to 400 nm (ISO 21348): energies of approximately 3.10 eV to 124 eV." .
 <https://w3id.org/PaN/ESRFET#UV> <http://www.w3.org/2000/01/rdf-schema#label> "ultraviolet" .
 # 
 # https://w3id.org/PaN/ESRFET#VLM
@@ -2718,7 +2722,7 @@ _:genid638 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRF
 _:genid638 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid637 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid639 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid640 .
-_:genid640 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#fluorescence> .
+_:genid640 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission> .
 _:genid640 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_result_of_interaction> .
 _:genid640 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid639 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
@@ -2969,7 +2973,7 @@ _:genid700 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRF
 _:genid700 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid699 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid701 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid702 .
-_:genid702 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#fluorescence> .
+_:genid702 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission> .
 _:genid702 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_result_of_interaction> .
 _:genid702 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid701 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
@@ -3011,7 +3015,7 @@ _:genid712 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRF
 _:genid712 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid711 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid713 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid714 .
-_:genid714 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#fluorescence> .
+_:genid714 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission> .
 _:genid714 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_result_of_interaction> .
 _:genid714 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid713 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
@@ -3082,7 +3086,7 @@ _:genid732 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRF
 _:genid732 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid731 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid733 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid734 .
-_:genid734 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#simultanious_reference> .
+_:genid734 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#simultaneous_reference> .
 _:genid734 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_as_a_function_of> .
 _:genid734 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid733 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
@@ -3425,7 +3429,7 @@ _:genid810 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRF
 _:genid810 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid809 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid811 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid812 .
-_:genid812 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#fluorescence> .
+_:genid812 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission> .
 _:genid812 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/PaN/ESRFET#measures_result_of_interaction> .
 _:genid812 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid811 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
@@ -3616,8 +3620,8 @@ _:genid859 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # https://w3id.org/PaN/ESRFET#absorption
 <https://w3id.org/PaN/ESRFET#absorption> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/PaN/ESRFET#absorption> <http://www.w3.org/2002/07/owl#equivalentClass> <https://w3id.org/PaN/ESRFET#atomic_core_excitation> .
 <https://w3id.org/PaN/ESRFET#absorption> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected> .
+<https://w3id.org/PaN/ESRFET#absorption> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique detects a result of the absorption of the sample input (photons or particles) by the sample. For example, a decrease of the transmitted intensity, photons or electrons that the sample emits after the absorption, or a temperature increase of the sample." .
 <https://w3id.org/PaN/ESRFET#absorption> <http://www.w3.org/2000/01/rdf-schema#label> "absorption" .
 # 
 # https://w3id.org/PaN/ESRFET#ambient_temperature
@@ -3630,31 +3634,31 @@ _:genid859 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/PaN/ESRFET#analyzer_crystal
 <https://w3id.org/PaN/ESRFET#analyzer_crystal> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#analyzer_crystal> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#detector_type> .
-<https://w3id.org/PaN/ESRFET#analyzer_crystal> <http://www.w3.org/2000/01/rdf-schema#comment> "Detect photons with an analyzer crystal set at the Bragg diffraction condition which reduces the angular and energy spread of the photons before they reach the detector." .
+<https://w3id.org/PaN/ESRFET#analyzer_crystal> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique detects photons or particles after an analyzer crystal. The crystal diffracts to the detector only the photons or particles in a narrow range of energy and direction (Bragg condition)." .
 <https://w3id.org/PaN/ESRFET#analyzer_crystal> <http://www.w3.org/2000/01/rdf-schema#label> "analyzer crystal" .
 # 
 # https://w3id.org/PaN/ESRFET#area_detector
 <https://w3id.org/PaN/ESRFET#area_detector> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#area_detector> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#detector_type> .
-<https://w3id.org/PaN/ESRFET#area_detector> <http://www.w3.org/2000/01/rdf-schema#comment> "Detector that distinguishes the position of the waves (photons or particles) in a 2D plane in space by using an array of pixels which measure the waves independently." .
+<https://w3id.org/PaN/ESRFET#area_detector> <http://www.w3.org/2000/01/rdf-schema#comment> "Detector that distinguishes the position of the waves (photons or particles) in a 2D plane in space. For example, an array of pixels that measure the waves independently." .
 <https://w3id.org/PaN/ESRFET#area_detector> <http://www.w3.org/2000/01/rdf-schema#label> "area detector" .
 # 
 # https://w3id.org/PaN/ESRFET#atmospheric_pressure
 <https://w3id.org/PaN/ESRFET#atmospheric_pressure> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#atmospheric_pressure> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_pressure> .
-<https://w3id.org/PaN/ESRFET#atmospheric_pressure> <http://www.w3.org/2000/01/rdf-schema#comment> "~1 × 10⁵ Pa (101 325 Pa)" .
+<https://w3id.org/PaN/ESRFET#atmospheric_pressure> <http://www.w3.org/2000/01/rdf-schema#comment> "~1 × 10⁵ Pa. The standard atmosphere is 101 325 Pa (IUPAC Gold Book S05906)." .
 <https://w3id.org/PaN/ESRFET#atmospheric_pressure> <http://www.w3.org/2000/01/rdf-schema#label> "atmospheric pressure" .
 # 
 # https://w3id.org/PaN/ESRFET#atomic_core_excitation
 <https://w3id.org/PaN/ESRFET#atomic_core_excitation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#atomic_core_excitation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected> .
-<https://w3id.org/PaN/ESRFET#atomic_core_excitation> <http://www.w3.org/2000/01/rdf-schema#comment> "Detecting any of the results after atomic core excitation (fluorescence, photo-electrons or auger-electrons)" .
+<https://w3id.org/PaN/ESRFET#atomic_core_excitation> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique detects a result of the excitation or ionization of core electrons of atoms in the sample. For example, characteristic X-rays, photoelectrons, Auger electrons, secondary electrons, or a change of the transmitted intensity at an absorption edge." .
 <https://w3id.org/PaN/ESRFET#atomic_core_excitation> <http://www.w3.org/2000/01/rdf-schema#label> "atomic core excitation" .
 # 
 # https://w3id.org/PaN/ESRFET#auger_electrons
 <https://w3id.org/PaN/ESRFET#auger_electrons> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#auger_electrons> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected> .
-<https://w3id.org/PaN/ESRFET#auger_electrons> <http://www.w3.org/2000/01/rdf-schema#comment> "Detecting one result after atomic core excitation (auger electrons)" .
+<https://w3id.org/PaN/ESRFET#auger_electrons> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique detects the Auger electrons that atoms emit by non-radiative decay of a core hole." .
 <https://w3id.org/PaN/ESRFET#auger_electrons> <http://www.w3.org/2000/01/rdf-schema#label> "Auger electrons" .
 # 
 # https://w3id.org/PaN/ESRFET#biological_sample
@@ -3666,13 +3670,20 @@ _:genid859 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected
 <https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#technique_property> .
-<https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected> <http://www.w3.org/2000/01/rdf-schema#comment> "The interaction between the sample and sample input(s) leads to a cascade of events, the result of which is being detected." .
+<https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected> <http://www.w3.org/2000/01/rdf-schema#comment> "The interaction between the sample and the sample input causes a cascade of events. The technique detects a result of this cascade. For example, transmitted or scattered photons or particles, or the photons or electrons that the sample emits." .
 <https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected> <http://www.w3.org/2000/01/rdf-schema#label> "cascade of events being detected" .
+# 
+# https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission
+<https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission> <http://www.w3.org/2002/07/owl#equivalentClass> <https://w3id.org/PaN/ESRFET#fluorescence> .
+<https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected> .
+<https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique detects the characteristic X-rays that atoms emit by radiative decay of a core hole (IUPAC Gold Book C00985). The sample input that creates the core hole can be photons (X-ray fluorescence), electrons or other charged particles. The emission includes the transitions from valence levels to the core hole. Non-radiative decay, the Auger effect, competes with it." .
+<https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission> <http://www.w3.org/2000/01/rdf-schema#label> "characteristic X-ray emission" .
 # 
 # https://w3id.org/PaN/ESRFET#charged_particles
 <https://w3id.org/PaN/ESRFET#charged_particles> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#charged_particles> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_input> .
-<https://w3id.org/PaN/ESRFET#charged_particles> <http://www.w3.org/2000/01/rdf-schema#comment> "For example protons or helium ions" .
+<https://w3id.org/PaN/ESRFET#charged_particles> <http://www.w3.org/2000/01/rdf-schema#comment> "A beam of charged particles that irradiates the sample. For example, protons or helium ions." .
 <https://w3id.org/PaN/ESRFET#charged_particles> <http://www.w3.org/2000/01/rdf-schema#label> "charged particles" .
 # 
 # https://w3id.org/PaN/ESRFET#chemical_solution
@@ -3684,111 +3695,116 @@ _:genid859 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/PaN/ESRFET#cryogenic_temperature
 <https://w3id.org/PaN/ESRFET#cryogenic_temperature> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#cryogenic_temperature> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_temperature> .
-<https://w3id.org/PaN/ESRFET#cryogenic_temperature> <http://www.w3.org/2000/01/rdf-schema#comment> "1 - 77 K" .
+<https://w3id.org/PaN/ESRFET#cryogenic_temperature> <http://www.w3.org/2000/01/rdf-schema#comment> "1 – 77 K: the temperatures of liquid helium and liquid nitrogen (IUPAC Gold Book C01424, cryogenic)" .
 <https://w3id.org/PaN/ESRFET#cryogenic_temperature> <http://www.w3.org/2000/01/rdf-schema#comment> "Liquid He (4.2 K), superconductivity, quantum devices" .
 <https://w3id.org/PaN/ESRFET#cryogenic_temperature> <http://www.w3.org/2000/01/rdf-schema#label> "cryogenic temperature" .
 # 
 # https://w3id.org/PaN/ESRFET#detected_cascade_of_events_property
 <https://w3id.org/PaN/ESRFET#detected_cascade_of_events_property> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#detected_cascade_of_events_property> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#technique_property> .
-<https://w3id.org/PaN/ESRFET#detected_cascade_of_events_property> <http://www.w3.org/2000/01/rdf-schema#comment> "The interaction between the sample and sample input(s) leads to a cascade of events, the result has properties which are being detected." .
+<https://w3id.org/PaN/ESRFET#detected_cascade_of_events_property> <http://www.w3.org/2000/01/rdf-schema#comment> "The interaction between the sample and the sample input causes a cascade of events. The technique measures a property of the detected photons or particles. For example, their number or their energy." .
 <https://w3id.org/PaN/ESRFET#detected_cascade_of_events_property> <http://www.w3.org/2000/01/rdf-schema#label> "detected cascade of events property" .
 # 
 # https://w3id.org/PaN/ESRFET#detected_electron_property
 <https://w3id.org/PaN/ESRFET#detected_electron_property> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#detected_electron_property> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#detected_cascade_of_events_property> .
-<https://w3id.org/PaN/ESRFET#detected_electron_property> <http://www.w3.org/2000/01/rdf-schema#comment> "The interaction between the sample and sample input(s) leads to a cascade of events, the result being electrons which properties are being measured." .
+<https://w3id.org/PaN/ESRFET#detected_electron_property> <http://www.w3.org/2000/01/rdf-schema#comment> "The interaction between the sample and the sample input causes a cascade of events. The technique measures a property of the detected electrons." .
 <https://w3id.org/PaN/ESRFET#detected_electron_property> <http://www.w3.org/2000/01/rdf-schema#label> "detected electron property" .
 # 
 # https://w3id.org/PaN/ESRFET#detected_photon_energy_window
 <https://w3id.org/PaN/ESRFET#detected_photon_energy_window> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#detected_photon_energy_window> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#detected_photon_property> .
-<https://w3id.org/PaN/ESRFET#detected_photon_energy_window> <http://www.w3.org/2000/01/rdf-schema#comment> "Range of detected photon energies that is counted." .
+<https://w3id.org/PaN/ESRFET#detected_photon_energy_window> <http://www.w3.org/2000/01/rdf-schema#comment> "The range of photon energies in which the technique counts the detected photons." .
 <https://w3id.org/PaN/ESRFET#detected_photon_energy_window> <http://www.w3.org/2000/01/rdf-schema#label> "detected photon energy window" .
 # 
 # https://w3id.org/PaN/ESRFET#detected_photon_property
 <https://w3id.org/PaN/ESRFET#detected_photon_property> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#detected_photon_property> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#detected_cascade_of_events_property> .
-<https://w3id.org/PaN/ESRFET#detected_photon_property> <http://www.w3.org/2000/01/rdf-schema#comment> "The interaction between the sample and sample input(s) leads to a cascade of events, the result being photons which properties are being measured." .
+<https://w3id.org/PaN/ESRFET#detected_photon_property> <http://www.w3.org/2000/01/rdf-schema#comment> "The interaction between the sample and the sample input causes a cascade of events. The technique measures a property of the detected photons." .
 <https://w3id.org/PaN/ESRFET#detected_photon_property> <http://www.w3.org/2000/01/rdf-schema#label> "detected photon property" .
 # 
 # https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy
 <https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#space_time> .
-<https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy> <http://www.w3.org/2000/01/rdf-schema#comment> "Detect as a function of the incident photon or particle energy" .
+<https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique measures as a function of the incident photon or particle energy." .
 <https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy> <http://www.w3.org/2000/01/rdf-schema#label> "detection as a function of incident energy" .
 # 
 # https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_incident_energies
 <https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_incident_energies> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_incident_energies> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy> .
+<https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_incident_energies> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique measures at a small number of selected incident photon or particle energies instead of a continuous energy scan. For example, just below and just above an absorption edge, where the difference between the two measurements gives the distribution of one element." .
 <https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_incident_energies> <http://www.w3.org/2000/01/rdf-schema#label> "detection as a function of limited number of incident energies" .
 # 
 # https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_sample_to_detector_distance
 <https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_sample_to_detector_distance> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_sample_to_detector_distance> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#detection_as_a_function_of_sample_to_detector_distance> .
+<https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_sample_to_detector_distance> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique measures at a small number of sample-to-detector distances. For example, in-line holograms recorded at a few propagation distances, from which the phase of the transmitted wave is retrieved." .
 <https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_sample_to_detector_distance> <http://www.w3.org/2000/01/rdf-schema#label> "detection as a function of limited number of sample-to-detector distance" .
 # 
 # https://w3id.org/PaN/ESRFET#detection_as_a_function_of_sample_to_detector_distance
 <https://w3id.org/PaN/ESRFET#detection_as_a_function_of_sample_to_detector_distance> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#detection_as_a_function_of_sample_to_detector_distance> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#space_time> .
+<https://w3id.org/PaN/ESRFET#detection_as_a_function_of_sample_to_detector_distance> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique measures as a function of the distance between the sample and the detector." .
 <https://w3id.org/PaN/ESRFET#detection_as_a_function_of_sample_to_detector_distance> <http://www.w3.org/2000/01/rdf-schema#label> "detection as a function of sample-to-detector distance" .
 # 
 # https://w3id.org/PaN/ESRFET#detection_as_a_function_of_time
 <https://w3id.org/PaN/ESRFET#detection_as_a_function_of_time> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#detection_as_a_function_of_time> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#space_time> .
-<https://w3id.org/PaN/ESRFET#detection_as_a_function_of_time> <http://www.w3.org/2000/01/rdf-schema#comment> "Used to describe techniques that involve time-resolved measurements" .
+<https://w3id.org/PaN/ESRFET#detection_as_a_function_of_time> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique measures as a function of time." .
 <https://w3id.org/PaN/ESRFET#detection_as_a_function_of_time> <http://www.w3.org/2000/01/rdf-schema#label> "detection as a function of time" .
 # 
 # https://w3id.org/PaN/ESRFET#detection_resolution
 <https://w3id.org/PaN/ESRFET#detection_resolution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#detection_resolution> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#detected_cascade_of_events_property> .
-<https://w3id.org/PaN/ESRFET#detection_resolution> <http://www.w3.org/2000/01/rdf-schema#comment> "The interaction between the sample and sample input(s) leads to a cascade of events, the resolution of the certain result properties are measured." .
+<https://w3id.org/PaN/ESRFET#detection_resolution> <http://www.w3.org/2000/01/rdf-schema#comment> "The resolution with which the technique measures a property of the detected photons or particles. Or the size of the structures in the sample that the technique resolves." .
 <https://w3id.org/PaN/ESRFET#detection_resolution> <http://www.w3.org/2000/01/rdf-schema#label> "detection resolution" .
 # 
 # https://w3id.org/PaN/ESRFET#detector_type
 <https://w3id.org/PaN/ESRFET#detector_type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#detector_type> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#technique_property> .
-<https://w3id.org/PaN/ESRFET#detector_type> <http://www.w3.org/2000/01/rdf-schema#comment> "The interaction between the sample and sample input(s) leads to a cascade of events, the result has properties which are being detected with a detector that has certain characteristics." .
+<https://w3id.org/PaN/ESRFET#detector_type> <http://www.w3.org/2000/01/rdf-schema#comment> "The type of detector that the technique uses to detect the result of the interaction between the sample and the sample input." .
 <https://w3id.org/PaN/ESRFET#detector_type> <http://www.w3.org/2000/01/rdf-schema#label> "detector type" .
 # 
 # https://w3id.org/PaN/ESRFET#diffraction
 <https://w3id.org/PaN/ESRFET#diffraction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#diffraction> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected> .
-<https://w3id.org/PaN/ESRFET#diffraction> <http://www.w3.org/2000/01/rdf-schema#comment> "Detecting interference of elastically scattering photons or particles" .
+<https://w3id.org/PaN/ESRFET#diffraction> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique detects photons or particles that the sample scatters coherently and elastically. The scattered waves interfere and give a diffraction pattern." .
 <https://w3id.org/PaN/ESRFET#diffraction> <http://www.w3.org/2000/01/rdf-schema#label> "diffraction" .
 # 
 # https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering
 <https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#diffraction> .
+<https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique detects photons or particles that the sample scatters elastically. These photons or particles keep their energy. For example, the photons, neutrons or electrons that a crystal lattice diffracts, or that nanoparticles scatter at small angles." .
 <https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering> <http://www.w3.org/2000/01/rdf-schema#label> "diffraction of elastic scattering" .
 # 
 # https://w3id.org/PaN/ESRFET#diffusion
 <https://w3id.org/PaN/ESRFET#diffusion> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#diffusion> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected> .
-<https://w3id.org/PaN/ESRFET#diffusion> <http://www.w3.org/2000/01/rdf-schema#comment> "Also referred to as \"dark-field\"." .
+<https://w3id.org/PaN/ESRFET#diffusion> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique detects photons or particles that the sample scatters at small angles, from structures that are smaller than the spatial resolution. This scattering spreads the beam. For example, the technique detects a decrease of the visibility of a grating pattern or of a speckle pattern. Another name for this signal is the dark-field signal." .
 <https://w3id.org/PaN/ESRFET#diffusion> <http://www.w3.org/2000/01/rdf-schema#label> "diffusion" .
 # 
 # https://w3id.org/PaN/ESRFET#disperse_incident_energy_in_space
 <https://w3id.org/PaN/ESRFET#disperse_incident_energy_in_space> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#disperse_incident_energy_in_space> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_input_property> .
-<https://w3id.org/PaN/ESRFET#disperse_incident_energy_in_space> <http://www.w3.org/2000/01/rdf-schema#comment> "Disperse incident wave photons in space with a polychromator (e.g. elliptically curved crystal in Bragg or Laue geometry)." .
+<https://w3id.org/PaN/ESRFET#disperse_incident_energy_in_space> <http://www.w3.org/2000/01/rdf-schema#comment> "The incident photons arrive at the sample with an energy that depends on their direction. For example, a polychromator: an elliptically curved crystal in Bragg or Laue geometry that focuses a band of energies on the sample." .
 <https://w3id.org/PaN/ESRFET#disperse_incident_energy_in_space> <http://www.w3.org/2000/01/rdf-schema#label> "disperse incident energy in space" .
 # 
 # https://w3id.org/PaN/ESRFET#electron_count
 <https://w3id.org/PaN/ESRFET#electron_count> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#electron_count> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#detected_electron_property> .
-<https://w3id.org/PaN/ESRFET#electron_count> <http://www.w3.org/2000/01/rdf-schema#comment> "The total number of electrons emitted from a sample or detected by a sensor during a measurement interval." .
+<https://w3id.org/PaN/ESRFET#electron_count> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique counts the detected electrons. The signal is the number of electrons, or a quantity proportional to it. For example, the drain current of the sample." .
 <https://w3id.org/PaN/ESRFET#electron_count> <http://www.w3.org/2000/01/rdf-schema#label> "electron count" .
 # 
 # https://w3id.org/PaN/ESRFET#electrons
 <https://w3id.org/PaN/ESRFET#electrons> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#electrons> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_input> .
+<https://w3id.org/PaN/ESRFET#electrons> <http://www.w3.org/2000/01/rdf-schema#comment> "Electrons as sample input: an electron beam irradiates the sample. For example, a focused or parallel electron beam from an electron gun." .
 <https://w3id.org/PaN/ESRFET#electrons> <http://www.w3.org/2000/01/rdf-schema#label> "electrons" .
 # 
 # https://w3id.org/PaN/ESRFET#energy_dispersive_detector
 <https://w3id.org/PaN/ESRFET#energy_dispersive_detector> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#energy_dispersive_detector> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#detector_type> .
-<https://w3id.org/PaN/ESRFET#energy_dispersive_detector> <http://www.w3.org/2000/01/rdf-schema#comment> "Detector that distinguishes the energy of the waves (photons or particles) it measures with a semiconductor material which seperates energies based on the electrical current they generate in the semiconductor material." .
+<https://w3id.org/PaN/ESRFET#energy_dispersive_detector> <http://www.w3.org/2000/01/rdf-schema#comment> "Detector that measures the energy of each detected photon or particle. For example, a semiconductor detector, in which the charge that a photon generates is proportional to its energy, or a transition-edge sensor." .
 <https://w3id.org/PaN/ESRFET#energy_dispersive_detector> <http://www.w3.org/2000/01/rdf-schema#label> "energy-dispersive detector" .
 # 
 # https://w3id.org/PaN/ESRFET#experimental_technique
@@ -3805,13 +3821,13 @@ _:genid860 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/PaN/ESRFET#extended
 <https://w3id.org/PaN/ESRFET#extended> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#extended> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy> .
-<https://w3id.org/PaN/ESRFET#extended> <http://www.w3.org/2000/01/rdf-schema#comment> "Incident energy is scanned over a range > 200 eV" .
+<https://w3id.org/PaN/ESRFET#extended> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique scans the incident energy over a range of more than 200 eV." .
 <https://w3id.org/PaN/ESRFET#extended> <http://www.w3.org/2000/01/rdf-schema#label> "extended" .
 # 
 # https://w3id.org/PaN/ESRFET#extreme_high_vacuum
 <https://w3id.org/PaN/ESRFET#extreme_high_vacuum> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#extreme_high_vacuum> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_pressure> .
-<https://w3id.org/PaN/ESRFET#extreme_high_vacuum> <http://www.w3.org/2000/01/rdf-schema#comment> "< 1 × 10⁻¹⁰ Pa" .
+<https://w3id.org/PaN/ESRFET#extreme_high_vacuum> <http://www.w3.org/2000/01/rdf-schema#comment> "< 1 × 10⁻⁹ Pa (ISO 3529-1)" .
 <https://w3id.org/PaN/ESRFET#extreme_high_vacuum> <http://www.w3.org/2000/01/rdf-schema#comment> "Used in fundamental physics, surface science" .
 <https://w3id.org/PaN/ESRFET#extreme_high_vacuum> <http://www.w3.org/2000/01/rdf-schema#label> "extreme-high vacuum" .
 <https://w3id.org/PaN/ESRFET#extreme_high_vacuum> <http://www.w3.org/2004/02/skos/core#altLabel> "XHV" .
@@ -3834,44 +3850,46 @@ _:genid860 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/PaN/ESRFET#fluorescence
 <https://w3id.org/PaN/ESRFET#fluorescence> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#fluorescence> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected> .
-<https://w3id.org/PaN/ESRFET#fluorescence> <http://www.w3.org/2000/01/rdf-schema#comment> "Detecting one result after atomic core excitation (fluorescence)" .
-<https://w3id.org/PaN/ESRFET#fluorescence> <http://www.w3.org/2000/01/rdf-schema#label> "fluorescence" .
+<https://w3id.org/PaN/ESRFET#fluorescence> <http://purl.org/dc/terms/isReplacedBy> <https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission> .
+<https://w3id.org/PaN/ESRFET#fluorescence> <http://www.w3.org/2000/01/rdf-schema#comment> "Deprecated because ESRFET 2.1.0 and earlier used this class with a meaning that does not agree with the IUPAC definition. ESRFET used it for the X-rays that an atom emits when a core hole decays radiatively, as opposed to the Auger effect. Photons, electrons or other charged particles can make the core hole. The IUPAC term for this meaning is characteristic X-ray emission (IUPAC Gold Book C00985)." .
+<https://w3id.org/PaN/ESRFET#fluorescence> <http://www.w3.org/2000/01/rdf-schema#comment> "Luminescence which occurs essentially only during the irradiation of a substance by electromagnetic radiation (IUPAC Gold Book F02453)." .
+<https://w3id.org/PaN/ESRFET#fluorescence> <http://www.w3.org/2002/07/owl#deprecated> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 # 
 # https://w3id.org/PaN/ESRFET#full-field_imaging
 <https://w3id.org/PaN/ESRFET#full-field_imaging> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#full-field_imaging> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#imaging> .
-<https://w3id.org/PaN/ESRFET#full-field_imaging> <http://www.w3.org/2000/01/rdf-schema#comment> "Image of the sample in a single measurement (no motion of beam, sample or detector)" .
-<https://w3id.org/PaN/ESRFET#full-field_imaging> <http://www.w3.org/2000/01/rdf-schema#comment> "Measure sample characteristics in a 2D plane in space by why of detection." .
+<https://w3id.org/PaN/ESRFET#full-field_imaging> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique records an image of an area of the sample in one exposure, without moving the beam or the sample. For example, with an area detector." .
 <https://w3id.org/PaN/ESRFET#full-field_imaging> <http://www.w3.org/2000/01/rdf-schema#label> "full-field imaging" .
 # 
 # https://w3id.org/PaN/ESRFET#full_photon_energy_window
 <https://w3id.org/PaN/ESRFET#full_photon_energy_window> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#full_photon_energy_window> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#detected_photon_energy_window> .
-<https://w3id.org/PaN/ESRFET#full_photon_energy_window> <http://www.w3.org/2000/01/rdf-schema#comment> "All detected photons are counted, without selecting a specific emission line." .
+<https://w3id.org/PaN/ESRFET#full_photon_energy_window> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique counts all detected photons, without selecting an emission line." .
 <https://w3id.org/PaN/ESRFET#full_photon_energy_window> <http://www.w3.org/2000/01/rdf-schema#label> "full photon energy window" .
 # 
 # https://w3id.org/PaN/ESRFET#grating
 <https://w3id.org/PaN/ESRFET#grating> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#grating> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#primary_beam_modification> .
-<https://w3id.org/PaN/ESRFET#grating> <http://www.w3.org/2000/01/rdf-schema#comment> "X-ray beam goes through an absorbing periodic structured material." .
+<https://w3id.org/PaN/ESRFET#grating> <http://www.w3.org/2000/01/rdf-schema#comment> "The primary beam goes through a periodic structure that modulates its amplitude or phase. For example, a line grating with a period of a few micrometres in a Talbot interferometer." .
 <https://w3id.org/PaN/ESRFET#grating> <http://www.w3.org/2000/01/rdf-schema#label> "grating" .
 # 
 # https://w3id.org/PaN/ESRFET#hard_x-ray
 <https://w3id.org/PaN/ESRFET#hard_x-ray> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/PaN/ESRFET#hard_x-ray> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#named_photon_energy_ranges> .
+<https://w3id.org/PaN/ESRFET#hard_x-ray> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#x-ray> .
+<https://w3id.org/PaN/ESRFET#hard_x-ray> <http://www.w3.org/2000/01/rdf-schema#comment> "Hard X-ray photons, with wavelengths of 0.001 nm to 0.1 nm (ISO 21348): energies of approximately 12.4 keV to 1.24 MeV." .
 <https://w3id.org/PaN/ESRFET#hard_x-ray> <http://www.w3.org/2000/01/rdf-schema#label> "hard X-ray" .
 # 
 # https://w3id.org/PaN/ESRFET#high_angular_resolution
 <https://w3id.org/PaN/ESRFET#high_angular_resolution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#high_angular_resolution> <http://www.w3.org/2002/07/owl#equivalentClass> <https://w3id.org/PaN/ESRFET#high_precision_in_Q_space> .
 <https://w3id.org/PaN/ESRFET#high_angular_resolution> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#detection_resolution> .
-<https://w3id.org/PaN/ESRFET#high_angular_resolution> <http://www.w3.org/2000/01/rdf-schema#comment> "Relative angular resolution (Δ2θ/2θ) <= 5e-4. The angle is the scattering angle with respect to the primary beam." .
+<https://w3id.org/PaN/ESRFET#high_angular_resolution> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique measures the scattering angle 2θ with a relative resolution (Δ2θ/2θ) of 5e-4 or better." .
 <https://w3id.org/PaN/ESRFET#high_angular_resolution> <http://www.w3.org/2000/01/rdf-schema#label> "high angular resolution" .
 # 
 # https://w3id.org/PaN/ESRFET#high_detected_photon_energy_resolution
 <https://w3id.org/PaN/ESRFET#high_detected_photon_energy_resolution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#high_detected_photon_energy_resolution> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#detection_resolution> .
-<https://w3id.org/PaN/ESRFET#high_detected_photon_energy_resolution> <http://www.w3.org/2000/01/rdf-schema#comment> "The energy of the detected photons is resolved to the natural linewidth of an emission line or better (typically 1 eV or less). For example with a crystal analyzer, a dispersive crystal or a transition-edge sensor. This is not the energy bandwidth of the incident beam, and it does not select which photons are counted." .
+<https://w3id.org/PaN/ESRFET#high_detected_photon_energy_resolution> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique measures the energy of the detected photons with a resolution equal to the natural linewidth of an emission line or better (typically 1 eV or less). For example, with a crystal analyzer, a dispersive crystal or a transition-edge sensor. This is not the energy bandwidth of the incident beam, and not the energy window of the counted photons." .
 <https://w3id.org/PaN/ESRFET#high_detected_photon_energy_resolution> <http://www.w3.org/2000/01/rdf-schema#label> "high detected photon energy resolution" .
 # 
 # https://w3id.org/PaN/ESRFET#high_precision_in_Q_space
@@ -3900,7 +3918,7 @@ _:genid860 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/PaN/ESRFET#high_vacuum
 <https://w3id.org/PaN/ESRFET#high_vacuum> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#high_vacuum> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_pressure> .
-<https://w3id.org/PaN/ESRFET#high_vacuum> <http://www.w3.org/2000/01/rdf-schema#comment> "1 × 10⁻⁷ – 1 × 10⁻³ Pa" .
+<https://w3id.org/PaN/ESRFET#high_vacuum> <http://www.w3.org/2000/01/rdf-schema#comment> "1 × 10⁻⁶ – 1 × 10⁻¹ Pa (ISO 3529-1)" .
 <https://w3id.org/PaN/ESRFET#high_vacuum> <http://www.w3.org/2000/01/rdf-schema#comment> "Thin film deposition, mass spectrometry" .
 <https://w3id.org/PaN/ESRFET#high_vacuum> <http://www.w3.org/2000/01/rdf-schema#label> "high vacuum" .
 <https://w3id.org/PaN/ESRFET#high_vacuum> <http://www.w3.org/2004/02/skos/core#altLabel> "HV" .
@@ -3908,44 +3926,49 @@ _:genid860 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/PaN/ESRFET#horizontal_linear_polarization
 <https://w3id.org/PaN/ESRFET#horizontal_linear_polarization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#horizontal_linear_polarization> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#polarization> .
+<https://w3id.org/PaN/ESRFET#horizontal_linear_polarization> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique detects linearly polarized photons, with the electric field in the horizontal direction of the laboratory." .
 <https://w3id.org/PaN/ESRFET#horizontal_linear_polarization> <http://www.w3.org/2000/01/rdf-schema#label> "horizontal linear polarization" .
 # 
 # https://w3id.org/PaN/ESRFET#imaging
 <https://w3id.org/PaN/ESRFET#imaging> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#imaging> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#space_time> .
+<https://w3id.org/PaN/ESRFET#imaging> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique measures sample properties as a function of the position on the sample, which gives an image of the sample. For example, full-field imaging or scanning imaging." .
 <https://w3id.org/PaN/ESRFET#imaging> <http://www.w3.org/2000/01/rdf-schema#label> "imaging" .
 # 
 # https://w3id.org/PaN/ESRFET#individual_specimen
 <https://w3id.org/PaN/ESRFET#individual_specimen> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#individual_specimen> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#space_time> .
-<https://w3id.org/PaN/ESRFET#individual_specimen> <http://www.w3.org/2000/01/rdf-schema#comment> "A method of data collection where measuring one sample providse enough data that can be analyzed. You don't necessarily need many. Although might still do it for static purposes (e.g. measuring several lungs)." .
+<https://w3id.org/PaN/ESRFET#individual_specimen> <http://www.w3.org/2000/01/rdf-schema#comment> "One specimen gives enough data for the analysis. The technique can still measure several specimens. For example, to improve the statistics." .
 <https://w3id.org/PaN/ESRFET#individual_specimen> <http://www.w3.org/2000/01/rdf-schema#label> "individual specimen" .
 # 
 # https://w3id.org/PaN/ESRFET#infrared
 <https://w3id.org/PaN/ESRFET#infrared> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#infrared> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#named_photon_energy_ranges> .
+<https://w3id.org/PaN/ESRFET#infrared> <http://www.w3.org/2000/01/rdf-schema#comment> "Infrared photons, with wavelengths of 760 nm to 1 mm (ISO 21348): energies of approximately 1.24 meV to 1.63 eV." .
 <https://w3id.org/PaN/ESRFET#infrared> <http://www.w3.org/2000/01/rdf-schema#label> "infrared" .
 # 
 # https://w3id.org/PaN/ESRFET#laminography
 <https://w3id.org/PaN/ESRFET#laminography> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#laminography> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#tomography> .
-<https://w3id.org/PaN/ESRFET#laminography> <http://www.w3.org/2000/01/rdf-schema#comment> "Many images of the sample under different orientations from which a 3D volume can be reconstructed. The rotation axis is titled with respect to the primary beam." .
+<https://w3id.org/PaN/ESRFET#laminography> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique records projections of the sample at many orientations, as in tomography, but with a rotation axis that is not perpendicular to the primary beam. For example, for flat samples." .
 <https://w3id.org/PaN/ESRFET#laminography> <http://www.w3.org/2000/01/rdf-schema#label> "laminography" .
 # 
 # https://w3id.org/PaN/ESRFET#large_length_scales
 <https://w3id.org/PaN/ESRFET#large_length_scales> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#large_length_scales> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#detection_resolution> .
-<https://w3id.org/PaN/ESRFET#large_length_scales> <http://www.w3.org/2000/01/rdf-schema#comment> "Length Scale d (Å) = 10 – 1000\n\nQ-Range (Å−1) = 0.01 – 0.1\n\nLarge structural features: supramolecular structures, particle sizes, and shapes" .
+<https://w3id.org/PaN/ESRFET#large_length_scales> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique resolves structures with a size d of 10 Å to 1000 Å (Q = 2π/d of approximately 0.0063 Å⁻¹ to 0.63 Å⁻¹): the size range of 1 nm to 100 nm of ISO 17867 (small-angle X-ray scattering). For example, supramolecular structures and the size and shape of particles." .
 <https://w3id.org/PaN/ESRFET#large_length_scales> <http://www.w3.org/2000/01/rdf-schema#label> "large length scales" .
 # 
 # https://w3id.org/PaN/ESRFET#laser
 <https://w3id.org/PaN/ESRFET#laser> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#laser> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_input> .
+<https://w3id.org/PaN/ESRFET#laser> <http://www.w3.org/2000/01/rdf-schema#comment> "Laser light as sample input. For example, laser pulses that excite, heat or compress the sample." .
 <https://w3id.org/PaN/ESRFET#laser> <http://www.w3.org/2000/01/rdf-schema#label> "laser" .
 # 
 # https://w3id.org/PaN/ESRFET#left_circular_polarization
 <https://w3id.org/PaN/ESRFET#left_circular_polarization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#left_circular_polarization> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#polarization> .
+<https://w3id.org/PaN/ESRFET#left_circular_polarization> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique detects left circularly polarized photons. The names left and right have opposite meanings in the optics and the IEEE conventions." .
 <https://w3id.org/PaN/ESRFET#left_circular_polarization> <http://www.w3.org/2000/01/rdf-schema#label> "left circular polarization" .
 # 
 # https://w3id.org/PaN/ESRFET#low_overpressure
@@ -3966,7 +3989,7 @@ _:genid860 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/PaN/ESRFET#low_vacuum
 <https://w3id.org/PaN/ESRFET#low_vacuum> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#low_vacuum> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_pressure> .
-<https://w3id.org/PaN/ESRFET#low_vacuum> <http://www.w3.org/2000/01/rdf-schema#comment> "100 – 1 × 10⁵ Pa" .
+<https://w3id.org/PaN/ESRFET#low_vacuum> <http://www.w3.org/2000/01/rdf-schema#comment> "1 × 10² Pa – atmospheric pressure (ISO 3529-1)" .
 <https://w3id.org/PaN/ESRFET#low_vacuum> <http://www.w3.org/2000/01/rdf-schema#comment> "Industrial vacuum, rough pumping" .
 <https://w3id.org/PaN/ESRFET#low_vacuum> <http://www.w3.org/2000/01/rdf-schema#label> "low vacuum" .
 <https://w3id.org/PaN/ESRFET#low_vacuum> <http://www.w3.org/2004/02/skos/core#altLabel> "LV" .
@@ -3974,18 +3997,19 @@ _:genid860 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/PaN/ESRFET#macro_sample_spatial_resolution
 <https://w3id.org/PaN/ESRFET#macro_sample_spatial_resolution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#macro_sample_spatial_resolution> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_spatial_resolution> .
-<https://w3id.org/PaN/ESRFET#macro_sample_spatial_resolution> <http://www.w3.org/2000/01/rdf-schema#comment> "Sample properties are measured with a resolution in space greater than 100 micron." .
+<https://w3id.org/PaN/ESRFET#macro_sample_spatial_resolution> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique measures sample properties with a spatial resolution of more than 500 µm." .
 <https://w3id.org/PaN/ESRFET#macro_sample_spatial_resolution> <http://www.w3.org/2000/01/rdf-schema#label> "macro sample spatial resolution" .
 # 
 # https://w3id.org/PaN/ESRFET#magnetic_field
 <https://w3id.org/PaN/ESRFET#magnetic_field> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#magnetic_field> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_input> .
+<https://w3id.org/PaN/ESRFET#magnetic_field> <http://www.w3.org/2000/01/rdf-schema#comment> "A magnetic field applied to the sample during the measurement." .
 <https://w3id.org/PaN/ESRFET#magnetic_field> <http://www.w3.org/2000/01/rdf-schema#label> "magnetic field" .
 # 
 # https://w3id.org/PaN/ESRFET#medium_vacuum
 <https://w3id.org/PaN/ESRFET#medium_vacuum> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#medium_vacuum> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_pressure> .
-<https://w3id.org/PaN/ESRFET#medium_vacuum> <http://www.w3.org/2000/01/rdf-schema#comment> "1 × 10⁻³ – 100 Pa" .
+<https://w3id.org/PaN/ESRFET#medium_vacuum> <http://www.w3.org/2000/01/rdf-schema#comment> "1 × 10⁻¹ – 1 × 10² Pa (ISO 3529-1)" .
 <https://w3id.org/PaN/ESRFET#medium_vacuum> <http://www.w3.org/2000/01/rdf-schema#comment> "Vacuum furnaces, low-pressure plasma" .
 <https://w3id.org/PaN/ESRFET#medium_vacuum> <http://www.w3.org/2000/01/rdf-schema#label> "medium vacuum" .
 <https://w3id.org/PaN/ESRFET#medium_vacuum> <http://www.w3.org/2004/02/skos/core#altLabel> "MV" .
@@ -3993,7 +4017,7 @@ _:genid860 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/PaN/ESRFET#micro_sample_spatial_resolution
 <https://w3id.org/PaN/ESRFET#micro_sample_spatial_resolution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#micro_sample_spatial_resolution> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_spatial_resolution> .
-<https://w3id.org/PaN/ESRFET#micro_sample_spatial_resolution> <http://www.w3.org/2000/01/rdf-schema#comment> "Sample properties are measured with a resolution in space between 0.5 and 500 micron." .
+<https://w3id.org/PaN/ESRFET#micro_sample_spatial_resolution> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique measures sample properties with a spatial resolution of 0.5 µm to 500 µm." .
 <https://w3id.org/PaN/ESRFET#micro_sample_spatial_resolution> <http://www.w3.org/2000/01/rdf-schema#label> "micro sample spatial resolution" .
 # 
 # https://w3id.org/PaN/ESRFET#moderately_high_temperature
@@ -4006,76 +4030,79 @@ _:genid860 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/PaN/ESRFET#monochromatic_beam
 <https://w3id.org/PaN/ESRFET#monochromatic_beam> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#monochromatic_beam> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#photon_energy_bandwidth> .
-<https://w3id.org/PaN/ESRFET#monochromatic_beam> <http://www.w3.org/2000/01/rdf-schema#comment> "Photon energy bandwidth is smaller than ???" .
+<https://w3id.org/PaN/ESRFET#monochromatic_beam> <http://www.w3.org/2000/01/rdf-schema#comment> "Relative photon energy bandwidth (ΔE/E) smaller than approximately 1e-3. For example, the beam after a Si(111) crystal monochromator (ΔE/E of approximately 1e-4)." .
 <https://w3id.org/PaN/ESRFET#monochromatic_beam> <http://www.w3.org/2000/01/rdf-schema#label> "monochromatic beam" .
 # 
 # https://w3id.org/PaN/ESRFET#multi_sample_spatial_resolution
 <https://w3id.org/PaN/ESRFET#multi_sample_spatial_resolution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#multi_sample_spatial_resolution> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_spatial_resolution> .
-<https://w3id.org/PaN/ESRFET#multi_sample_spatial_resolution> <http://www.w3.org/2000/01/rdf-schema#comment> "Detect at different resolutions." .
+<https://w3id.org/PaN/ESRFET#multi_sample_spatial_resolution> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique measures the same sample at several spatial resolutions. For example, an overview of the full sample and zoomed regions." .
 <https://w3id.org/PaN/ESRFET#multi_sample_spatial_resolution> <http://www.w3.org/2000/01/rdf-schema#label> "multi sample spatial resolution" .
 # 
 # https://w3id.org/PaN/ESRFET#named_photon_energy_ranges
 <https://w3id.org/PaN/ESRFET#named_photon_energy_ranges> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#named_photon_energy_ranges> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_input> .
+<https://w3id.org/PaN/ESRFET#named_photon_energy_ranges> <http://www.w3.org/2000/01/rdf-schema#comment> "Incident photons, classified by named ranges of the electromagnetic spectrum (for example infrared, ultraviolet or X-ray). The ranges follow ISO 21348. Some ranges overlap: for example, visible and ultraviolet both include 380 nm to 400 nm." .
 <https://w3id.org/PaN/ESRFET#named_photon_energy_ranges> <http://www.w3.org/2000/01/rdf-schema#label> "named photon energy ranges" .
 # 
 # https://w3id.org/PaN/ESRFET#nano_sample_spatial_resolution
 <https://w3id.org/PaN/ESRFET#nano_sample_spatial_resolution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#nano_sample_spatial_resolution> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_spatial_resolution> .
-<https://w3id.org/PaN/ESRFET#nano_sample_spatial_resolution> <http://www.w3.org/2000/01/rdf-schema#comment> "Sample properties are measured with a resolution in space between 0.5 and 500 nanometer." .
+<https://w3id.org/PaN/ESRFET#nano_sample_spatial_resolution> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique measures sample properties with a spatial resolution of 0.5 nm to 500 nm." .
 <https://w3id.org/PaN/ESRFET#nano_sample_spatial_resolution> <http://www.w3.org/2000/01/rdf-schema#label> "nano sample spatial resolution" .
 # 
 # https://w3id.org/PaN/ESRFET#narrow_photon_energy_window
 <https://w3id.org/PaN/ESRFET#narrow_photon_energy_window> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#narrow_photon_energy_window> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#detected_photon_energy_window> .
-<https://w3id.org/PaN/ESRFET#narrow_photon_energy_window> <http://www.w3.org/2000/01/rdf-schema#comment> "Only photons in a band at or below the core-hole lifetime broadening of one emission line are counted." .
+<https://w3id.org/PaN/ESRFET#narrow_photon_energy_window> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique counts only the photons in an energy band that is not wider than the natural linewidth of one emission line." .
 <https://w3id.org/PaN/ESRFET#narrow_photon_energy_window> <http://www.w3.org/2000/01/rdf-schema#label> "narrow photon energy window" .
 # 
 # https://w3id.org/PaN/ESRFET#near_edge
 <https://w3id.org/PaN/ESRFET#near_edge> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#near_edge> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy> .
-<https://w3id.org/PaN/ESRFET#near_edge> <http://www.w3.org/2000/01/rdf-schema#comment> "Incident energy is scanned of a range <200 eV" .
+<https://w3id.org/PaN/ESRFET#near_edge> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique scans the incident energy over a range of 200 eV or less." .
 <https://w3id.org/PaN/ESRFET#near_edge> <http://www.w3.org/2000/01/rdf-schema#label> "near edge" .
 # 
 # https://w3id.org/PaN/ESRFET#partial_photon_energy_window
 <https://w3id.org/PaN/ESRFET#partial_photon_energy_window> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#partial_photon_energy_window> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#detected_photon_energy_window> .
-<https://w3id.org/PaN/ESRFET#partial_photon_energy_window> <http://www.w3.org/2000/01/rdf-schema#comment> "Only photons in a part of the emission spectrum are counted, for example one or more emission lines selected with a region of interest." .
+<https://w3id.org/PaN/ESRFET#partial_photon_energy_window> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique counts only the photons in a part of the emission spectrum. For example, one or more emission lines selected with a region of interest." .
 <https://w3id.org/PaN/ESRFET#partial_photon_energy_window> <http://www.w3.org/2000/01/rdf-schema#label> "partial photon energy window" .
 # 
 # https://w3id.org/PaN/ESRFET#photo_electrons
 <https://w3id.org/PaN/ESRFET#photo_electrons> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#photo_electrons> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected> .
-<https://w3id.org/PaN/ESRFET#photo_electrons> <http://www.w3.org/2000/01/rdf-schema#comment> "Detecting one result after atomic core excitation (photo electrons)" .
+<https://w3id.org/PaN/ESRFET#photo_electrons> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique detects the photoelectrons that the sample emits when it absorbs photons. The electrons come from core or valence levels." .
 <https://w3id.org/PaN/ESRFET#photo_electrons> <http://www.w3.org/2000/01/rdf-schema#label> "photoelectrons" .
 # 
 # https://w3id.org/PaN/ESRFET#photon_count
 <https://w3id.org/PaN/ESRFET#photon_count> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#photon_count> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#detected_photon_property> .
+<https://w3id.org/PaN/ESRFET#photon_count> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique counts the detected photons. The signal is the number of photons, or a quantity proportional to it at a fixed photon energy. For example, the current of an ionization chamber." .
 <https://w3id.org/PaN/ESRFET#photon_count> <http://www.w3.org/2000/01/rdf-schema#label> "photon count" .
 # 
 # https://w3id.org/PaN/ESRFET#photon_direction_with_respect_to_primary_beam
 <https://w3id.org/PaN/ESRFET#photon_direction_with_respect_to_primary_beam> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#photon_direction_with_respect_to_primary_beam> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#detected_photon_property> .
-<https://w3id.org/PaN/ESRFET#photon_direction_with_respect_to_primary_beam> <http://www.w3.org/2000/01/rdf-schema#comment> "Not sure we need this. This was XRPD (angular dispersive) vs. ED-XRPD (energy dispersive)." .
+<https://w3id.org/PaN/ESRFET#photon_direction_with_respect_to_primary_beam> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique measures the direction of the detected photons with respect to the primary beam (scattering angle). For example, an angle-dispersive measurement records the scattered photons as a function of this angle. An energy-dispersive measurement keeps the angle fixed and measures the photon energy instead." .
 <https://w3id.org/PaN/ESRFET#photon_direction_with_respect_to_primary_beam> <http://www.w3.org/2000/01/rdf-schema#label> "photon direction with respect to primary beam" .
 # 
 # https://w3id.org/PaN/ESRFET#photon_energy
 <https://w3id.org/PaN/ESRFET#photon_energy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#photon_energy> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#detected_photon_property> .
-<https://w3id.org/PaN/ESRFET#photon_energy> <http://www.w3.org/2000/01/rdf-schema#comment> "Counting photons and their energy by semiconductors" .
+<https://w3id.org/PaN/ESRFET#photon_energy> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique measures the energy of the detected photons." .
 <https://w3id.org/PaN/ESRFET#photon_energy> <http://www.w3.org/2000/01/rdf-schema#label> "photon energy" .
 # 
 # https://w3id.org/PaN/ESRFET#photon_energy_bandwidth
 <https://w3id.org/PaN/ESRFET#photon_energy_bandwidth> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#photon_energy_bandwidth> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_input> .
+<https://w3id.org/PaN/ESRFET#photon_energy_bandwidth> <http://www.w3.org/2000/01/rdf-schema#comment> "The energy bandwidth of the incident photon beam." .
 <https://w3id.org/PaN/ESRFET#photon_energy_bandwidth> <http://www.w3.org/2000/01/rdf-schema#label> "photon energy bandwidth" .
 # 
 # https://w3id.org/PaN/ESRFET#pink_beam
 <https://w3id.org/PaN/ESRFET#pink_beam> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#pink_beam> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#photon_energy_bandwidth> .
-<https://w3id.org/PaN/ESRFET#pink_beam> <http://www.w3.org/2000/01/rdf-schema#comment> "Photon energy bandwidth is between ???" .
+<https://w3id.org/PaN/ESRFET#pink_beam> <http://www.w3.org/2000/01/rdf-schema#comment> "Relative photon energy bandwidth (ΔE/E) of approximately 1e-3 to 1e-1, typically 1e-2. For example, one undulator harmonic without a crystal monochromator, or the beam after a multilayer monochromator." .
 <https://w3id.org/PaN/ESRFET#pink_beam> <http://www.w3.org/2000/01/rdf-schema#label> "pink beam" .
 # 
 # https://w3id.org/PaN/ESRFET#point_detector
@@ -4087,52 +4114,56 @@ _:genid860 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/PaN/ESRFET#polarization
 <https://w3id.org/PaN/ESRFET#polarization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#polarization> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#detected_photon_property> .
+<https://w3id.org/PaN/ESRFET#polarization> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique measures the polarization of the detected photons." .
 <https://w3id.org/PaN/ESRFET#polarization> <http://www.w3.org/2000/01/rdf-schema#label> "polarization" .
 # 
 # https://w3id.org/PaN/ESRFET#polycrystalline_sample
 <https://w3id.org/PaN/ESRFET#polycrystalline_sample> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#polycrystalline_sample> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_type> .
-<https://w3id.org/PaN/ESRFET#polycrystalline_sample> <http://www.w3.org/2000/01/rdf-schema#comment> "A polycrystalline material is composed of many small single crystals (grains) with different orientations joined together." .
+<https://w3id.org/PaN/ESRFET#polycrystalline_sample> <http://www.w3.org/2000/01/rdf-schema#comment> "A solid that is made of many small crystals (grains) with different orientations." .
 <https://w3id.org/PaN/ESRFET#polycrystalline_sample> <http://www.w3.org/2000/01/rdf-schema#label> "polycrystalline sample" .
 # 
 # https://w3id.org/PaN/ESRFET#powder_sample
 <https://w3id.org/PaN/ESRFET#powder_sample> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#powder_sample> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_type> .
-<https://w3id.org/PaN/ESRFET#powder_sample> <http://www.w3.org/2000/01/rdf-schema#comment> "A powder is a collection of tiny, separate crystalline particles with random orientations." .
+<https://w3id.org/PaN/ESRFET#powder_sample> <http://www.w3.org/2000/01/rdf-schema#comment> "A collection of many small separate particles, usually crystalline, with random orientations." .
 <https://w3id.org/PaN/ESRFET#powder_sample> <http://www.w3.org/2000/01/rdf-schema#label> "powder sample" .
 # 
 # https://w3id.org/PaN/ESRFET#primary_beam_modification
 <https://w3id.org/PaN/ESRFET#primary_beam_modification> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#primary_beam_modification> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_input_property> .
+<https://w3id.org/PaN/ESRFET#primary_beam_modification> <http://www.w3.org/2000/01/rdf-schema#comment> "How an element in the primary beam structures its wavefront, or that no element does. For example, a grating, a diffuser that makes a speckle pattern, or no such element (unmodified beam). Focusing optics and monochromators are not primary beam modifications." .
 <https://w3id.org/PaN/ESRFET#primary_beam_modification> <http://www.w3.org/2000/01/rdf-schema#label> "primary beam modification" .
 # 
 # https://w3id.org/PaN/ESRFET#ramp_compression
 <https://w3id.org/PaN/ESRFET#ramp_compression> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#ramp_compression> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_compression> .
-<https://w3id.org/PaN/ESRFET#ramp_compression> <http://www.w3.org/2000/01/rdf-schema#comment> "Lower strain rates (~10^3 to 10^6 s⁻¹)" .
+<https://w3id.org/PaN/ESRFET#ramp_compression> <http://www.w3.org/2000/01/rdf-schema#comment> "Compression of the sample by a smooth increase of pressure, without a shock front. Ramp compression heats the sample less than shock compression." .
 <https://w3id.org/PaN/ESRFET#ramp_compression> <http://www.w3.org/2000/01/rdf-schema#label> "ramp compression" .
 # 
 # https://w3id.org/PaN/ESRFET#reflection
 <https://w3id.org/PaN/ESRFET#reflection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#reflection> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected> .
-<https://w3id.org/PaN/ESRFET#reflection> <http://www.w3.org/2000/01/rdf-schema#comment> "Detect waves (photons or particles) which are reflected of the interface between two media." .
+<https://w3id.org/PaN/ESRFET#reflection> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique detects photons or particles that an interface between two media reflects." .
 <https://w3id.org/PaN/ESRFET#reflection> <http://www.w3.org/2000/01/rdf-schema#label> "reflection" .
 <https://w3id.org/PaN/ESRFET#reflection> <http://www.w3.org/2004/02/skos/core#altLabel> "total reflection" .
 # 
 # https://w3id.org/PaN/ESRFET#refraction
 <https://w3id.org/PaN/ESRFET#refraction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#refraction> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected> .
-<https://w3id.org/PaN/ESRFET#refraction> <http://www.w3.org/2000/01/rdf-schema#comment> "Detect waves (photons or particles) which are redirected as a result of passing from one medium to another." .
+<https://w3id.org/PaN/ESRFET#refraction> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique detects photons or particles that change direction when they go from one medium into another." .
 <https://w3id.org/PaN/ESRFET#refraction> <http://www.w3.org/2000/01/rdf-schema#label> "refraction" .
 # 
 # https://w3id.org/PaN/ESRFET#right_circular_polarization
 <https://w3id.org/PaN/ESRFET#right_circular_polarization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#right_circular_polarization> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#polarization> .
+<https://w3id.org/PaN/ESRFET#right_circular_polarization> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique detects right circularly polarized photons. The names left and right have opposite meanings in the optics and the IEEE conventions." .
 <https://w3id.org/PaN/ESRFET#right_circular_polarization> <http://www.w3.org/2000/01/rdf-schema#label> "right circular polarization" .
 # 
 # https://w3id.org/PaN/ESRFET#sample_compression
 <https://w3id.org/PaN/ESRFET#sample_compression> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#sample_compression> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#space_time> .
+<https://w3id.org/PaN/ESRFET#sample_compression> <http://www.w3.org/2000/01/rdf-schema#comment> "Compression of the sample during the measurement. For example, ramp or shock compression with laser-driven pressure pulses." .
 <https://w3id.org/PaN/ESRFET#sample_compression> <http://www.w3.org/2000/01/rdf-schema#label> "sample compression" .
 # 
 # https://w3id.org/PaN/ESRFET#sample_incident_angle
@@ -4144,114 +4175,124 @@ _:genid860 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/PaN/ESRFET#sample_incident_angle_smaller_than_critical_angle
 <https://w3id.org/PaN/ESRFET#sample_incident_angle_smaller_than_critical_angle> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#sample_incident_angle_smaller_than_critical_angle> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_incident_angle> .
-<https://w3id.org/PaN/ESRFET#sample_incident_angle_smaller_than_critical_angle> <http://www.w3.org/2000/01/rdf-schema#comment> "The angle between the incident wave (photons or particles) and the sample surface is below the critical angle for reflection." .
+<https://w3id.org/PaN/ESRFET#sample_incident_angle_smaller_than_critical_angle> <http://www.w3.org/2000/01/rdf-schema#comment> "The angle between the incident wave (photons or particles) and the sample surface is below the critical angle for total external reflection." .
 <https://w3id.org/PaN/ESRFET#sample_incident_angle_smaller_than_critical_angle> <http://www.w3.org/2000/01/rdf-schema#label> "sample incident angle smaller than critical angle" .
 # 
 # https://w3id.org/PaN/ESRFET#sample_input
 <https://w3id.org/PaN/ESRFET#sample_input> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#sample_input> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#technique_property> .
-<https://w3id.org/PaN/ESRFET#sample_input> <http://www.w3.org/2000/01/rdf-schema#comment> "Everything that influences the sample during an experiment." .
+<https://w3id.org/PaN/ESRFET#sample_input> <http://www.w3.org/2000/01/rdf-schema#comment> "Everything that the technique applies to the sample during the measurement. For example, a photon or electron beam, a laser or a magnetic field." .
 <https://w3id.org/PaN/ESRFET#sample_input> <http://www.w3.org/2000/01/rdf-schema#label> "sample input" .
 # 
 # https://w3id.org/PaN/ESRFET#sample_input_property
 <https://w3id.org/PaN/ESRFET#sample_input_property> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#sample_input_property> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#technique_property> .
-<https://w3id.org/PaN/ESRFET#sample_input_property> <http://www.w3.org/2000/01/rdf-schema#comment> "Properties of everything that influences the sample during an experiment." .
+<https://w3id.org/PaN/ESRFET#sample_input_property> <http://www.w3.org/2000/01/rdf-schema#comment> "A property of the sample input, or a condition that it sets for the sample. For example, the energy bandwidth of the beam or the temperature of the sample." .
 <https://w3id.org/PaN/ESRFET#sample_input_property> <http://www.w3.org/2000/01/rdf-schema#label> "sample input property" .
 # 
 # https://w3id.org/PaN/ESRFET#sample_pressure
 <https://w3id.org/PaN/ESRFET#sample_pressure> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#sample_pressure> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_input_property> .
+<https://w3id.org/PaN/ESRFET#sample_pressure> <http://www.w3.org/2000/01/rdf-schema#comment> "The pressure on the sample or of the sample environment during the measurement. For example, high pressure in a diamond anvil cell." .
 <https://w3id.org/PaN/ESRFET#sample_pressure> <http://www.w3.org/2000/01/rdf-schema#label> "sample pressure" .
 # 
 # https://w3id.org/PaN/ESRFET#sample_spatial_resolution
 <https://w3id.org/PaN/ESRFET#sample_spatial_resolution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#sample_spatial_resolution> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#space_time> .
-<https://w3id.org/PaN/ESRFET#sample_spatial_resolution> <http://www.w3.org/2000/01/rdf-schema#comment> "Sample properties are measured with a resolution in space." .
+<https://w3id.org/PaN/ESRFET#sample_spatial_resolution> <http://www.w3.org/2000/01/rdf-schema#comment> "The spatial resolution on the sample with which the technique measures sample properties." .
 <https://w3id.org/PaN/ESRFET#sample_spatial_resolution> <http://www.w3.org/2000/01/rdf-schema#label> "sample spatial resolution" .
 # 
 # https://w3id.org/PaN/ESRFET#sample_spatial_resolution_achieved_on_detection
 <https://w3id.org/PaN/ESRFET#sample_spatial_resolution_achieved_on_detection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#sample_spatial_resolution_achieved_on_detection> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_spatial_resolution> .
-<https://w3id.org/PaN/ESRFET#sample_spatial_resolution_achieved_on_detection> <http://www.w3.org/2000/01/rdf-schema#comment> "Sample properties are measured with a resolution in space determined by the detection mechanism (e.g. detector resolution or beam size)." .
+<https://w3id.org/PaN/ESRFET#sample_spatial_resolution_achieved_on_detection> <http://www.w3.org/2000/01/rdf-schema#comment> "The detection determines the spatial resolution. For example, the pixel size of the detector, projected onto the sample." .
 <https://w3id.org/PaN/ESRFET#sample_spatial_resolution_achieved_on_detection> <http://www.w3.org/2000/01/rdf-schema#comment> "achieved_on could be an object property of the  \"sample_spatial_resolution\" in this case:\n\n\"sample_spatial_resolution\"\n     achieved_on\n\"detection\"\n\nand remove this class" .
 <https://w3id.org/PaN/ESRFET#sample_spatial_resolution_achieved_on_detection> <http://www.w3.org/2000/01/rdf-schema#label> "sample spatial resolution achieved on detection" .
 # 
 # https://w3id.org/PaN/ESRFET#sample_spatial_resolution_achieved_on_input
 <https://w3id.org/PaN/ESRFET#sample_spatial_resolution_achieved_on_input> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#sample_spatial_resolution_achieved_on_input> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_spatial_resolution> .
-<https://w3id.org/PaN/ESRFET#sample_spatial_resolution_achieved_on_input> <http://www.w3.org/2000/01/rdf-schema#comment> "Sample properties are measured with a resolution in space determined by the sample input." .
+<https://w3id.org/PaN/ESRFET#sample_spatial_resolution_achieved_on_input> <http://www.w3.org/2000/01/rdf-schema#comment> "The sample input determines the spatial resolution. For example, the size of a focused beam." .
 <https://w3id.org/PaN/ESRFET#sample_spatial_resolution_achieved_on_input> <http://www.w3.org/2000/01/rdf-schema#label> "sample spatial resolution achieved on input" .
 # 
 # https://w3id.org/PaN/ESRFET#sample_temperature
 <https://w3id.org/PaN/ESRFET#sample_temperature> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#sample_temperature> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_input_property> .
+<https://w3id.org/PaN/ESRFET#sample_temperature> <http://www.w3.org/2000/01/rdf-schema#comment> "The temperature of the sample during the measurement. For example, cryogenic temperature to preserve a biological sample, or high temperature in a furnace." .
 <https://w3id.org/PaN/ESRFET#sample_temperature> <http://www.w3.org/2000/01/rdf-schema#label> "sample temperature" .
 # 
 # https://w3id.org/PaN/ESRFET#sample_type
 <https://w3id.org/PaN/ESRFET#sample_type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#sample_type> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#technique_property> .
-<https://w3id.org/PaN/ESRFET#sample_type> <http://www.w3.org/2000/01/rdf-schema#comment> "Charateristics of the sample being investigated." .
+<https://w3id.org/PaN/ESRFET#sample_type> <http://www.w3.org/2000/01/rdf-schema#comment> "The type of sample that the technique measures. For example, a powder or a single crystal." .
 <https://w3id.org/PaN/ESRFET#sample_type> <http://www.w3.org/2000/01/rdf-schema#label> "sample type" .
 # 
 # https://w3id.org/PaN/ESRFET#scanning_imaging
 <https://w3id.org/PaN/ESRFET#scanning_imaging> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#scanning_imaging> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#imaging> .
-<https://w3id.org/PaN/ESRFET#scanning_imaging> <http://www.w3.org/2000/01/rdf-schema#comment> "Image of the sample build up by many measurements (motion of beam, sample or detector)" .
-<https://w3id.org/PaN/ESRFET#scanning_imaging> <http://www.w3.org/2000/01/rdf-schema#comment> "Measure sample characteristics in a 2D plane in space by why of moving the sample." .
+<https://w3id.org/PaN/ESRFET#scanning_imaging> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique builds an image of the sample from many measurements at different positions, by moving the beam or the sample." .
 <https://w3id.org/PaN/ESRFET#scanning_imaging> <http://www.w3.org/2000/01/rdf-schema#label> "scanning imaging" .
 # 
 # https://w3id.org/PaN/ESRFET#serial_screening
 <https://w3id.org/PaN/ESRFET#serial_screening> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#serial_screening> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#space_time> .
-<https://w3id.org/PaN/ESRFET#serial_screening> <http://www.w3.org/2000/01/rdf-schema#comment> "A method of data collection where many samples of the same kind are streaming through the sample input (e.g. X-ray beam), one at a time. Measuring only one does not provide enough data that can be analyzed, you need many." .
+<https://w3id.org/PaN/ESRFET#serial_screening> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique measures many similar objects and combines the data. For example, many crystals or many molecules. One object does not give enough data for the analysis." .
 <https://w3id.org/PaN/ESRFET#serial_screening> <http://www.w3.org/2000/01/rdf-schema#label> "serial screening" .
 # 
 # https://w3id.org/PaN/ESRFET#shock_compression
 <https://w3id.org/PaN/ESRFET#shock_compression> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#shock_compression> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_compression> .
-<https://w3id.org/PaN/ESRFET#shock_compression> <http://www.w3.org/2000/01/rdf-schema#comment> "High strain rates (~10^6 to 10^9 s⁻¹)." .
+<https://w3id.org/PaN/ESRFET#shock_compression> <http://www.w3.org/2000/01/rdf-schema#comment> "Compression of the sample by a shock wave: a sudden jump of pressure, density and temperature." .
 <https://w3id.org/PaN/ESRFET#shock_compression> <http://www.w3.org/2000/01/rdf-schema#label> "shock compression" .
+# 
+# https://w3id.org/PaN/ESRFET#simultaneous_reference
+<https://w3id.org/PaN/ESRFET#simultaneous_reference> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/PaN/ESRFET#simultaneous_reference> <http://www.w3.org/2002/07/owl#equivalentClass> <https://w3id.org/PaN/ESRFET#simultanious_reference> .
+<https://w3id.org/PaN/ESRFET#simultaneous_reference> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#space_time> .
+<https://w3id.org/PaN/ESRFET#simultaneous_reference> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique measures a reference at the same time as the sample. For example, a reference compound or the profile of the primary beam." .
+<https://w3id.org/PaN/ESRFET#simultaneous_reference> <http://www.w3.org/2000/01/rdf-schema#label> "simultaneous reference" .
 # 
 # https://w3id.org/PaN/ESRFET#simultanious_reference
 <https://w3id.org/PaN/ESRFET#simultanious_reference> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#simultanious_reference> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#space_time> .
-<https://w3id.org/PaN/ESRFET#simultanious_reference> <http://www.w3.org/2000/01/rdf-schema#comment> "Detect a reference compound or primary beam profile at the same time as measuring the actual sample." .
-<https://w3id.org/PaN/ESRFET#simultanious_reference> <http://www.w3.org/2000/01/rdf-schema#label> "simultaneous reference" .
+<https://w3id.org/PaN/ESRFET#simultanious_reference> <http://purl.org/dc/terms/isReplacedBy> <https://w3id.org/PaN/ESRFET#simultaneous_reference> .
+<https://w3id.org/PaN/ESRFET#simultanious_reference> <http://www.w3.org/2000/01/rdf-schema#comment> "Deprecated because of a spelling mistake in the IRI." .
+<https://w3id.org/PaN/ESRFET#simultanious_reference> <http://www.w3.org/2002/07/owl#deprecated> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 # 
 # https://w3id.org/PaN/ESRFET#single_crystal_sample
 <https://w3id.org/PaN/ESRFET#single_crystal_sample> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#single_crystal_sample> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_type> .
-<https://w3id.org/PaN/ESRFET#single_crystal_sample> <http://www.w3.org/2000/01/rdf-schema#comment> "A solid material in which the component atoms are arranged in a definite pattern and whose surface regularity reflects its internal symmetry." .
+<https://w3id.org/PaN/ESRFET#single_crystal_sample> <http://www.w3.org/2000/01/rdf-schema#comment> "A solid in which the crystal lattice is continuous through the whole sample, without grain boundaries." .
 <https://w3id.org/PaN/ESRFET#single_crystal_sample> <http://www.w3.org/2000/01/rdf-schema#label> "single-crystal sample" .
 # 
 # https://w3id.org/PaN/ESRFET#small_length_scales
 <https://w3id.org/PaN/ESRFET#small_length_scales> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#small_length_scales> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#detection_resolution> .
-<https://w3id.org/PaN/ESRFET#small_length_scales> <http://www.w3.org/2000/01/rdf-schema#comment> "Length Scale d (Å) = 1 – 10\n\nQ-Range (Å−1) = 0.1 – 2.5\n\nSmall structural features: Atomic distances, crystal lattice spacings, molecular packing" .
+<https://w3id.org/PaN/ESRFET#small_length_scales> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique resolves structures with a size d of 1 Å to 10 Å (Q = 2π/d of approximately 0.63 Å⁻¹ to 6.3 Å⁻¹): below the size range of ISO 17867 (small-angle X-ray scattering). For example, atomic distances, crystal lattice spacings and molecular packing." .
 <https://w3id.org/PaN/ESRFET#small_length_scales> <http://www.w3.org/2000/01/rdf-schema#label> "small length scales" .
 # 
 # https://w3id.org/PaN/ESRFET#soft_x-ray
 <https://w3id.org/PaN/ESRFET#soft_x-ray> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/PaN/ESRFET#soft_x-ray> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#named_photon_energy_ranges> .
+<https://w3id.org/PaN/ESRFET#soft_x-ray> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#x-ray> .
+<https://w3id.org/PaN/ESRFET#soft_x-ray> <http://www.w3.org/2000/01/rdf-schema#comment> "Soft X-ray photons, with wavelengths of 0.1 nm to 10 nm (ISO 21348): energies of approximately 124 eV to 12.4 keV." .
 <https://w3id.org/PaN/ESRFET#soft_x-ray> <http://www.w3.org/2000/01/rdf-schema#label> "soft X-ray" .
 # 
 # https://w3id.org/PaN/ESRFET#space_time
 <https://w3id.org/PaN/ESRFET#space_time> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#space_time> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#technique_property> .
-<https://w3id.org/PaN/ESRFET#space_time> <http://www.w3.org/2000/01/rdf-schema#comment> "Things that happen during the experiment as a function of space and time" .
+<https://w3id.org/PaN/ESRFET#space_time> <http://www.w3.org/2000/01/rdf-schema#comment> "How the technique varies, scans or resolves the measurement in space or in time." .
 <https://w3id.org/PaN/ESRFET#space_time> <http://www.w3.org/2000/01/rdf-schema#label> "space-time" .
 # 
 # https://w3id.org/PaN/ESRFET#speckle_pattern
 <https://w3id.org/PaN/ESRFET#speckle_pattern> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#speckle_pattern> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#primary_beam_modification> .
-<https://w3id.org/PaN/ESRFET#speckle_pattern> <http://www.w3.org/2000/01/rdf-schema#comment> "X-ray beam goes through a structured material (e.g. sandpaper)." .
+<https://w3id.org/PaN/ESRFET#speckle_pattern> <http://www.w3.org/2000/01/rdf-schema#comment> "The primary beam goes through a diffuser with a random structure, which makes a speckle pattern. For example, sandpaper." .
 <https://w3id.org/PaN/ESRFET#speckle_pattern> <http://www.w3.org/2000/01/rdf-schema#label> "speckle pattern" .
 # 
 # https://w3id.org/PaN/ESRFET#strip_detector
 <https://w3id.org/PaN/ESRFET#strip_detector> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#strip_detector> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#detector_type> .
-<https://w3id.org/PaN/ESRFET#strip_detector> <http://www.w3.org/2000/01/rdf-schema#comment> "Detector that distinguishes the position of the waves (photons or particles) in a 1D strip (line with a certain thickness) in space by using an array of pixels which measure the waves independently." .
+<https://w3id.org/PaN/ESRFET#strip_detector> <http://www.w3.org/2000/01/rdf-schema#comment> "Detector that distinguishes the position of the waves (photons or particles) along a 1D strip (a line with a certain width) in space. For example, a row of pixels or strips that measure the waves independently." .
 <https://w3id.org/PaN/ESRFET#strip_detector> <http://www.w3.org/2000/01/rdf-schema#label> "strip detector" .
 # 
 # https://w3id.org/PaN/ESRFET#technique_property
@@ -4263,20 +4304,19 @@ _:genid860 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/PaN/ESRFET#tomography
 <https://w3id.org/PaN/ESRFET#tomography> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#tomography> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#space_time> .
-<https://w3id.org/PaN/ESRFET#tomography> <http://www.w3.org/2000/01/rdf-schema#comment> "Many images of the sample under different orientations from which a 3D volume can be reconstructed" .
-<https://w3id.org/PaN/ESRFET#tomography> <http://www.w3.org/2000/01/rdf-schema#comment> "Measure sample characteristics is 3D by measuring characteristics in 2D or 1D projection under many orientations." .
+<https://w3id.org/PaN/ESRFET#tomography> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique records projections of the sample at many orientations and reconstructs a 3D volume from them." .
 <https://w3id.org/PaN/ESRFET#tomography> <http://www.w3.org/2000/01/rdf-schema#label> "tomography" .
 # 
 # https://w3id.org/PaN/ESRFET#total_electrons
 <https://w3id.org/PaN/ESRFET#total_electrons> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#total_electrons> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected> .
-<https://w3id.org/PaN/ESRFET#total_electrons> <http://www.w3.org/2000/01/rdf-schema#comment> "Detecting all electrons emitted after atomic core excitation together (photo-electrons, Auger electrons and secondary electrons)" .
+<https://w3id.org/PaN/ESRFET#total_electrons> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique detects all electrons that the sample emits after core excitation together: photoelectrons, Auger electrons and secondary electrons." .
 <https://w3id.org/PaN/ESRFET#total_electrons> <http://www.w3.org/2000/01/rdf-schema#label> "total electrons" .
 # 
 # https://w3id.org/PaN/ESRFET#transmission
 <https://w3id.org/PaN/ESRFET#transmission> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#transmission> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected> .
-<https://w3id.org/PaN/ESRFET#transmission> <http://www.w3.org/2000/01/rdf-schema#comment> "Detect incident photon or particles after passing through the sample without interaction" .
+<https://w3id.org/PaN/ESRFET#transmission> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique detects incident photons or particles that go through the sample without interaction." .
 <https://w3id.org/PaN/ESRFET#transmission> <http://www.w3.org/2000/01/rdf-schema#label> "transmission" .
 # 
 # https://w3id.org/PaN/ESRFET#ultra_cryogenic_temperature
@@ -4296,25 +4336,27 @@ _:genid860 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/PaN/ESRFET#ultra_high_vacuum
 <https://w3id.org/PaN/ESRFET#ultra_high_vacuum> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#ultra_high_vacuum> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#sample_pressure> .
-<https://w3id.org/PaN/ESRFET#ultra_high_vacuum> <http://www.w3.org/2000/01/rdf-schema#comment> "1 × 10⁻¹⁰ – 1 × 10⁻⁷ Pa" .
-<https://w3id.org/PaN/ESRFET#ultra_high_vacuum> <http://www.w3.org/2000/01/rdf-schema#comment> "Particle accelerators, electron microscopy" .
+<https://w3id.org/PaN/ESRFET#ultra_high_vacuum> <http://www.w3.org/2000/01/rdf-schema#comment> "1 × 10⁻⁹ – 1 × 10⁻⁶ Pa (ISO 3529-1)" .
+<https://w3id.org/PaN/ESRFET#ultra_high_vacuum> <http://www.w3.org/2000/01/rdf-schema#comment> "Particle accelerators, electron microscopes" .
 <https://w3id.org/PaN/ESRFET#ultra_high_vacuum> <http://www.w3.org/2000/01/rdf-schema#label> "ultra-high vacuum" .
 <https://w3id.org/PaN/ESRFET#ultra_high_vacuum> <http://www.w3.org/2004/02/skos/core#altLabel> "UHV" .
 # 
 # https://w3id.org/PaN/ESRFET#ultra_large_length_scales
 <https://w3id.org/PaN/ESRFET#ultra_large_length_scales> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#ultra_large_length_scales> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#detection_resolution> .
-<https://w3id.org/PaN/ESRFET#ultra_large_length_scales> <http://www.w3.org/2000/01/rdf-schema#comment> "Length Scale d (Å) = 1000 - 10000\n\nQ-Range (Å−1) = 0.0001 - 0.01\n\nUltra Large structural features: large aggregates, clusters, and larger pores" .
+<https://w3id.org/PaN/ESRFET#ultra_large_length_scales> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique resolves structures with a size d of 1000 Å to 10000 Å (Q = 2π/d of approximately 0.00063 Å⁻¹ to 0.0063 Å⁻¹): above the size range of ISO 17867 (small-angle X-ray scattering). For example, large aggregates, clusters and large pores." .
 <https://w3id.org/PaN/ESRFET#ultra_large_length_scales> <http://www.w3.org/2000/01/rdf-schema#label> "ultra-large length scales" .
 # 
 # https://w3id.org/PaN/ESRFET#unmodified_beam
 <https://w3id.org/PaN/ESRFET#unmodified_beam> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#unmodified_beam> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#primary_beam_modification> .
+<https://w3id.org/PaN/ESRFET#unmodified_beam> <http://www.w3.org/2000/01/rdf-schema#comment> "No element, such as a grating or a diffuser, structures the wavefront of the primary beam. Focusing optics and monochromators are allowed. With an unmodified beam, phase contrast comes only from free-space propagation between the sample and the detector." .
 <https://w3id.org/PaN/ESRFET#unmodified_beam> <http://www.w3.org/2000/01/rdf-schema#label> "unmodified beam" .
 # 
 # https://w3id.org/PaN/ESRFET#vertical_linear_polarization
 <https://w3id.org/PaN/ESRFET#vertical_linear_polarization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#vertical_linear_polarization> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#polarization> .
+<https://w3id.org/PaN/ESRFET#vertical_linear_polarization> <http://www.w3.org/2000/01/rdf-schema#comment> "The technique detects linearly polarized photons, with the electric field in the vertical direction of the laboratory." .
 <https://w3id.org/PaN/ESRFET#vertical_linear_polarization> <http://www.w3.org/2000/01/rdf-schema#label> "vertical linear polarization" .
 # 
 # https://w3id.org/PaN/ESRFET#very_high_pressure
@@ -4335,23 +4377,25 @@ _:genid860 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/PaN/ESRFET#visual_spectrum
 <https://w3id.org/PaN/ESRFET#visual_spectrum> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#visual_spectrum> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#named_photon_energy_ranges> .
-<https://w3id.org/PaN/ESRFET#visual_spectrum> <http://www.w3.org/2000/01/rdf-schema#label> "visual spectrum" .
+<https://w3id.org/PaN/ESRFET#visual_spectrum> <http://www.w3.org/2000/01/rdf-schema#comment> "Visible photons, with wavelengths of 380 nm to 760 nm (ISO 21348): energies of approximately 1.63 eV to 3.26 eV." .
+<https://w3id.org/PaN/ESRFET#visual_spectrum> <http://www.w3.org/2000/01/rdf-schema#label> "visible" .
 # 
 # https://w3id.org/PaN/ESRFET#wavelength_dispersive_detector
 <https://w3id.org/PaN/ESRFET#wavelength_dispersive_detector> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#wavelength_dispersive_detector> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#detector_type> .
-<https://w3id.org/PaN/ESRFET#wavelength_dispersive_detector> <http://www.w3.org/2000/01/rdf-schema#comment> "Detector that distinguishes the energy of the waves (photons or particles) it measures with a crystal monochromator which separates the energies in space." .
+<https://w3id.org/PaN/ESRFET#wavelength_dispersive_detector> <http://www.w3.org/2000/01/rdf-schema#comment> "Detector that separates the detected photons or particles by wavelength before they reach the sensor. For example, with a diffracting crystal or a grating." .
 <https://w3id.org/PaN/ESRFET#wavelength_dispersive_detector> <http://www.w3.org/2000/01/rdf-schema#label> "wavelength-dispersive detector" .
 # 
 # https://w3id.org/PaN/ESRFET#white_beam
 <https://w3id.org/PaN/ESRFET#white_beam> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#white_beam> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#photon_energy_bandwidth> .
-<https://w3id.org/PaN/ESRFET#white_beam> <http://www.w3.org/2000/01/rdf-schema#comment> "Photon energy bandwidth is greater than ???" .
+<https://w3id.org/PaN/ESRFET#white_beam> <http://www.w3.org/2000/01/rdf-schema#comment> "Relative photon energy bandwidth (ΔE/E) greater than approximately 1e-1. For example, the beam of a bending magnet or a wiggler with only filters or mirrors. Energy-dispersive measurements at a fixed scattering angle can use a white beam." .
 <https://w3id.org/PaN/ESRFET#white_beam> <http://www.w3.org/2000/01/rdf-schema#label> "white beam" .
 # 
 # https://w3id.org/PaN/ESRFET#x-ray
 <https://w3id.org/PaN/ESRFET#x-ray> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/PaN/ESRFET#x-ray> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/PaN/ESRFET#named_photon_energy_ranges> .
+<https://w3id.org/PaN/ESRFET#x-ray> <http://www.w3.org/2000/01/rdf-schema#comment> "X-ray photons, with wavelengths of 0.001 nm to 10 nm (ISO 21348): energies of approximately 124 eV to 1.24 MeV." .
 <https://w3id.org/PaN/ESRFET#x-ray> <http://www.w3.org/2000/01/rdf-schema#label> "X-ray" .
 # 
 # https://w3id.org/PaN/ESRFET#3DXRD

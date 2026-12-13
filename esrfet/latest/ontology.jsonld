@@ -106,7 +106,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#fluorescence"
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
   } ]
 }, {
   "@id" : "_:genid114",
@@ -241,7 +241,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#fluorescence"
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
   } ]
 }, {
   "@id" : "_:genid138",
@@ -593,7 +593,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#fluorescence"
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
   } ]
 }, {
   "@id" : "_:genid200",
@@ -1073,7 +1073,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#fluorescence"
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
   } ]
 }, {
   "@id" : "_:genid282",
@@ -1659,7 +1659,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#fluorescence"
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
   } ]
 }, {
   "@id" : "_:genid384",
@@ -1794,7 +1794,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#fluorescence"
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
   } ]
 }, {
   "@id" : "_:genid408",
@@ -1939,7 +1939,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#fluorescence"
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
   } ]
 }, {
   "@id" : "_:genid432",
@@ -2207,7 +2207,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#fluorescence"
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
   } ]
 }, {
   "@id" : "_:genid478",
@@ -2286,7 +2286,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#fluorescence"
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
   } ]
 }, {
   "@id" : "_:genid492",
@@ -2390,7 +2390,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#fluorescence"
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
   } ]
 }, {
   "@id" : "_:genid51",
@@ -2557,7 +2557,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#fluorescence"
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
   } ]
 }, {
   "@id" : "_:genid538",
@@ -2792,7 +2792,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#fluorescence"
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
   } ]
 }, {
   "@id" : "_:genid58",
@@ -2952,7 +2952,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#fluorescence"
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
   } ]
 }, {
   "@id" : "_:genid606",
@@ -3156,7 +3156,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#fluorescence"
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
   } ]
 }, {
   "@id" : "_:genid642",
@@ -3517,7 +3517,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#fluorescence"
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
   } ]
 }, {
   "@id" : "_:genid704",
@@ -3580,7 +3580,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#fluorescence"
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
   } ]
 }, {
   "@id" : "_:genid716",
@@ -3701,7 +3701,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#simultanious_reference"
+    "@id" : "https://w3id.org/PaN/ESRFET#simultaneous_reference"
   } ]
 }, {
   "@id" : "_:genid736",
@@ -4144,7 +4144,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#fluorescence"
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
   } ]
 }, {
   "@id" : "_:genid814",
@@ -4856,7 +4856,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#DAC",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Diamond Anvil Cell to apply pressure on the sample"
+    "@value" : "A diamond anvil cell that applies pressure to the sample."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "diamond anvil cell"
@@ -5003,7 +5003,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#EDS",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "EDS measures X-ray photons coming from a sample during electron irradition  with an energy dispersive detector and derives elemental composition from the energy of the fluorescence photons"
+    "@value" : "EDS measures X-ray photons coming from a sample during electron irradiation with an energy dispersive detector and derives elemental composition from the energy of the characteristic X-ray photons"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "EDS"
@@ -6185,6 +6185,9 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#UV",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Ultraviolet photons, with wavelengths of 10 nm to 400 nm (ISO 21348): energies of approximately 3.10 eV to 124 eV."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "ultraviolet"
   } ],
@@ -6788,14 +6791,14 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#absorption",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The technique detects a result of the absorption of the sample input (photons or particles) by the sample. For example, a decrease of the transmitted intensity, photons or electrons that the sample emits after the absorption, or a temperature increase of the sample."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "absorption"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected"
-  } ],
-  "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#atomic_core_excitation"
   } ]
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#ambient_temperature",
@@ -6815,7 +6818,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#analyzer_crystal",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Detect photons with an analyzer crystal set at the Bragg diffraction condition which reduces the angular and energy spread of the photons before they reach the detector."
+    "@value" : "The technique detects photons or particles after an analyzer crystal. The crystal diffracts to the detector only the photons or particles in a narrow range of energy and direction (Bragg condition)."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "analyzer crystal"
@@ -6827,7 +6830,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#area_detector",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Detector that distinguishes the position of the waves (photons or particles) in a 2D plane in space by using an array of pixels which measure the waves independently."
+    "@value" : "Detector that distinguishes the position of the waves (photons or particles) in a 2D plane in space. For example, an array of pixels that measure the waves independently."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "area detector"
@@ -6839,7 +6842,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#atmospheric_pressure",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "~1 × 10⁵ Pa (101 325 Pa)"
+    "@value" : "~1 × 10⁵ Pa. The standard atmosphere is 101 325 Pa (IUPAC Gold Book S05906)."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "atmospheric pressure"
@@ -6851,7 +6854,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#atomic_core_excitation",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Detecting any of the results after atomic core excitation (fluorescence, photo-electrons or auger-electrons)"
+    "@value" : "The technique detects a result of the excitation or ionization of core electrons of atoms in the sample. For example, characteristic X-rays, photoelectrons, Auger electrons, secondary electrons, or a change of the transmitted intensity at an absorption edge."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "atomic core excitation"
@@ -6863,7 +6866,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#auger_electrons",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Detecting one result after atomic core excitation (auger electrons)"
+    "@value" : "The technique detects the Auger electrons that atoms emit by non-radiative decay of a core hole."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "Auger electrons"
@@ -6887,7 +6890,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The interaction between the sample and sample input(s) leads to a cascade of events, the result of which is being detected."
+    "@value" : "The interaction between the sample and the sample input causes a cascade of events. The technique detects a result of this cascade. For example, transmitted or scattered photons or particles, or the photons or electrons that the sample emits."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "cascade of events being detected"
@@ -6896,10 +6899,25 @@
     "@id" : "https://w3id.org/PaN/ESRFET#technique_property"
   } ]
 }, {
+  "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The technique detects the characteristic X-rays that atoms emit by radiative decay of a core hole (IUPAC Gold Book C00985). The sample input that creates the core hole can be photons (X-ray fluorescence), electrons or other charged particles. The emission includes the transitions from valence levels to the core hole. Non-radiative decay, the Auger effect, competes with it."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "characteristic X-ray emission"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected"
+  } ],
+  "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#fluorescence"
+  } ]
+}, {
   "@id" : "https://w3id.org/PaN/ESRFET#charged_particles",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "For example protons or helium ions"
+    "@value" : "A beam of charged particles that irradiates the sample. For example, protons or helium ions."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "charged particles"
@@ -6923,7 +6941,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#cryogenic_temperature",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "1 - 77 K"
+    "@value" : "1 – 77 K: the temperatures of liquid helium and liquid nitrogen (IUPAC Gold Book C01424, cryogenic)"
   }, {
     "@value" : "Liquid He (4.2 K), superconductivity, quantum devices"
   } ],
@@ -6937,7 +6955,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#detected_cascade_of_events_property",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The interaction between the sample and sample input(s) leads to a cascade of events, the result has properties which are being detected."
+    "@value" : "The interaction between the sample and the sample input causes a cascade of events. The technique measures a property of the detected photons or particles. For example, their number or their energy."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "detected cascade of events property"
@@ -6949,7 +6967,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#detected_electron_property",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The interaction between the sample and sample input(s) leads to a cascade of events, the result being electrons which properties are being measured."
+    "@value" : "The interaction between the sample and the sample input causes a cascade of events. The technique measures a property of the detected electrons."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "detected electron property"
@@ -6961,7 +6979,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#detected_photon_energy_window",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Range of detected photon energies that is counted."
+    "@value" : "The range of photon energies in which the technique counts the detected photons."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "detected photon energy window"
@@ -6973,7 +6991,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#detected_photon_property",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The interaction between the sample and sample input(s) leads to a cascade of events, the result being photons which properties are being measured."
+    "@value" : "The interaction between the sample and the sample input causes a cascade of events. The technique measures a property of the detected photons."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "detected photon property"
@@ -6985,7 +7003,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Detect as a function of the incident photon or particle energy"
+    "@value" : "The technique measures as a function of the incident photon or particle energy."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "detection as a function of incident energy"
@@ -6996,6 +7014,9 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_incident_energies",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The technique measures at a small number of selected incident photon or particle energies instead of a continuous energy scan. For example, just below and just above an absorption edge, where the difference between the two measurements gives the distribution of one element."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "detection as a function of limited number of incident energies"
   } ],
@@ -7005,6 +7026,9 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_sample_to_detector_distance",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The technique measures at a small number of sample-to-detector distances. For example, in-line holograms recorded at a few propagation distances, from which the phase of the transmitted wave is retrieved."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "detection as a function of limited number of sample-to-detector distance"
   } ],
@@ -7014,6 +7038,9 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#detection_as_a_function_of_sample_to_detector_distance",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The technique measures as a function of the distance between the sample and the detector."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "detection as a function of sample-to-detector distance"
   } ],
@@ -7024,7 +7051,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#detection_as_a_function_of_time",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Used to describe techniques that involve time-resolved measurements"
+    "@value" : "The technique measures as a function of time."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "detection as a function of time"
@@ -7036,7 +7063,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#detection_resolution",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The interaction between the sample and sample input(s) leads to a cascade of events, the resolution of the certain result properties are measured."
+    "@value" : "The resolution with which the technique measures a property of the detected photons or particles. Or the size of the structures in the sample that the technique resolves."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "detection resolution"
@@ -7048,7 +7075,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#detector_type",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The interaction between the sample and sample input(s) leads to a cascade of events, the result has properties which are being detected with a detector that has certain characteristics."
+    "@value" : "The type of detector that the technique uses to detect the result of the interaction between the sample and the sample input."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "detector type"
@@ -7060,7 +7087,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#diffraction",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Detecting interference of elastically scattering photons or particles"
+    "@value" : "The technique detects photons or particles that the sample scatters coherently and elastically. The scattered waves interfere and give a diffraction pattern."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "diffraction"
@@ -7071,6 +7098,9 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The technique detects photons or particles that the sample scatters elastically. These photons or particles keep their energy. For example, the photons, neutrons or electrons that a crystal lattice diffracts, or that nanoparticles scatter at small angles."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "diffraction of elastic scattering"
   } ],
@@ -7081,7 +7111,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#diffusion",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Also referred to as \"dark-field\"."
+    "@value" : "The technique detects photons or particles that the sample scatters at small angles, from structures that are smaller than the spatial resolution. This scattering spreads the beam. For example, the technique detects a decrease of the visibility of a grating pattern or of a speckle pattern. Another name for this signal is the dark-field signal."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "diffusion"
@@ -7093,7 +7123,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#disperse_incident_energy_in_space",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Disperse incident wave photons in space with a polychromator (e.g. elliptically curved crystal in Bragg or Laue geometry)."
+    "@value" : "The incident photons arrive at the sample with an energy that depends on their direction. For example, a polychromator: an elliptically curved crystal in Bragg or Laue geometry that focuses a band of energies on the sample."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "disperse incident energy in space"
@@ -7105,7 +7135,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#electron_count",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The total number of electrons emitted from a sample or detected by a sensor during a measurement interval."
+    "@value" : "The technique counts the detected electrons. The signal is the number of electrons, or a quantity proportional to it. For example, the drain current of the sample."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "electron count"
@@ -7116,6 +7146,9 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#electrons",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Electrons as sample input: an electron beam irradiates the sample. For example, a focused or parallel electron beam from an electron gun."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "electrons"
   } ],
@@ -7126,7 +7159,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#energy_dispersive_detector",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Detector that distinguishes the energy of the waves (photons or particles) it measures with a semiconductor material which seperates energies based on the electrical current they generate in the semiconductor material."
+    "@value" : "Detector that measures the energy of each detected photon or particle. For example, a semiconductor detector, in which the charge that a photon generates is proportional to its energy, or a transition-edge sensor."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "energy-dispersive detector"
@@ -7152,7 +7185,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#extended",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Incident energy is scanned over a range > 200 eV"
+    "@value" : "The technique scans the incident energy over a range of more than 200 eV."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "extended"
@@ -7164,7 +7197,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#extreme_high_vacuum",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "< 1 × 10⁻¹⁰ Pa"
+    "@value" : "< 1 × 10⁻⁹ Pa (ISO 3529-1)"
   }, {
     "@value" : "Used in fundamental physics, surface science"
   } ],
@@ -7211,22 +7244,26 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#fluorescence",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Detecting one result after atomic core excitation (fluorescence)"
+  "http://purl.org/dc/terms/isReplacedBy" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
   } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@value" : "fluorescence"
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Deprecated because ESRFET 2.1.0 and earlier used this class with a meaning that does not agree with the IUPAC definition. ESRFET used it for the X-rays that an atom emits when a core hole decays radiatively, as opposed to the Auger effect. Photons, electrons or other charged particles can make the core hole. The IUPAC term for this meaning is characteristic X-ray emission (IUPAC Gold Book C00985)."
+  }, {
+    "@value" : "Luminescence which occurs essentially only during the irradiation of a substance by electromagnetic radiation (IUPAC Gold Book F02453)."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected"
+  } ],
+  "http://www.w3.org/2002/07/owl#deprecated" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
   } ]
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#full-field_imaging",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Image of the sample in a single measurement (no motion of beam, sample or detector)"
-  }, {
-    "@value" : "Measure sample characteristics in a 2D plane in space by why of detection."
+    "@value" : "The technique records an image of an area of the sample in one exposure, without moving the beam or the sample. For example, with an area detector."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "full-field imaging"
@@ -7238,7 +7275,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#full_photon_energy_window",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "All detected photons are counted, without selecting a specific emission line."
+    "@value" : "The technique counts all detected photons, without selecting an emission line."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "full photon energy window"
@@ -7250,7 +7287,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#grating",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "X-ray beam goes through an absorbing periodic structured material."
+    "@value" : "The primary beam goes through a periodic structure that modulates its amplitude or phase. For example, a line grating with a period of a few micrometres in a Talbot interferometer."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "grating"
@@ -7261,17 +7298,20 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#hard_x-ray",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Hard X-ray photons, with wavelengths of 0.001 nm to 0.1 nm (ISO 21348): energies of approximately 12.4 keV to 1.24 MeV."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "hard X-ray"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#named_photon_energy_ranges"
+    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#high_angular_resolution",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Relative angular resolution (Δ2θ/2θ) <= 5e-4. The angle is the scattering angle with respect to the primary beam."
+    "@value" : "The technique measures the scattering angle 2θ with a relative resolution (Δ2θ/2θ) of 5e-4 or better."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "high angular resolution"
@@ -7286,7 +7326,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#high_detected_photon_energy_resolution",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The energy of the detected photons is resolved to the natural linewidth of an emission line or better (typically 1 eV or less). For example with a crystal analyzer, a dispersive crystal or a transition-edge sensor. This is not the energy bandwidth of the incident beam, and it does not select which photons are counted."
+    "@value" : "The technique measures the energy of the detected photons with a resolution equal to the natural linewidth of an emission line or better (typically 1 eV or less). For example, with a crystal analyzer, a dispersive crystal or a transition-edge sensor. This is not the energy bandwidth of the incident beam, and not the energy window of the counted photons."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "high detected photon energy resolution"
@@ -7347,7 +7387,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#high_vacuum",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "1 × 10⁻⁷ – 1 × 10⁻³ Pa"
+    "@value" : "1 × 10⁻⁶ – 1 × 10⁻¹ Pa (ISO 3529-1)"
   }, {
     "@value" : "Thin film deposition, mass spectrometry"
   } ],
@@ -7363,6 +7403,9 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#horizontal_linear_polarization",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The technique detects linearly polarized photons, with the electric field in the horizontal direction of the laboratory."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "horizontal linear polarization"
   } ],
@@ -7372,6 +7415,9 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#imaging",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The technique measures sample properties as a function of the position on the sample, which gives an image of the sample. For example, full-field imaging or scanning imaging."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "imaging"
   } ],
@@ -7382,7 +7428,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#individual_specimen",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "A method of data collection where measuring one sample providse enough data that can be analyzed. You don't necessarily need many. Although might still do it for static purposes (e.g. measuring several lungs)."
+    "@value" : "One specimen gives enough data for the analysis. The technique can still measure several specimens. For example, to improve the statistics."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "individual specimen"
@@ -7393,6 +7439,9 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#infrared",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Infrared photons, with wavelengths of 760 nm to 1 mm (ISO 21348): energies of approximately 1.24 meV to 1.63 eV."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "infrared"
   } ],
@@ -7403,7 +7452,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#laminography",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Many images of the sample under different orientations from which a 3D volume can be reconstructed. The rotation axis is titled with respect to the primary beam."
+    "@value" : "The technique records projections of the sample at many orientations, as in tomography, but with a rotation axis that is not perpendicular to the primary beam. For example, for flat samples."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "laminography"
@@ -7415,7 +7464,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#large_length_scales",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Length Scale d (Å) = 10 – 1000\n\nQ-Range (Å−1) = 0.01 – 0.1\n\nLarge structural features: supramolecular structures, particle sizes, and shapes"
+    "@value" : "The technique resolves structures with a size d of 10 Å to 1000 Å (Q = 2π/d of approximately 0.0063 Å⁻¹ to 0.63 Å⁻¹): the size range of 1 nm to 100 nm of ISO 17867 (small-angle X-ray scattering). For example, supramolecular structures and the size and shape of particles."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "large length scales"
@@ -7426,6 +7475,9 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#laser",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Laser light as sample input. For example, laser pulses that excite, heat or compress the sample."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "laser"
   } ],
@@ -7435,6 +7487,9 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#left_circular_polarization",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The technique detects left circularly polarized photons. The names left and right have opposite meanings in the optics and the IEEE conventions."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "left circular polarization"
   } ],
@@ -7476,7 +7531,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#low_vacuum",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "100 – 1 × 10⁵ Pa"
+    "@value" : "1 × 10² Pa – atmospheric pressure (ISO 3529-1)"
   }, {
     "@value" : "Industrial vacuum, rough pumping"
   } ],
@@ -7493,7 +7548,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#macro_sample_spatial_resolution",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Sample properties are measured with a resolution in space greater than 100 micron."
+    "@value" : "The technique measures sample properties with a spatial resolution of more than 500 µm."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "macro sample spatial resolution"
@@ -7504,6 +7559,9 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#magnetic_field",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "A magnetic field applied to the sample during the measurement."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "magnetic field"
   } ],
@@ -7514,7 +7572,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Example: XAS measures as function of incident X-ray photon energy\n                X-ray absorption tomography measures as function of sample orientation\n                Scanning Micro X-ray fluorescence measures as function of sample translation"
+    "@value" : "Relates an experimental technique to what it varies or resolves during the measurement. For example, the incident photon energy, the sample orientation or the sample position."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
@@ -7529,7 +7587,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Example: XRF measures photon energy"
+    "@value" : "Relates an experimental technique to a property of the detected result of the interaction. For example, the energy or the number of the detected photons."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
@@ -7544,7 +7602,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Example: XRF measures fluorscence"
+    "@value" : "Relates an experimental technique to the result of the interaction that it detects. For example, characteristic X-ray emission or diffraction."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
@@ -7558,6 +7616,9 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#measures_transmission_with_detector_type",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Relates the detected transmission to the type of detector that measures it. For example, an area detector that records the transmitted beam."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#transmission"
   } ],
@@ -7570,6 +7631,9 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#measures_with_a_detector_type",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Relates an experimental technique to the type of detector that it uses. For example, an energy-dispersive detector."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
   } ],
@@ -7583,7 +7647,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#medium_vacuum",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "1 × 10⁻³ – 100 Pa"
+    "@value" : "1 × 10⁻¹ – 1 × 10² Pa (ISO 3529-1)"
   }, {
     "@value" : "Vacuum furnaces, low-pressure plasma"
   } ],
@@ -7600,7 +7664,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#micro_sample_spatial_resolution",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Sample properties are measured with a resolution in space between 0.5 and 500 micron."
+    "@value" : "The technique measures sample properties with a spatial resolution of 0.5 µm to 500 µm."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "micro sample spatial resolution"
@@ -7626,7 +7690,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#monochromatic_beam",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Photon energy bandwidth is smaller than ???"
+    "@value" : "Relative photon energy bandwidth (ΔE/E) smaller than approximately 1e-3. For example, the beam after a Si(111) crystal monochromator (ΔE/E of approximately 1e-4)."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "monochromatic beam"
@@ -7638,7 +7702,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#multi_sample_spatial_resolution",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Detect at different resolutions."
+    "@value" : "The technique measures the same sample at several spatial resolutions. For example, an overview of the full sample and zoomed regions."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "multi sample spatial resolution"
@@ -7649,6 +7713,9 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#named_photon_energy_ranges",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Incident photons, classified by named ranges of the electromagnetic spectrum (for example infrared, ultraviolet or X-ray). The ranges follow ISO 21348. Some ranges overlap: for example, visible and ultraviolet both include 380 nm to 400 nm."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "named photon energy ranges"
   } ],
@@ -7659,7 +7726,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#nano_sample_spatial_resolution",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Sample properties are measured with a resolution in space between 0.5 and 500 nanometer."
+    "@value" : "The technique measures sample properties with a spatial resolution of 0.5 nm to 500 nm."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "nano sample spatial resolution"
@@ -7671,7 +7738,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#narrow_photon_energy_window",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Only photons in a band at or below the core-hole lifetime broadening of one emission line are counted."
+    "@value" : "The technique counts only the photons in an energy band that is not wider than the natural linewidth of one emission line."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "narrow photon energy window"
@@ -7683,7 +7750,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#near_edge",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Incident energy is scanned of a range <200 eV"
+    "@value" : "The technique scans the incident energy over a range of 200 eV or less."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "near edge"
@@ -7695,7 +7762,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#partial_photon_energy_window",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Only photons in a part of the emission spectrum are counted, for example one or more emission lines selected with a region of interest."
+    "@value" : "The technique counts only the photons in a part of the emission spectrum. For example, one or more emission lines selected with a region of interest."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "partial photon energy window"
@@ -7811,7 +7878,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#photo_electrons",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Detecting one result after atomic core excitation (photo electrons)"
+    "@value" : "The technique detects the photoelectrons that the sample emits when it absorbs photons. The electrons come from core or valence levels."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "photoelectrons"
@@ -7822,6 +7889,9 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#photon_count",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The technique counts the detected photons. The signal is the number of photons, or a quantity proportional to it at a fixed photon energy. For example, the current of an ionization chamber."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "photon count"
   } ],
@@ -7832,7 +7902,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#photon_direction_with_respect_to_primary_beam",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Not sure we need this. This was XRPD (angular dispersive) vs. ED-XRPD (energy dispersive)."
+    "@value" : "The technique measures the direction of the detected photons with respect to the primary beam (scattering angle). For example, an angle-dispersive measurement records the scattered photons as a function of this angle. An energy-dispersive measurement keeps the angle fixed and measures the photon energy instead."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "photon direction with respect to primary beam"
@@ -7844,7 +7914,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#photon_energy",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Counting photons and their energy by semiconductors"
+    "@value" : "The technique measures the energy of the detected photons."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "photon energy"
@@ -7855,6 +7925,9 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#photon_energy_bandwidth",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The energy bandwidth of the incident photon beam."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "photon energy bandwidth"
   } ],
@@ -7865,7 +7938,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#pink_beam",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Photon energy bandwidth is between ???"
+    "@value" : "Relative photon energy bandwidth (ΔE/E) of approximately 1e-3 to 1e-1, typically 1e-2. For example, one undulator harmonic without a crystal monochromator, or the beam after a multilayer monochromator."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "pink beam"
@@ -7888,6 +7961,9 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#polarization",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The technique measures the polarization of the detected photons."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "polarization"
   } ],
@@ -7898,7 +7974,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#polycrystalline_sample",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "A polycrystalline material is composed of many small single crystals (grains) with different orientations joined together."
+    "@value" : "A solid that is made of many small crystals (grains) with different orientations."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "polycrystalline sample"
@@ -7910,7 +7986,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#powder_sample",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "A powder is a collection of tiny, separate crystalline particles with random orientations."
+    "@value" : "A collection of many small separate particles, usually crystalline, with random orientations."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "powder sample"
@@ -7921,6 +7997,9 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#primary_beam_modification",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "How an element in the primary beam structures its wavefront, or that no element does. For example, a grating, a diffuser that makes a speckle pattern, or no such element (unmodified beam). Focusing optics and monochromators are not primary beam modifications."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "primary beam modification"
   } ],
@@ -7931,7 +8010,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#ramp_compression",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Lower strain rates (~10^3 to 10^6 s⁻¹)"
+    "@value" : "Compression of the sample by a smooth increase of pressure, without a shock front. Ramp compression heats the sample less than shock compression."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "ramp compression"
@@ -7943,7 +8022,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#reflection",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Detect waves (photons or particles) which are reflected of the interface between two media."
+    "@value" : "The technique detects photons or particles that an interface between two media reflects."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "reflection"
@@ -7958,7 +8037,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#refraction",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Detect waves (photons or particles) which are redirected as a result of passing from one medium to another."
+    "@value" : "The technique detects photons or particles that change direction when they go from one medium into another."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "refraction"
@@ -7970,7 +8049,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Example: Soft X-ray Absorption Spectroscopy uses soft X-ray as sample input"
+    "@value" : "Relates an experimental technique to a sample input that it requires. For example, soft X-rays or a laser."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
@@ -7984,6 +8063,9 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input_property",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Relates an experimental technique to a property of the sample input that it requires. For example, an unmodified beam or a monochromatic beam."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
   } ],
@@ -7997,7 +8079,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_type",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Example: XRPD requires powder\n                XRD does not require any sample type\n\n                Another way of looking at it:\n                diffraction (cascade of events being detected) requires 'any of' single crystal, powder, fiber\n                X-ray powder diffraction (technique) requires 'exactly' powder"
+    "@value" : "Relates an experimental technique to the type of sample that it requires. For example, a powder sample or a single-crystal sample. A technique that works with any type of sample has no such relation."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
@@ -8011,6 +8093,9 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#right_circular_polarization",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The technique detects right circularly polarized photons. The names left and right have opposite meanings in the optics and the IEEE conventions."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "right circular polarization"
   } ],
@@ -8020,6 +8105,9 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#sample_compression",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Compression of the sample during the measurement. For example, ramp or shock compression with laser-driven pressure pulses."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "sample compression"
   } ],
@@ -8042,7 +8130,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#sample_incident_angle_smaller_than_critical_angle",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The angle between the incident wave (photons or particles) and the sample surface is below the critical angle for reflection."
+    "@value" : "The angle between the incident wave (photons or particles) and the sample surface is below the critical angle for total external reflection."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "sample incident angle smaller than critical angle"
@@ -8054,7 +8142,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#sample_input",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Everything that influences the sample during an experiment."
+    "@value" : "Everything that the technique applies to the sample during the measurement. For example, a photon or electron beam, a laser or a magnetic field."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "sample input"
@@ -8066,7 +8154,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#sample_input_property",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Properties of everything that influences the sample during an experiment."
+    "@value" : "A property of the sample input, or a condition that it sets for the sample. For example, the energy bandwidth of the beam or the temperature of the sample."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "sample input property"
@@ -8077,6 +8165,9 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#sample_pressure",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The pressure on the sample or of the sample environment during the measurement. For example, high pressure in a diamond anvil cell."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "sample pressure"
   } ],
@@ -8087,7 +8178,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#sample_spatial_resolution",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Sample properties are measured with a resolution in space."
+    "@value" : "The spatial resolution on the sample with which the technique measures sample properties."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "sample spatial resolution"
@@ -8099,7 +8190,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#sample_spatial_resolution_achieved_on_detection",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Sample properties are measured with a resolution in space determined by the detection mechanism (e.g. detector resolution or beam size)."
+    "@value" : "The detection determines the spatial resolution. For example, the pixel size of the detector, projected onto the sample."
   }, {
     "@value" : "achieved_on could be an object property of the  \"sample_spatial_resolution\" in this case:\n\n\"sample_spatial_resolution\"\n     achieved_on\n\"detection\"\n\nand remove this class"
   } ],
@@ -8113,7 +8204,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#sample_spatial_resolution_achieved_on_input",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Sample properties are measured with a resolution in space determined by the sample input."
+    "@value" : "The sample input determines the spatial resolution. For example, the size of a focused beam."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "sample spatial resolution achieved on input"
@@ -8124,6 +8215,9 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#sample_temperature",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The temperature of the sample during the measurement. For example, cryogenic temperature to preserve a biological sample, or high temperature in a furnace."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "sample temperature"
   } ],
@@ -8134,7 +8228,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#sample_type",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Charateristics of the sample being investigated."
+    "@value" : "The type of sample that the technique measures. For example, a powder or a single crystal."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "sample type"
@@ -8146,9 +8240,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#scanning_imaging",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Image of the sample build up by many measurements (motion of beam, sample or detector)"
-  }, {
-    "@value" : "Measure sample characteristics in a 2D plane in space by why of moving the sample."
+    "@value" : "The technique builds an image of the sample from many measurements at different positions, by moving the beam or the sample."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "scanning imaging"
@@ -8160,7 +8252,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#serial_screening",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "A method of data collection where many samples of the same kind are streaming through the sample input (e.g. X-ray beam), one at a time. Measuring only one does not provide enough data that can be analyzed, you need many."
+    "@value" : "The technique measures many similar objects and combines the data. For example, many crystals or many molecules. One object does not give enough data for the analysis."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "serial screening"
@@ -8172,7 +8264,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#shock_compression",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "High strain rates (~10^6 to 10^9 s⁻¹)."
+    "@value" : "Compression of the sample by a shock wave: a sudden jump of pressure, density and temperature."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "shock compression"
@@ -8181,22 +8273,41 @@
     "@id" : "https://w3id.org/PaN/ESRFET#sample_compression"
   } ]
 }, {
-  "@id" : "https://w3id.org/PaN/ESRFET#simultanious_reference",
+  "@id" : "https://w3id.org/PaN/ESRFET#simultaneous_reference",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Detect a reference compound or primary beam profile at the same time as measuring the actual sample."
+    "@value" : "The technique measures a reference at the same time as the sample. For example, a reference compound or the profile of the primary beam."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "simultaneous reference"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#space_time"
+  } ],
+  "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#simultanious_reference"
+  } ]
+}, {
+  "@id" : "https://w3id.org/PaN/ESRFET#simultanious_reference",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://purl.org/dc/terms/isReplacedBy" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#simultaneous_reference"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Deprecated because of a spelling mistake in the IRI."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#space_time"
+  } ],
+  "http://www.w3.org/2002/07/owl#deprecated" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
   } ]
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#single_crystal_sample",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "A solid material in which the component atoms are arranged in a definite pattern and whose surface regularity reflects its internal symmetry."
+    "@value" : "A solid in which the crystal lattice is continuous through the whole sample, without grain boundaries."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "single-crystal sample"
@@ -8208,7 +8319,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#small_length_scales",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Length Scale d (Å) = 1 – 10\n\nQ-Range (Å−1) = 0.1 – 2.5\n\nSmall structural features: Atomic distances, crystal lattice spacings, molecular packing"
+    "@value" : "The technique resolves structures with a size d of 1 Å to 10 Å (Q = 2π/d of approximately 0.63 Å⁻¹ to 6.3 Å⁻¹): below the size range of ISO 17867 (small-angle X-ray scattering). For example, atomic distances, crystal lattice spacings and molecular packing."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "small length scales"
@@ -8219,17 +8330,20 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#soft_x-ray",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Soft X-ray photons, with wavelengths of 0.1 nm to 10 nm (ISO 21348): energies of approximately 124 eV to 12.4 keV."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "soft X-ray"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#named_photon_energy_ranges"
+    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#space_time",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Things that happen during the experiment as a function of space and time"
+    "@value" : "How the technique varies, scans or resolves the measurement in space or in time."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "space-time"
@@ -8241,7 +8355,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#speckle_pattern",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "X-ray beam goes through a structured material (e.g. sandpaper)."
+    "@value" : "The primary beam goes through a diffuser with a random structure, which makes a speckle pattern. For example, sandpaper."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "speckle pattern"
@@ -8253,7 +8367,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#strip_detector",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Detector that distinguishes the position of the waves (photons or particles) in a 1D strip (line with a certain thickness) in space by using an array of pixels which measure the waves independently."
+    "@value" : "Detector that distinguishes the position of the waves (photons or particles) along a 1D strip (a line with a certain width) in space. For example, a row of pixels or strips that measure the waves independently."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "strip detector"
@@ -8276,9 +8390,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#tomography",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Many images of the sample under different orientations from which a 3D volume can be reconstructed"
-  }, {
-    "@value" : "Measure sample characteristics is 3D by measuring characteristics in 2D or 1D projection under many orientations."
+    "@value" : "The technique records projections of the sample at many orientations and reconstructs a 3D volume from them."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "tomography"
@@ -8290,7 +8402,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#total_electrons",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Detecting all electrons emitted after atomic core excitation together (photo-electrons, Auger electrons and secondary electrons)"
+    "@value" : "The technique detects all electrons that the sample emits after core excitation together: photoelectrons, Auger electrons and secondary electrons."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "total electrons"
@@ -8302,7 +8414,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#transmission",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Detect incident photon or particles after passing through the sample without interaction"
+    "@value" : "The technique detects incident photons or particles that go through the sample without interaction."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "transmission"
@@ -8342,9 +8454,9 @@
   "@id" : "https://w3id.org/PaN/ESRFET#ultra_high_vacuum",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "1 × 10⁻¹⁰ – 1 × 10⁻⁷ Pa"
+    "@value" : "1 × 10⁻⁹ – 1 × 10⁻⁶ Pa (ISO 3529-1)"
   }, {
-    "@value" : "Particle accelerators, electron microscopy"
+    "@value" : "Particle accelerators, electron microscopes"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "ultra-high vacuum"
@@ -8359,7 +8471,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#ultra_large_length_scales",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Length Scale d (Å) = 1000 - 10000\n\nQ-Range (Å−1) = 0.0001 - 0.01\n\nUltra Large structural features: large aggregates, clusters, and larger pores"
+    "@value" : "The technique resolves structures with a size d of 1000 Å to 10000 Å (Q = 2π/d of approximately 0.00063 Å⁻¹ to 0.0063 Å⁻¹): above the size range of ISO 17867 (small-angle X-ray scattering). For example, large aggregates, clusters and large pores."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "ultra-large length scales"
@@ -8370,6 +8482,9 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#unmodified_beam",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "No element, such as a grating or a diffuser, structures the wavefront of the primary beam. Focusing optics and monochromators are allowed. With an unmodified beam, phase contrast comes only from free-space propagation between the sample and the detector."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "unmodified beam"
   } ],
@@ -8379,6 +8494,9 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#vertical_linear_polarization",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The technique detects linearly polarized photons, with the electric field in the vertical direction of the laboratory."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "vertical linear polarization"
   } ],
@@ -8419,8 +8537,11 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#visual_spectrum",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Visible photons, with wavelengths of 380 nm to 760 nm (ISO 21348): energies of approximately 1.63 eV to 3.26 eV."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@value" : "visual spectrum"
+    "@value" : "visible"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#named_photon_energy_ranges"
@@ -8429,7 +8550,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#wavelength_dispersive_detector",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Detector that distinguishes the energy of the waves (photons or particles) it measures with a crystal monochromator which separates the energies in space."
+    "@value" : "Detector that separates the detected photons or particles by wavelength before they reach the sensor. For example, with a diffracting crystal or a grating."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "wavelength-dispersive detector"
@@ -8441,7 +8562,7 @@
   "@id" : "https://w3id.org/PaN/ESRFET#white_beam",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Photon energy bandwidth is greater than ???"
+    "@value" : "Relative photon energy bandwidth (ΔE/E) greater than approximately 1e-1. For example, the beam of a bending magnet or a wiggler with only filters or mirrors. Energy-dispersive measurements at a fixed scattering angle can use a white beam."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "white beam"
@@ -8452,6 +8573,9 @@
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#x-ray",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "X-ray photons, with wavelengths of 0.001 nm to 10 nm (ISO 21348): energies of approximately 124 eV to 1.24 MeV."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "X-ray"
   } ],
