@@ -19,12 +19,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- KES, PB-XPCI, PCI, XGI and XSPCI: use `imaging` instead of the PaNET `imaging` technique.
 - HR-XRPD: add `analyzer_crystal` and use `high_angular_resolution` instead of `high_precision_in_Q_space`.
 
 ### Removed
 
 - Unused `sample_spatial_resolution` data property (conflicted with the class of the same name).
-- Unused data properties `sample_spatial_resolution_unit`, `atomic_distance_unit` and `atomic_distance_resolution_unit`.
+- Unused data properties `sample_spatial_resolution_unit`, `atomic_distance_unit`, `atomic_distance_resolution_unit`, `energy_range_value` and `energy_range_unit`.
+- Example individuals `example_photon_count` and `wrong`.
+- Import of PaNET.
 
 ### Fixed
 
