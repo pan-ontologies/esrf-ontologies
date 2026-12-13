@@ -5795,7 +5795,7 @@ The second definition is chosen for this technique.</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#absorption</IRI>
-        <Literal>The technique detects a result of the absorption of the sample input (photons or particles) by the sample. For example, the decrease of the transmitted intensity, or the photons or electrons that the sample emits after the absorption.</Literal>
+        <Literal>The technique detects a result of the absorption of the sample input (photons or particles) by the sample. For example, a decrease of the transmitted intensity, photons or electrons that the sample emits after the absorption, or a temperature increase of the sample.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
