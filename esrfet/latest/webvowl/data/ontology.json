@@ -22,15 +22,20 @@
       "creator" : [ {
         "identifier" : "creator",
         "language" : "undefined",
-        "value" : "https://w3id.org/PaN/ESRFET#person/WDeNolf",
+        "value" : "https://w3id.org/PaN/ESRFET#person/GKoumoutsos",
         "type" : "iri"
       }, {
         "identifier" : "creator",
         "language" : "undefined",
-        "value" : "https://w3id.org/PaN/ESRFET#person/GKoumoutsos",
+        "value" : "https://w3id.org/PaN/ESRFET#person/WDeNolf",
         "type" : "iri"
       } ],
       "contributor" : [ {
+        "identifier" : "contributor",
+        "language" : "undefined",
+        "value" : "https://w3id.org/PaN/ESRFET#person/LBroche",
+        "type" : "iri"
+      }, {
         "identifier" : "contributor",
         "language" : "undefined",
         "value" : "https://w3id.org/PaN/ESRFET#person/MBodin",
@@ -39,11 +44,6 @@
         "identifier" : "contributor",
         "language" : "undefined",
         "value" : "https://w3id.org/PaN/ESRFET#person/POAutran",
-        "type" : "iri"
-      }, {
-        "identifier" : "contributor",
-        "language" : "undefined",
-        "value" : "https://w3id.org/PaN/ESRFET#person/LBroche",
         "type" : "iri"
       } ],
       "created" : [ {
@@ -64,16 +64,16 @@
         "value" : "2025-09-06",
         "type" : "label"
       } ],
-      "versionInfo" : [ {
-        "identifier" : "versionInfo",
-        "language" : "undefined",
-        "value" : "v0.1.0",
-        "type" : "label"
-      } ],
       "abstract" : [ {
         "identifier" : "abstract",
         "language" : "undefined",
         "value" : "The ESRFET ontology describes beamline experimental techniques at ESRF to enhance the FAIRness of experimental metadata. It supports semantic interoperability and reasoning over relationships between techniques.",
+        "type" : "label"
+      } ],
+      "versionInfo" : [ {
+        "identifier" : "versionInfo",
+        "language" : "undefined",
+        "value" : "v0.1.0",
         "type" : "label"
       } ],
       "preferredNamespaceUri" : [ {
@@ -299,10 +299,10 @@
     "id" : "210",
     "type" : "owl:Class"
   }, {
-    "id" : "213",
+    "id" : "14",
     "type" : "owl:Class"
   }, {
-    "id" : "14",
+    "id" : "213",
     "type" : "owl:Class"
   }, {
     "id" : "178",
@@ -551,10 +551,10 @@
     "id" : "91",
     "type" : "owl:Class"
   }, {
-    "id" : "183",
+    "id" : "313",
     "type" : "owl:Class"
   }, {
-    "id" : "313",
+    "id" : "183",
     "type" : "owl:Class"
   }, {
     "id" : "377",
@@ -656,10 +656,10 @@
     "id" : "390",
     "type" : "owl:Class"
   }, {
-    "id" : "353",
+    "id" : "41",
     "type" : "owl:Class"
   }, {
-    "id" : "41",
+    "id" : "353",
     "type" : "owl:Class"
   }, {
     "id" : "357",
@@ -680,10 +680,10 @@
     "id" : "27",
     "type" : "owl:Class"
   }, {
-    "id" : "161",
+    "id" : "393",
     "type" : "owl:Class"
   }, {
-    "id" : "393",
+    "id" : "161",
     "type" : "owl:Class"
   }, {
     "id" : "15",
@@ -719,10 +719,10 @@
     "id" : "64",
     "type" : "owl:Class"
   }, {
-    "id" : "74",
+    "id" : "44",
     "type" : "owl:Class"
   }, {
-    "id" : "44",
+    "id" : "74",
     "type" : "owl:Class"
   }, {
     "id" : "268",
@@ -839,11 +839,11 @@
     "id" : "60",
     "type" : "owl:Class"
   }, {
-    "id" : "455",
-    "type" : "owl:intersectionOf"
-  }, {
     "id" : "297",
     "type" : "owl:Class"
+  }, {
+    "id" : "455",
+    "type" : "owl:intersectionOf"
   }, {
     "id" : "461",
     "type" : "owl:intersectionOf"
@@ -1094,28 +1094,6 @@
     "id" : "53",
     "superClasses" : [ "38" ]
   }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#HiP-CT",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "annotations" : {
-      "prefLabel" : [ {
-        "identifier" : "prefLabel",
-        "language" : "undefined",
-        "value" : "Hierarchical Phase-Contrast Tomography",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "HiP-CT",
-      "undefined" : "HiP-CT"
-    },
-    "intersection" : [ "4" ],
-    "comment" : {
-      "undefined" : "Hierarchical Phase-Contrast Tomography (HiP-CT) measures X-ray phase-contrast projections at multiple spatial resolutions to reconstruct 3D images spanning from macroscopic to microscopic scales, enabling multiscale analysis of complex internal structures."
-    },
-    "attributes" : [ "intersection" ],
-    "id" : "56"
-  }, {
     "iri" : "https://w3id.org/PaN/ESRFET#XSPCT",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
@@ -1134,6 +1112,28 @@
     "intersection" : [ "4" ],
     "comment" : {
       "undefined" : "X-ray Speckle Phase-Contrast Tomography (XSPCT) measures phase shifts by tracking speckle pattern distortions as the sample rotates, enabling 3D imaging of weakly absorbing materials and providing both phase and dark-field contrast, which is a measure for sample (in)homogeneity within one detector pixel."
+    },
+    "attributes" : [ "intersection" ],
+    "id" : "56"
+  }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#HiP-CT",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "annotations" : {
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "undefined",
+        "value" : "Hierarchical Phase-Contrast Tomography",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "HiP-CT",
+      "undefined" : "HiP-CT"
+    },
+    "intersection" : [ "4" ],
+    "comment" : {
+      "undefined" : "Hierarchical Phase-Contrast Tomography (HiP-CT) measures X-ray phase-contrast projections at multiple spatial resolutions to reconstruct 3D images spanning from macroscopic to microscopic scales, enabling multiscale analysis of complex internal structures."
     },
     "attributes" : [ "intersection" ],
     "id" : "57"
@@ -1625,17 +1625,17 @@
       "altLabel" : [ {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "SXRD",
-        "type" : "label"
-      }, {
-        "identifier" : "altLabel",
-        "language" : "undefined",
         "value" : "SC-XRD",
         "type" : "label"
       }, {
         "identifier" : "altLabel",
         "language" : "undefined",
         "value" : "SCD",
+        "type" : "label"
+      }, {
+        "identifier" : "altLabel",
+        "language" : "undefined",
+        "value" : "SXRD",
         "type" : "label"
       } ]
     },
@@ -1778,7 +1778,7 @@
       "undefined" : "extreme pressure"
     },
     "comment" : {
-      "undefined" : "> 1 × 10¹¹ Pa"
+      "undefined" : "Planetary interiors, shock compression studies"
     },
     "id" : "131",
     "superClasses" : [ "79" ]
@@ -1826,7 +1826,7 @@
       "undefined" : "sample spatial resolution achieved on detection"
     },
     "comment" : {
-      "undefined" : "The detection determines the spatial resolution. For example, the pixel size of the detector, projected onto the sample."
+      "undefined" : "achieved_on could be an object property of the  \"sample_spatial_resolution\" in this case:\n\n\"sample_spatial_resolution\"\n     achieved_on\n\"detection\"\n\nand remove this class"
     },
     "id" : "133",
     "superClasses" : [ "127" ]
@@ -2014,7 +2014,7 @@
     },
     "subClasses" : [ "167", "116", "168", "23", "128", "28", "169", "170", "171", "58", "160", "172", "173", "166", "83", "55", "60", "62", "64", "66", "68", "70", "72", "74", "44", "52", "3", "6", "8", "10", "17", "19", "22", "25", "174", "175", "176", "177", "178", "179", "180", "106", "181", "182", "183", "184", "185", "186", "187", "188", "189", "190", "191", "192", "111", "112", "193" ],
     "comment" : {
-      "undefined" : "A specific method or procedure used to perform experiments and gather data to investigate scientific questions."
+      "undefined" : "Every technique has a short description that tells what we measure and what you get out of it.\n\nIn addition, experimental techniques are semantically defined by\n- *what* a technique measures\n- *what* inputs it requires\n- *how* the measurement"
     },
     "id" : "4"
   }, {
@@ -2167,19 +2167,6 @@
     "id" : "210",
     "superClasses" : [ "127" ]
   }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#scanning_imaging",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "scanning_imaging",
-      "undefined" : "scanning imaging"
-    },
-    "comment" : {
-      "undefined" : "The technique builds an image of the sample from many measurements at different positions, by moving the beam or the sample."
-    },
-    "id" : "213",
-    "superClasses" : [ "214" ]
-  }, {
     "iri" : "https://w3id.org/PaN/ESRFET#full_photon_energy_window",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
@@ -2192,6 +2179,19 @@
     },
     "id" : "14",
     "superClasses" : [ "11" ]
+  }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#scanning_imaging",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "scanning_imaging",
+      "undefined" : "scanning imaging"
+    },
+    "comment" : {
+      "undefined" : "The technique builds an image of the sample from many measurements at different positions, by moving the beam or the sample."
+    },
+    "id" : "213",
+    "superClasses" : [ "214" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#XMχD",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -2562,7 +2562,7 @@
       "undefined" : "low temperature"
     },
     "comment" : {
-      "undefined" : "Liquid N₂ (77 K) up to room temperature (~293 K)"
+      "undefined" : "77 – 300 K"
     },
     "id" : "135",
     "superClasses" : [ "27" ]
@@ -2609,9 +2609,9 @@
       "IRI-based" : "high_precision_in_Q_space"
     },
     "comment" : {
-      "undefined" : "Deprecated as a relative resolution in scattering angle is a more common way, in which can we talk about angles and not Q which should be reflected in the name of the property."
+      "undefined" : "For example min(ΔQ) = 1e-4 Å-1 to 5e-4 Å-1\n\nAngular resolution: min(Δ2θ) = 0.001° to 0.005°\n\nResolving power (Δ2θ/2θ)"
     },
-    "attributes" : [ "deprecated", "equivalent" ],
+    "attributes" : [ "equivalent", "deprecated" ],
     "id" : "92",
     "superClasses" : [ "91" ]
   }, {
@@ -2717,7 +2717,7 @@
       "undefined" : "low vacuum"
     },
     "comment" : {
-      "undefined" : "Industrial vacuum, rough pumping"
+      "undefined" : "1 × 10² Pa – atmospheric pressure (ISO 3529-1)"
     },
     "id" : "277",
     "superClasses" : [ "79" ]
@@ -2739,7 +2739,7 @@
     },
     "intersection" : [ "4" ],
     "comment" : {
-      "undefined" : "Two definitions seem to exist for SIXES:\nSakurai et al. (1988): XAS with a Si(Li) detector.\nSimionovici et al. (2000): XRF maps at a few incident energies.\nThe second definition is chosen for this technique."
+      "undefined" : "Selectively Induced X-ray Emission Spectroscopy (SIXES) measures element- and state-specific X-ray emission by selectively exciting particular electronic states, recording a limited number of scanning X-ray fluorescence (S-XRF) maps at selected incident energies. This approach provides detailed insights into the electronic structure and chemical environment of complex materials while reducing data volume compared to full XANES mapping."
     },
     "attributes" : [ "intersection" ],
     "id" : "281"
@@ -2760,7 +2760,7 @@
       "undefined" : "NFS"
     },
     "comment" : {
-      "undefined" : "Nuclear Forward Scattering (NFS) measures the time-resolved resonant scattering of synchrotron-generated X-rays in the forward direction, extracting hyperfine parameters (e.g. isomer shift, quadrupole splitting, magnetic splitting) from the temporal interference pattern."
+      "undefined" : "Time-domain analog of Mössbauer spectroscopy"
     },
     "id" : "191",
     "superClasses" : [ "4" ]
@@ -2827,12 +2827,12 @@
       "altLabel" : [ {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "μ-XRF",
+        "value" : "Micro-XRF",
         "type" : "label"
       }, {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "Micro-XRF",
+        "value" : "μ-XRF",
         "type" : "label"
       } ]
     },
@@ -2981,7 +2981,7 @@
     "comment" : {
       "undefined" : "Deprecated because ESRFET 2.1.0 and earlier used this class with a meaning that does not agree with the IUPAC definition. ESRFET used it for the X-rays that an atom emits when a core hole decays radiatively, as opposed to the Auger effect. Photons, electrons or other charged particles can make the core hole. The IUPAC term for this meaning is characteristic X-ray emission (IUPAC Gold Book C00985)."
     },
-    "attributes" : [ "deprecated", "equivalent" ],
+    "attributes" : [ "equivalent", "deprecated" ],
     "id" : "254",
     "superClasses" : [ "37" ]
   }, {
@@ -3188,7 +3188,7 @@
       "undefined" : "ambient temperature"
     },
     "comment" : {
-      "undefined" : "~300 K"
+      "undefined" : "Reference: 20–25 °C"
     },
     "id" : "140",
     "superClasses" : [ "27" ]
@@ -3730,6 +3730,20 @@
     "id" : "91",
     "superClasses" : [ "41" ]
   }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#diffraction",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "diffraction",
+      "undefined" : "diffraction"
+    },
+    "subClasses" : [ "353" ],
+    "comment" : {
+      "undefined" : "The technique detects photons or particles that the sample scatters coherently and elastically. The scattered waves interfere and give a diffraction pattern."
+    },
+    "id" : "313",
+    "superClasses" : [ "37" ]
+  }, {
     "iri" : "https://w3id.org/PaN/ESRFET#XEOL",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
@@ -3750,20 +3764,6 @@
     },
     "id" : "183",
     "superClasses" : [ "4" ]
-  }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#diffraction",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "diffraction",
-      "undefined" : "diffraction"
-    },
-    "subClasses" : [ "353" ],
-    "comment" : {
-      "undefined" : "The technique detects photons or particles that the sample scatters coherently and elastically. The scattered waves interfere and give a diffraction pattern."
-    },
-    "id" : "313",
-    "superClasses" : [ "37" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#PB-XPCI",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -3833,12 +3833,12 @@
       "altLabel" : [ {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "X-ray Diffraction Topography",
+        "value" : "XDT",
         "type" : "label"
       }, {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "XDT",
+        "value" : "X-ray Diffraction Topography",
         "type" : "label"
       } ]
     },
@@ -4027,7 +4027,7 @@
     "comment" : {
       "undefined" : "Deprecated because of a spelling mistake in the IRI."
     },
-    "attributes" : [ "deprecated", "equivalent" ],
+    "attributes" : [ "equivalent", "deprecated" ],
     "id" : "382",
     "superClasses" : [ "38" ]
   }, {
@@ -4397,19 +4397,6 @@
     "id" : "390",
     "superClasses" : [ "158" ]
   }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "diffraction_of_elastic_scattering",
-      "undefined" : "diffraction of elastic scattering"
-    },
-    "comment" : {
-      "undefined" : "The technique detects photons or particles that the sample scatters elastically. These photons or particles keep their energy. For example, the photons, neutrons or electrons that a crystal lattice diffracts, or that nanoparticles scatter at small angles."
-    },
-    "id" : "353",
-    "superClasses" : [ "313" ]
-  }, {
     "iri" : "https://w3id.org/PaN/ESRFET#detected_cascade_of_events_property",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
@@ -4423,6 +4410,19 @@
     },
     "id" : "41",
     "superClasses" : [ "36" ]
+  }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "diffraction_of_elastic_scattering",
+      "undefined" : "diffraction of elastic scattering"
+    },
+    "comment" : {
+      "undefined" : "The technique detects photons or particles that the sample scatters elastically. These photons or particles keep their energy. For example, the photons, neutrons or electrons that a crystal lattice diffracts, or that nanoparticles scatter at small angles."
+    },
+    "id" : "353",
+    "superClasses" : [ "313" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#ultra_high_vacuum",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -4440,7 +4440,7 @@
       "undefined" : "ultra-high vacuum"
     },
     "comment" : {
-      "undefined" : "1 × 10⁻⁹ – 1 × 10⁻⁶ Pa (ISO 3529-1)"
+      "undefined" : "Particle accelerators, electron microscopes"
     },
     "id" : "357",
     "superClasses" : [ "79" ]
@@ -4503,12 +4503,12 @@
       }, {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "Coherent X-ray Diffraction",
+        "value" : "Coherent X-ray Diffraction Imaging",
         "type" : "label"
       }, {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "Coherent X-ray Diffraction Imaging",
+        "value" : "Coherent X-ray Diffraction",
         "type" : "label"
       }, {
         "identifier" : "altLabel",
@@ -4541,19 +4541,6 @@
     "id" : "27",
     "superClasses" : [ "39" ]
   }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#unmodified_beam",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "unmodified_beam",
-      "undefined" : "unmodified beam"
-    },
-    "comment" : {
-      "undefined" : "No element, such as a grating or a diffuser, structures the wavefront of the primary beam. Focusing optics and monochromators are allowed. With an unmodified beam, phase contrast comes only from free-space propagation between the sample and the detector."
-    },
-    "id" : "161",
-    "superClasses" : [ "78" ]
-  }, {
     "iri" : "https://w3id.org/PaN/ESRFET#monochromatic_beam",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
@@ -4566,6 +4553,19 @@
     },
     "id" : "393",
     "superClasses" : [ "158" ]
+  }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#unmodified_beam",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "unmodified_beam",
+      "undefined" : "unmodified beam"
+    },
+    "comment" : {
+      "undefined" : "No element, such as a grating or a diffuser, structures the wavefront of the primary beam. Focusing optics and monochromators are allowed. With an unmodified beam, phase contrast comes only from free-space propagation between the sample and the detector."
+    },
+    "id" : "161",
+    "superClasses" : [ "78" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#partial_photon_energy_window",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -4692,7 +4692,7 @@
       "undefined" : "cryogenic temperature"
     },
     "comment" : {
-      "undefined" : "1 – 77 K: the temperatures of liquid helium and liquid nitrogen (IUPAC Gold Book C01424, cryogenic)"
+      "undefined" : "Liquid He (4.2 K), superconductivity, quantum devices"
     },
     "id" : "138",
     "superClasses" : [ "27" ]
@@ -4909,27 +4909,6 @@
     "id" : "64",
     "superClasses" : [ "4" ]
   }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#TR-USAXS",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "annotations" : {
-      "prefLabel" : [ {
-        "identifier" : "prefLabel",
-        "language" : "undefined",
-        "value" : "Time Resolved Ultra-Small Angle X-ray Scattering",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "TR-USAXS",
-      "undefined" : "TR-USAXS"
-    },
-    "comment" : {
-      "undefined" : "Time-Resolved Ultra-Small Angle X-ray Scattering (TR-USAXS) measures ultra-small angle X-ray scattering as a function of time to monitor structural evolution and dynamics of large-scale features such as aggregation, phase separation, or self-assembly."
-    },
-    "id" : "74",
-    "superClasses" : [ "4" ]
-  }, {
     "iri" : "https://w3id.org/PaN/ESRFET#XLD",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
@@ -4949,6 +4928,27 @@
       "undefined" : "X-ray Linear Dichroism (XLD) measures the difference in X-ray absorption for linearly polarized light oriented along different crystallographic axes, providing information on electronic anisotropy and orbital ordering."
     },
     "id" : "44",
+    "superClasses" : [ "4" ]
+  }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#TR-USAXS",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "annotations" : {
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "undefined",
+        "value" : "Time Resolved Ultra-Small Angle X-ray Scattering",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "TR-USAXS",
+      "undefined" : "TR-USAXS"
+    },
+    "comment" : {
+      "undefined" : "Time-Resolved Ultra-Small Angle X-ray Scattering (TR-USAXS) measures ultra-small angle X-ray scattering as a function of time to monitor structural evolution and dynamics of large-scale features such as aggregation, phase separation, or self-assembly."
+    },
+    "id" : "74",
     "superClasses" : [ "4" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#extended",
@@ -5261,7 +5261,7 @@
       "undefined" : "high temperature"
     },
     "comment" : {
-      "undefined" : "1,000 – 2,000 K"
+      "undefined" : "Metallurgy, refractory studies"
     },
     "id" : "149",
     "superClasses" : [ "27" ]
@@ -5301,12 +5301,12 @@
       "altLabel" : [ {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "Macro-XRF",
+        "value" : "MA-XRF",
         "type" : "label"
       }, {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "MA-XRF",
+        "value" : "Macro-XRF",
         "type" : "label"
       } ]
     },
@@ -5618,7 +5618,7 @@
       "undefined" : "extreme-high vacuum"
     },
     "comment" : {
-      "undefined" : "< 1 × 10⁻⁹ Pa (ISO 3529-1)"
+      "undefined" : "Used in fundamental physics, surface science"
     },
     "id" : "95",
     "superClasses" : [ "79" ]
@@ -5644,6 +5644,19 @@
     "id" : "60",
     "superClasses" : [ "4" ]
   }, {
+    "iri" : "https://w3id.org/PaN/ESRFET#chemical_solution",
+    "baseIri" : "https://w3id.org/PaN/ESRFET",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "chemical_solution",
+      "undefined" : "chemical solution"
+    },
+    "comment" : {
+      "undefined" : "A homogeneous mixture of solutes dissolved in a solvent."
+    },
+    "id" : "297",
+    "superClasses" : [ "34" ]
+  }, {
     "iri" : "https://w3id.org/PaN/ESRFET#TXRF",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
     "instances" : 0,
@@ -5665,19 +5678,6 @@
     },
     "attributes" : [ "intersection" ],
     "id" : "455"
-  }, {
-    "iri" : "https://w3id.org/PaN/ESRFET#chemical_solution",
-    "baseIri" : "https://w3id.org/PaN/ESRFET",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "chemical_solution",
-      "undefined" : "chemical solution"
-    },
-    "comment" : {
-      "undefined" : "A homogeneous mixture of solutes dissolved in a solvent."
-    },
-    "id" : "297",
-    "superClasses" : [ "34" ]
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#ED-XRF",
     "baseIri" : "https://w3id.org/PaN/ESRFET",
@@ -6461,122 +6461,122 @@
   "propertyAttribute" : [ {
     "range" : "4",
     "domain" : "3",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "2"
   }, {
     "range" : "4",
     "domain" : "6",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "5"
   }, {
     "range" : "4",
     "domain" : "8",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "7"
   }, {
     "range" : "4",
     "domain" : "10",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "9"
   }, {
     "range" : "4",
     "domain" : "17",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "16"
   }, {
     "range" : "4",
     "domain" : "19",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "18"
   }, {
     "range" : "4",
     "domain" : "22",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "21"
   }, {
     "range" : "4",
     "domain" : "25",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "24"
   }, {
     "range" : "4",
     "domain" : "44",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "43"
   }, {
     "range" : "4",
     "domain" : "52",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "51"
   }, {
     "range" : "4",
     "domain" : "55",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "54"
   }, {
     "range" : "4",
     "domain" : "60",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "59"
   }, {
     "range" : "4",
     "domain" : "62",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "61"
   }, {
     "range" : "4",
     "domain" : "64",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "63"
   }, {
     "range" : "4",
     "domain" : "66",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "65"
   }, {
     "range" : "4",
     "domain" : "68",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "67"
   }, {
     "range" : "4",
     "domain" : "70",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "69"
   }, {
     "range" : "4",
     "domain" : "72",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "71"
   }, {
     "range" : "4",
     "domain" : "74",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "73"
   }, {
     "range" : "4",
     "domain" : "83",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "82"
   }, {
     "range" : "79",
     "domain" : "95",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "94"
   }, {
     "range" : "79",
     "domain" : "81",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "96"
   }, {
     "range" : "79",
     "domain" : "98",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "97"
   }, {
     "range" : "79",
     "domain" : "103",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "102"
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property",
@@ -6595,22 +6595,22 @@
   }, {
     "range" : "115",
     "domain" : "114",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "113"
   }, {
     "range" : "119",
     "domain" : "118",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "117"
   }, {
     "range" : "119",
     "domain" : "122",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "121"
   }, {
     "range" : "38",
     "domain" : "53",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "124"
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction",
@@ -6629,57 +6629,57 @@
   }, {
     "range" : "27",
     "domain" : "135",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "134"
   }, {
     "range" : "27",
     "domain" : "26",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "136"
   }, {
     "range" : "27",
     "domain" : "138",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "137"
   }, {
     "range" : "27",
     "domain" : "140",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "139"
   }, {
     "range" : "27",
     "domain" : "142",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "141"
   }, {
     "range" : "27",
     "domain" : "32",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "143"
   }, {
     "range" : "41",
     "domain" : "91",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "144"
   }, {
     "range" : "147",
     "domain" : "146",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "145"
   }, {
     "range" : "27",
     "domain" : "149",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "148"
   }, {
     "range" : "27",
     "domain" : "152",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "151"
   }, {
     "range" : "27",
     "domain" : "155",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "154"
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#measures_with_a_detector_type",
@@ -6698,552 +6698,552 @@
   }, {
     "range" : "4",
     "domain" : "111",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "196"
   }, {
     "range" : "4",
     "domain" : "112",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "197"
   }, {
     "range" : "4",
     "domain" : "193",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "198"
   }, {
     "range" : "41",
     "domain" : "12",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "199"
   }, {
     "range" : "41",
     "domain" : "115",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "200"
   }, {
     "range" : "4",
     "domain" : "187",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "201"
   }, {
     "range" : "4",
     "domain" : "188",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "203"
   }, {
     "range" : "4",
     "domain" : "189",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "205"
   }, {
     "range" : "4",
     "domain" : "190",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "206"
   }, {
     "range" : "4",
     "domain" : "191",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "207"
   }, {
     "range" : "4",
     "domain" : "192",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "208"
   }, {
     "range" : "4",
     "domain" : "183",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "211"
   }, {
     "range" : "4",
     "domain" : "184",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "212"
   }, {
     "range" : "4",
     "domain" : "185",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "215"
   }, {
     "range" : "4",
     "domain" : "186",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "216"
   }, {
     "range" : "4",
     "domain" : "177",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "217"
   }, {
     "range" : "4",
     "domain" : "178",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "218"
   }, {
     "range" : "4",
     "domain" : "179",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "219"
   }, {
     "range" : "4",
     "domain" : "180",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "220"
   }, {
     "range" : "4",
     "domain" : "106",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "221"
   }, {
     "range" : "4",
     "domain" : "181",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "222"
   }, {
     "range" : "4",
     "domain" : "182",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "224"
   }, {
     "range" : "4",
     "domain" : "174",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "226"
   }, {
     "range" : "4",
     "domain" : "175",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "227"
   }, {
     "range" : "4",
     "domain" : "176",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "228"
   }, {
     "range" : "36",
     "domain" : "40",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "229"
   }, {
     "range" : "36",
     "domain" : "39",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "232"
   }, {
     "range" : "36",
     "domain" : "38",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "233"
   }, {
     "range" : "11",
     "domain" : "14",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "235"
   }, {
     "range" : "11",
     "domain" : "13",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "236"
   }, {
     "range" : "36",
     "domain" : "37",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "237"
   }, {
     "range" : "11",
     "domain" : "15",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "239"
   }, {
     "range" : "13",
     "domain" : "14",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "240"
   }, {
     "range" : "38",
     "domain" : "34",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "241"
   }, {
     "range" : "15",
     "domain" : "13",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "242"
   }, {
     "range" : "15",
     "domain" : "14",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "243"
   }, {
     "range" : "34",
     "domain" : "39",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "244"
   }, {
     "range" : "38",
     "domain" : "40",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "245"
   }, {
     "range" : "38",
     "domain" : "39",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "247"
   }, {
     "range" : "38",
     "domain" : "42",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "248"
   }, {
     "range" : "34",
     "domain" : "42",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "249"
   }, {
     "range" : "34",
     "domain" : "40",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "250"
   }, {
     "range" : "39",
     "domain" : "40",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "251"
   }, {
     "range" : "38",
     "domain" : "41",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "252"
   }, {
     "range" : "39",
     "domain" : "42",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "255"
   }, {
     "range" : "40",
     "domain" : "42",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "256"
   }, {
     "range" : "12",
     "domain" : "86",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "257"
   }, {
     "range" : "12",
     "domain" : "88",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "258"
   }, {
     "range" : "12",
     "domain" : "87",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "259"
   }, {
     "range" : "39",
     "domain" : "79",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "262"
   }, {
     "range" : "39",
     "domain" : "78",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "263"
   }, {
     "range" : "12",
     "domain" : "11",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "264"
   }, {
     "range" : "12",
     "domain" : "31",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "265"
   }, {
     "range" : "39",
     "domain" : "27",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "266"
   }, {
     "range" : "1",
     "domain" : "268",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "267"
   }, {
     "range" : "39",
     "domain" : "77",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "269"
   }, {
     "range" : "39",
     "domain" : "76",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "270"
   }, {
     "range" : "1",
     "domain" : "272",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "271"
   }, {
     "range" : "1",
     "domain" : "0",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "273"
   }, {
     "range" : "42",
     "domain" : "50",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "278"
   }, {
     "range" : "42",
     "domain" : "47",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "279"
   }, {
     "range" : "42",
     "domain" : "46",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "280"
   }, {
     "range" : "42",
     "domain" : "49",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "282"
   }, {
     "range" : "42",
     "domain" : "48",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "283"
   }, {
     "range" : "36",
     "domain" : "41",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "284"
   }, {
     "range" : "36",
     "domain" : "34",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "285"
   }, {
     "range" : "42",
     "domain" : "45",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "286"
   }, {
     "range" : "36",
     "domain" : "42",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "287"
   }, {
     "range" : "91",
     "domain" : "90",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "288"
   }, {
     "range" : "91",
     "domain" : "123",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "289"
   }, {
     "range" : "91",
     "domain" : "92",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "291"
   }, {
     "range" : "91",
     "domain" : "293",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "292"
   }, {
     "range" : "91",
     "domain" : "295",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "294"
   }, {
     "range" : "76",
     "domain" : "105",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "300"
   }, {
     "range" : "31",
     "domain" : "101",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "301"
   }, {
     "range" : "31",
     "domain" : "99",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "302"
   }, {
     "range" : "37",
     "domain" : "253",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "303"
   }, {
     "range" : "31",
     "domain" : "30",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "304"
   }, {
     "range" : "31",
     "domain" : "100",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "305"
   }, {
     "range" : "37",
     "domain" : "307",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "306"
   }, {
     "range" : "37",
     "domain" : "309",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "308"
   }, {
     "range" : "37",
     "domain" : "311",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "310"
   }, {
     "range" : "37",
     "domain" : "313",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "312"
   }, {
     "range" : "37",
     "domain" : "246",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "316"
   }, {
     "range" : "37",
     "domain" : "254",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "317"
   }, {
     "range" : "37",
     "domain" : "319",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "318"
   }, {
     "range" : "37",
     "domain" : "321",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "320"
   }, {
     "range" : "37",
     "domain" : "323",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "322"
   }, {
     "range" : "37",
     "domain" : "150",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "324"
   }, {
     "range" : "37",
     "domain" : "327",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "326"
   }, {
     "range" : "4",
     "domain" : "171",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "328"
   }, {
     "range" : "4",
     "domain" : "170",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "329"
   }, {
     "range" : "4",
     "domain" : "160",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "330"
   }, {
     "range" : "4",
     "domain" : "58",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "331"
   }, {
     "range" : "4",
     "domain" : "128",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "332"
   }, {
     "range" : "4",
     "domain" : "169",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "333"
   }, {
     "range" : "4",
     "domain" : "28",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "334"
   }, {
     "range" : "4",
     "domain" : "116",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "340"
   }, {
     "range" : "4",
     "domain" : "167",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "341"
   }, {
     "range" : "4",
     "domain" : "23",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "342"
   }, {
     "range" : "4",
     "domain" : "168",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "343"
   }, {
     "range" : "78",
     "domain" : "163",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "344"
   }, {
     "range" : "78",
     "domain" : "162",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "345"
   }, {
     "range" : "214",
     "domain" : "213",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "346"
   }, {
     "range" : "214",
     "domain" : "234",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "347"
   }, {
     "range" : "78",
     "domain" : "161",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "348"
   }, {
     "range" : "110",
     "domain" : "109",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "349"
   }, {
     "range" : "110",
     "domain" : "339",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "351"
   }, {
     "range" : "313",
     "domain" : "353",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "352"
   }, {
     "range" : "91",
     "domain" : "335",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "354"
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of",
@@ -7262,12 +7262,12 @@
   }, {
     "range" : "110",
     "domain" : "261",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "356"
   }, {
     "range" : "110",
     "domain" : "361",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "360"
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#requires_sample_input_property",
@@ -7286,17 +7286,17 @@
   }, {
     "range" : "4",
     "domain" : "173",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "370"
   }, {
     "range" : "4",
     "domain" : "172",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "371"
   }, {
     "range" : "4",
     "domain" : "166",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "372"
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#measures_transmission_with_detector_type",
@@ -7329,202 +7329,202 @@
   }, {
     "range" : "158",
     "domain" : "390",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "394"
   }, {
     "range" : "366",
     "domain" : "365",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "395"
   }, {
     "range" : "261",
     "domain" : "260",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "396"
   }, {
     "range" : "261",
     "domain" : "398",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "397"
   }, {
     "range" : "79",
     "domain" : "131",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "399"
   }, {
     "range" : "79",
     "domain" : "357",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "400"
   }, {
     "range" : "79",
     "domain" : "277",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "402"
   }, {
     "range" : "79",
     "domain" : "358",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "403"
   }, {
     "range" : "79",
     "domain" : "230",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "404"
   }, {
     "range" : "79",
     "domain" : "359",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "405"
   }, {
     "range" : "158",
     "domain" : "393",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "407"
   }, {
     "range" : "127",
     "domain" : "126",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "408"
   }, {
     "range" : "127",
     "domain" : "410",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "409"
   }, {
     "range" : "127",
     "domain" : "133",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "411"
   }, {
     "range" : "34",
     "domain" : "165",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "412"
   }, {
     "range" : "34",
     "domain" : "33",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "413"
   }, {
     "range" : "34",
     "domain" : "85",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "414"
   }, {
     "range" : "34",
     "domain" : "296",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "415"
   }, {
     "range" : "34",
     "domain" : "297",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "417"
   }, {
     "range" : "158",
     "domain" : "157",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "419"
   }, {
     "range" : "127",
     "domain" : "210",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "420"
   }, {
     "range" : "127",
     "domain" : "274",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "421"
   }, {
     "range" : "40",
     "domain" : "225",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "423"
   }, {
     "range" : "40",
     "domain" : "156",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "424"
   }, {
     "range" : "40",
     "domain" : "426",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "425"
   }, {
     "range" : "40",
     "domain" : "158",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "427"
   }, {
     "range" : "40",
     "domain" : "383",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "428"
   }, {
     "range" : "40",
     "domain" : "110",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "430"
   }, {
     "range" : "40",
     "domain" : "391",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "431"
   }, {
     "range" : "127",
     "domain" : "389",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "432"
   }, {
     "range" : "38",
     "domain" : "214",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "433"
   }, {
     "range" : "38",
     "domain" : "147",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "434"
   }, {
     "range" : "38",
     "domain" : "209",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "436"
   }, {
     "range" : "38",
     "domain" : "381",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "439"
   }, {
     "range" : "38",
     "domain" : "1",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "440"
   }, {
     "range" : "38",
     "domain" : "119",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "442"
   }, {
     "range" : "38",
     "domain" : "374",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "443"
   }, {
     "range" : "38",
     "domain" : "366",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "444"
   }, {
     "range" : "38",
     "domain" : "127",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "445"
   }, {
     "range" : "38",
     "domain" : "382",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "446"
   }, {
     "iri" : "https://w3id.org/PaN/ESRFET#requires_sample_type",
@@ -7543,52 +7543,52 @@
   }, {
     "range" : "40",
     "domain" : "37",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "456"
   }, {
     "range" : "39",
     "domain" : "37",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "457"
   }, {
     "range" : "34",
     "domain" : "37",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "458"
   }, {
     "range" : "38",
     "domain" : "37",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "459"
   }, {
     "range" : "42",
     "domain" : "41",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "460"
   }, {
     "range" : "40",
     "domain" : "41",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "462"
   }, {
     "range" : "39",
     "domain" : "41",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "463"
   }, {
     "range" : "34",
     "domain" : "41",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "465"
   }, {
     "range" : "41",
     "domain" : "37",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "467"
   }, {
     "range" : "42",
     "domain" : "37",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "468"
   } ]
 }
