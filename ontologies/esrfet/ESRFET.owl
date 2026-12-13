@@ -3231,7 +3231,7 @@
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#hard_x-ray"/>
-        <Class IRI="#named_photon_energy_ranges"/>
+        <Class IRI="#x-ray"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#high_angular_resolution"/>
@@ -3479,7 +3479,7 @@
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#soft_x-ray"/>
-        <Class IRI="#named_photon_energy_ranges"/>
+        <Class IRI="#x-ray"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#space_time"/>
@@ -5165,6 +5165,11 @@ The second definition is chosen for this technique.</Literal>
         <Literal>Ultra-Small Angle X-ray Scattering</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#UV</IRI>
+        <Literal>Ultraviolet photons, with wavelengths of 10 nm to 400 nm (ISO 21348): energies of approximately 3.10 eV to 124 eV.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#UV</IRI>
         <Literal>ultraviolet</Literal>
@@ -6205,6 +6210,11 @@ In addition, experimental techniques are semantically defined by
         <Literal>grating</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hard_x-ray</IRI>
+        <Literal>Hard X-ray photons, with wavelengths of 0.001 nm to 0.1 nm (ISO 21348): energies of approximately 12.4 keV to 1.24 MeV.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#hard_x-ray</IRI>
         <Literal>hard X-ray</Literal>
@@ -6337,6 +6347,11 @@ Resolving power (Δ2θ/2θ)</Literal>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#individual_specimen</IRI>
         <Literal>individual specimen</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#infrared</IRI>
+        <Literal>Infrared photons, with wavelengths of 760 nm to 1 mm (ISO 21348): energies of approximately 1.24 meV to 1.63 eV.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6576,6 +6591,11 @@ Large structural features: supramolecular structures, particle sizes, and shapes
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#multi_sample_spatial_resolution</IRI>
         <Literal>multi sample spatial resolution</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#named_photon_energy_ranges</IRI>
+        <Literal>Incident photons, classified by named ranges of the electromagnetic spectrum (for example infrared, ultraviolet or X-ray). The ranges follow ISO 21348. Some ranges overlap: for example, visible and ultraviolet both include 380 nm to 400 nm.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -6993,6 +7013,11 @@ Small structural features: Atomic distances, crystal lattice spacings, molecular
         <Literal>small length scales</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#soft_x-ray</IRI>
+        <Literal>Soft X-ray photons, with wavelengths of 0.1 nm to 10 nm (ISO 21348): energies of approximately 124 eV to 12.4 keV.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#soft_x-ray</IRI>
         <Literal>soft X-ray</Literal>
@@ -7192,9 +7217,14 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</L
         <Literal>very high temperature</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#visual_spectrum</IRI>
+        <Literal>Visible photons, with wavelengths of 380 nm to 760 nm (ISO 21348): energies of approximately 1.63 eV to 3.26 eV.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#visual_spectrum</IRI>
-        <Literal>visual spectrum</Literal>
+        <Literal>visible</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -7215,6 +7245,11 @@ Ultra Large structural features: large aggregates, clusters, and larger pores</L
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#white_beam</IRI>
         <Literal>white beam</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#x-ray</IRI>
+        <Literal>X-ray photons, with wavelengths of 0.001 nm to 10 nm (ISO 21348): energies of approximately 124 eV to 1.24 MeV.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
