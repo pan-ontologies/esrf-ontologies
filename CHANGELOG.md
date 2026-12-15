@@ -20,6 +20,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `rdfs:comment` for all classes and object properties that had none.
 - New `characteristic_x-ray_emission` equivalent to deprecated `fluorescence` (IUPAC Gold Book).
 - New `simultaneous_reference` equivalent to deprecated `simultanious_reference`.
+- MACRO-, MICRO- and NANO-XAS, -XANES and -EXAFS, and MACRO-XRD: new techniques.
 
 ### Changed
 
@@ -31,6 +32,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Vacuum ranges follow ISO 3529-1.
 - `macro_sample_spatial_resolution`: more than 500 µm instead of more than 100 µm.
 - `ramp_compression` and `shock_compression`: defined by the absence or presence of a shock front instead of strain rates.
+- MACRO-XRF, MICRO-XRF, NANO-XRF, MICRO-XRD and NANO-XRD: labels and descriptions.
 
 ### Deprecated
 
