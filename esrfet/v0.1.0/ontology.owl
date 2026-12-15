@@ -1679,6 +1679,154 @@
     
 
 
+    <!-- https://w3id.org/PaN/ESRFET#MACRO-EXAFS -->
+
+
+    <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#MACRO-EXAFS">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/PaN/ESRFET#experimental_technique"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#extended"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#macro_sample_spatial_resolution"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_interaction_result_property"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#photon_count"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_result_of_interaction"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#atomic_core_excitation"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_input"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#x-ray"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>Macro Extended X-ray Absorption Fine Structure (MACRO-EXAFS) measures oscillations in X-ray absorption above an element’s absorption edge, with macroscale spatial resolution, providing information on the local atomic environment, including distances, coordination numbers, and disorder around the absorbing atoms.</rdfs:comment>
+        <rdfs:label>MACRO-EXAFS</rdfs:label>
+        <skos:prefLabel>Macro Extended X-ray Absorption Fine Structure</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/PaN/ESRFET#MACRO-XANES -->
+
+
+    <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#MACRO-XANES">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/PaN/ESRFET#experimental_technique"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#macro_sample_spatial_resolution"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#near_edge"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_interaction_result_property"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#photon_count"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_result_of_interaction"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#atomic_core_excitation"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_input"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#x-ray"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>Macro X-ray Absorption Near Edge Structure (MACRO-XANES) measures the fine structure in X-ray absorption near an element’s absorption edge, with macroscale spatial resolution, providing information about the oxidation state, electronic structure, and coordination geometry of the absorbing atoms.</rdfs:comment>
+        <rdfs:label>MACRO-XANES</rdfs:label>
+        <skos:prefLabel>Macro X-ray Absorption Near Edge Structure</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/PaN/ESRFET#MACRO-XAS -->
+
+
+    <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#MACRO-XAS">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/PaN/ESRFET#experimental_technique"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#macro_sample_spatial_resolution"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_interaction_result_property"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#photon_count"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_result_of_interaction"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#atomic_core_excitation"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_input"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#x-ray"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>Macro X-ray Absorption Spectroscopy (MACRO-XAS) measures a signal related to the X-ray absorption probability—such as fluorescence, photon electrons, Auger electrons, or transmission—as a function of the incident X-ray photon energy, with macroscale spatial resolution. It probes atomic core-level excitations by removing core-shell electrons, providing element-specific information about the local chemical environment, oxidation state, and atomic structure around the absorbing atoms.</rdfs:comment>
+        <rdfs:label>MACRO-XAS</rdfs:label>
+        <skos:prefLabel>Macro X-ray Absorption Spectroscopy</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/PaN/ESRFET#MACRO-XRD -->
+
+
+    <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#MACRO-XRD">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/PaN/ESRFET#experimental_technique"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#macro_sample_spatial_resolution"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#scanning_imaging"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_result_of_interaction"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_input"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#x-ray"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>Scanning Macro X-ray Diffraction (MACRO-XRD) measures X-ray diffraction while moving the sample through a beam sized according to macro spatial resolution, providing large-scale feature or phase distributions in a 2D projection of the sample in space.</rdfs:comment>
+        <rdfs:label>MACRO-XRD</rdfs:label>
+        <skos:prefLabel>Scanning Macro X-ray Diffraction</skos:prefLabel>
+    </owl:Class>
+    
+
+
     <!-- https://w3id.org/PaN/ESRFET#MACRO-XRF -->
 
 
@@ -1714,11 +1862,11 @@
                 </owl:intersectionOf>
             </owl:Class>
         </owl:equivalentClass>
-        <rdfs:comment>XRF which provides elemental distributions in a 2D projection of the sample in space. The spatial separation is achieved by moving the sample through a beam sized according to macro spacial resolution.</rdfs:comment>
+        <rdfs:comment>Scanning Macro X-ray Fluorescence (MACRO-XRF) measures X-ray fluorescence while moving the sample through a beam sized according to macro spatial resolution, providing elemental distributions in a 2D projection of the sample in space.</rdfs:comment>
         <rdfs:label>MACRO-XRF</rdfs:label>
         <skos:altLabel>MA-XRF</skos:altLabel>
         <skos:altLabel>Macro-XRF</skos:altLabel>
-        <skos:prefLabel>Scanning Macro X-ray fluorescence</skos:prefLabel>
+        <skos:prefLabel>Scanning Macro X-ray Fluorescence</skos:prefLabel>
     </owl:Class>
     
 
@@ -1743,6 +1891,120 @@
         <rdfs:comment>Mössbauer spectroscopy measures the resonant absorption of X-rays by atomic nuclei in a solid to derive information on oxidation state, magnetic properties, and local chemical environment of Mössbauer-active isotopes (e.g. Fe-57).</rdfs:comment>
         <rdfs:label>MBS</rdfs:label>
         <skos:prefLabel>Mössbauer Spectroscopy</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/PaN/ESRFET#MICRO-EXAFS -->
+
+
+    <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#MICRO-EXAFS">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/PaN/ESRFET#experimental_technique"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#extended"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#micro_sample_spatial_resolution"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_interaction_result_property"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#photon_count"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_result_of_interaction"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#atomic_core_excitation"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_input"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#x-ray"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>Micro Extended X-ray Absorption Fine Structure (MICRO-EXAFS) measures oscillations in X-ray absorption above an element’s absorption edge, with microscale spatial resolution, providing information on the local atomic environment, including distances, coordination numbers, and disorder around the absorbing atoms.</rdfs:comment>
+        <rdfs:label>MICRO-EXAFS</rdfs:label>
+        <skos:prefLabel>Micro Extended X-ray Absorption Fine Structure</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/PaN/ESRFET#MICRO-XANES -->
+
+
+    <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#MICRO-XANES">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/PaN/ESRFET#experimental_technique"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#micro_sample_spatial_resolution"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#near_edge"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_interaction_result_property"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#photon_count"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_result_of_interaction"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#atomic_core_excitation"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_input"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#x-ray"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>Micro X-ray Absorption Near Edge Structure (MICRO-XANES) measures the fine structure in X-ray absorption near an element’s absorption edge, with microscale spatial resolution, providing information about the oxidation state, electronic structure, and coordination geometry of the absorbing atoms.</rdfs:comment>
+        <rdfs:label>MICRO-XANES</rdfs:label>
+        <skos:prefLabel>Micro X-ray Absorption Near Edge Structure</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/PaN/ESRFET#MICRO-XAS -->
+
+
+    <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#MICRO-XAS">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/PaN/ESRFET#experimental_technique"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#micro_sample_spatial_resolution"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_interaction_result_property"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#photon_count"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_result_of_interaction"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#atomic_core_excitation"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_input"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#x-ray"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>Micro X-ray Absorption Spectroscopy (MICRO-XAS) measures a signal related to the X-ray absorption probability—such as fluorescence, photon electrons, Auger electrons, or transmission—as a function of the incident X-ray photon energy, with microscale spatial resolution. It probes atomic core-level excitations by removing core-shell electrons, providing element-specific information about the local chemical environment, oxidation state, and atomic structure around the absorbing atoms.</rdfs:comment>
+        <rdfs:label>MICRO-XAS</rdfs:label>
+        <skos:prefLabel>Micro X-ray Absorption Spectroscopy</skos:prefLabel>
     </owl:Class>
     
 
@@ -1774,7 +2036,7 @@
                 </owl:intersectionOf>
             </owl:Class>
         </owl:equivalentClass>
-        <rdfs:comment>XRD which provides small-scale feature or phase distributions in a 2D projection of the sample in space. The spatial separation is achieved by moving the sample through a beam sized according to micro spatial resolution.</rdfs:comment>
+        <rdfs:comment>Scanning Micro X-ray Diffraction (MICRO-XRD) measures X-ray diffraction while moving the sample through a beam sized according to micro spatial resolution, providing small-scale feature or phase distributions in a 2D projection of the sample in space.</rdfs:comment>
         <rdfs:label>MICRO-XRD</rdfs:label>
         <skos:altLabel>Micro-XRD</skos:altLabel>
         <skos:altLabel>μ-XRD</skos:altLabel>
@@ -1818,11 +2080,11 @@
                 </owl:intersectionOf>
             </owl:Class>
         </owl:equivalentClass>
-        <rdfs:comment>XRF which provides elemental distributions in a 2D projection of the sample in space. The spatial separation is achieved by moving the sample through a beam sized according to micro spatial resolution.</rdfs:comment>
+        <rdfs:comment>Scanning Micro X-ray Fluorescence (MICRO-XRF) measures X-ray fluorescence while moving the sample through a beam sized according to micro spatial resolution, providing elemental distributions in a 2D projection of the sample in space.</rdfs:comment>
         <rdfs:label>MICRO-XRF</rdfs:label>
         <skos:altLabel>Micro-XRF</skos:altLabel>
         <skos:altLabel>μ-XRF</skos:altLabel>
-        <skos:prefLabel>Scanning Micro X-ray fluorescence</skos:prefLabel>
+        <skos:prefLabel>Scanning Micro X-ray Fluorescence</skos:prefLabel>
     </owl:Class>
     
 
@@ -1863,6 +2125,120 @@
     
 
 
+    <!-- https://w3id.org/PaN/ESRFET#NANO-EXAFS -->
+
+
+    <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#NANO-EXAFS">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/PaN/ESRFET#experimental_technique"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#extended"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#nano_sample_spatial_resolution"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_interaction_result_property"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#photon_count"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_result_of_interaction"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#atomic_core_excitation"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_input"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#x-ray"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>Nano Extended X-ray Absorption Fine Structure (NANO-EXAFS) measures oscillations in X-ray absorption above an element’s absorption edge, with nanoscale spatial resolution, providing information on the local atomic environment, including distances, coordination numbers, and disorder around the absorbing atoms.</rdfs:comment>
+        <rdfs:label>NANO-EXAFS</rdfs:label>
+        <skos:prefLabel>Nano Extended X-ray Absorption Fine Structure</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/PaN/ESRFET#NANO-XANES -->
+
+
+    <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#NANO-XANES">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/PaN/ESRFET#experimental_technique"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#nano_sample_spatial_resolution"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#near_edge"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_interaction_result_property"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#photon_count"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_result_of_interaction"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#atomic_core_excitation"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_input"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#x-ray"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>Nano X-ray Absorption Near Edge Structure (NANO-XANES) measures the fine structure in X-ray absorption near an element’s absorption edge, with nanoscale spatial resolution, providing information about the oxidation state, electronic structure, and coordination geometry of the absorbing atoms.</rdfs:comment>
+        <rdfs:label>NANO-XANES</rdfs:label>
+        <skos:prefLabel>Nano X-ray Absorption Near Edge Structure</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/PaN/ESRFET#NANO-XAS -->
+
+
+    <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#NANO-XAS">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/PaN/ESRFET#experimental_technique"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#nano_sample_spatial_resolution"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_interaction_result_property"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#photon_count"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_result_of_interaction"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#atomic_core_excitation"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_input"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#x-ray"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>Nano X-ray Absorption Spectroscopy (NANO-XAS) measures a signal related to the X-ray absorption probability—such as fluorescence, photon electrons, Auger electrons, or transmission—as a function of the incident X-ray photon energy, with nanoscale spatial resolution. It probes atomic core-level excitations by removing core-shell electrons, providing element-specific information about the local chemical environment, oxidation state, and atomic structure around the absorbing atoms.</rdfs:comment>
+        <rdfs:label>NANO-XAS</rdfs:label>
+        <skos:prefLabel>Nano X-ray Absorption Spectroscopy</skos:prefLabel>
+    </owl:Class>
+    
+
+
     <!-- https://w3id.org/PaN/ESRFET#NANO-XRD -->
 
 
@@ -1890,11 +2266,11 @@
                 </owl:intersectionOf>
             </owl:Class>
         </owl:equivalentClass>
-        <rdfs:comment>XRD which provides small-scale feature or phase distributions in a 2D projection of the sample in space. The spatial separation is achieved by moving the sample through a beam sized according to nano spatial resolution.</rdfs:comment>
+        <rdfs:comment>Scanning Nano X-ray Diffraction (NANO-XRD) measures X-ray diffraction while moving the sample through a beam sized according to nano spatial resolution, providing small-scale feature or phase distributions in a 2D projection of the sample in space.</rdfs:comment>
         <rdfs:label>NANO-XRD</rdfs:label>
         <skos:altLabel>Nano-XRD</skos:altLabel>
         <skos:altLabel>nXRD</skos:altLabel>
-        <skos:prefLabel>Scanning Nano X-ray diffraction</skos:prefLabel>
+        <skos:prefLabel>Scanning Nano X-ray Diffraction</skos:prefLabel>
     </owl:Class>
     
 
@@ -1934,11 +2310,11 @@
                 </owl:intersectionOf>
             </owl:Class>
         </owl:equivalentClass>
-        <rdfs:comment>XRF which provides elemental distributions in a 2D projection of the sample in space. The spatial separation is achieved by moving the sample through a beam sized according to nano sample spatial resolution.</rdfs:comment>
+        <rdfs:comment>Scanning Nano X-ray Fluorescence (NANO-XRF) measures X-ray fluorescence while moving the sample through a beam sized according to nano spatial resolution, providing elemental distributions in a 2D projection of the sample in space.</rdfs:comment>
         <rdfs:label>NANO-XRF</rdfs:label>
         <skos:altLabel>Nano-XRF</skos:altLabel>
         <skos:altLabel>n-XRF</skos:altLabel>
-        <skos:prefLabel>Scanning Nano X-ray fluorescence</skos:prefLabel>
+        <skos:prefLabel>Scanning Nano X-ray Fluorescence</skos:prefLabel>
     </owl:Class>
     
 

@@ -1630,8 +1630,6 @@
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
     }, {
-      "@id" : "_:genid390"
-    }, {
       "@id" : "_:genid388"
     }, {
       "@id" : "_:genid386"
@@ -1659,7 +1657,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
+    "@id" : "https://w3id.org/PaN/ESRFET#atomic_core_excitation"
   } ]
 }, {
   "@id" : "_:genid384",
@@ -1668,16 +1666,16 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#photon_energy"
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
   } ]
 }, {
   "@id" : "_:genid386",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
+    "@id" : "https://w3id.org/PaN/ESRFET#macro_sample_spatial_resolution"
   } ]
 }, {
   "@id" : "_:genid388",
@@ -1686,7 +1684,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#scanning_imaging"
+    "@id" : "https://w3id.org/PaN/ESRFET#extended"
   } ]
 }, {
   "@id" : "_:genid39",
@@ -1699,15 +1697,6 @@
   } ]
 }, {
   "@id" : "_:genid390",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#macro_sample_spatial_resolution"
-  } ]
-}, {
-  "@id" : "_:genid392",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
@@ -1720,10 +1709,12 @@
       "@id" : "_:genid396"
     }, {
       "@id" : "_:genid394"
+    }, {
+      "@id" : "_:genid392"
     } ]
   } ]
 }, {
-  "@id" : "_:genid394",
+  "@id" : "_:genid392",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
@@ -1732,13 +1723,22 @@
     "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
-  "@id" : "_:genid396",
+  "@id" : "_:genid394",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"
+    "@id" : "https://w3id.org/PaN/ESRFET#atomic_core_excitation"
+  } ]
+}, {
+  "@id" : "_:genid396",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
   } ]
 }, {
   "@id" : "_:genid398",
@@ -1747,7 +1747,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#scanning_imaging"
+    "@id" : "https://w3id.org/PaN/ESRFET#near_edge"
   } ]
 }, {
   "@id" : "_:genid400",
@@ -1756,7 +1756,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#micro_sample_spatial_resolution"
+    "@id" : "https://w3id.org/PaN/ESRFET#macro_sample_spatial_resolution"
   } ]
 }, {
   "@id" : "_:genid402",
@@ -1764,8 +1764,6 @@
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
-    }, {
-      "@id" : "_:genid414"
     }, {
       "@id" : "_:genid412"
     }, {
@@ -1794,7 +1792,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
+    "@id" : "https://w3id.org/PaN/ESRFET#atomic_core_excitation"
   } ]
 }, {
   "@id" : "_:genid408",
@@ -1803,7 +1801,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#photon_energy"
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
   } ]
 }, {
   "@id" : "_:genid41",
@@ -1818,10 +1816,10 @@
   "@id" : "_:genid410",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
+    "@id" : "https://w3id.org/PaN/ESRFET#macro_sample_spatial_resolution"
   } ]
 }, {
   "@id" : "_:genid412",
@@ -1830,35 +1828,26 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#scanning_imaging"
+    "@id" : "https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy"
   } ]
 }, {
   "@id" : "_:genid414",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#micro_sample_spatial_resolution"
-  } ]
-}, {
-  "@id" : "_:genid416",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
-    }, {
-      "@id" : "_:genid424"
     }, {
       "@id" : "_:genid422"
     }, {
       "@id" : "_:genid420"
     }, {
       "@id" : "_:genid418"
+    }, {
+      "@id" : "_:genid416"
     } ]
   } ]
 }, {
-  "@id" : "_:genid418",
+  "@id" : "_:genid416",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
@@ -1867,7 +1856,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
-  "@id" : "_:genid420",
+  "@id" : "_:genid418",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
@@ -1876,7 +1865,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"
   } ]
 }, {
-  "@id" : "_:genid422",
+  "@id" : "_:genid420",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
@@ -1885,22 +1874,20 @@
     "@id" : "https://w3id.org/PaN/ESRFET#scanning_imaging"
   } ]
 }, {
-  "@id" : "_:genid424",
+  "@id" : "_:genid422",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#nano_sample_spatial_resolution"
+    "@id" : "https://w3id.org/PaN/ESRFET#macro_sample_spatial_resolution"
   } ]
 }, {
-  "@id" : "_:genid426",
+  "@id" : "_:genid424",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
-    }, {
-      "@id" : "_:genid438"
     }, {
       "@id" : "_:genid436"
     }, {
@@ -1911,16 +1898,27 @@
       "@id" : "_:genid430"
     }, {
       "@id" : "_:genid428"
+    }, {
+      "@id" : "_:genid426"
     } ]
   } ]
 }, {
-  "@id" : "_:genid428",
+  "@id" : "_:genid426",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+  } ]
+}, {
+  "@id" : "_:genid428",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
   } ]
 }, {
   "@id" : "_:genid43",
@@ -1936,10 +1934,10 @@
   "@id" : "_:genid430",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_energy"
   } ]
 }, {
   "@id" : "_:genid432",
@@ -1948,19 +1946,10 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#photon_energy"
-  } ]
-}, {
-  "@id" : "_:genid434",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
   } ]
 }, {
-  "@id" : "_:genid436",
+  "@id" : "_:genid434",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
@@ -1969,22 +1958,20 @@
     "@id" : "https://w3id.org/PaN/ESRFET#scanning_imaging"
   } ]
 }, {
-  "@id" : "_:genid438",
+  "@id" : "_:genid436",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#nano_sample_spatial_resolution"
+    "@id" : "https://w3id.org/PaN/ESRFET#macro_sample_spatial_resolution"
   } ]
 }, {
-  "@id" : "_:genid440",
+  "@id" : "_:genid438",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
-    }, {
-      "@id" : "_:genid450"
     }, {
       "@id" : "_:genid448"
     }, {
@@ -1993,19 +1980,12 @@
       "@id" : "_:genid444"
     }, {
       "@id" : "_:genid442"
+    }, {
+      "@id" : "_:genid440"
     } ]
   } ]
 }, {
-  "@id" : "_:genid442",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input_property"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#unmodified_beam"
-  } ]
-}, {
-  "@id" : "_:genid444",
+  "@id" : "_:genid440",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
@@ -2014,22 +1994,40 @@
     "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
-  "@id" : "_:genid446",
+  "@id" : "_:genid442",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#transmission"
+    "@id" : "https://w3id.org/PaN/ESRFET#atomic_core_excitation"
+  } ]
+}, {
+  "@id" : "_:genid444",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
+  } ]
+}, {
+  "@id" : "_:genid446",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#micro_sample_spatial_resolution"
   } ]
 }, {
   "@id" : "_:genid448",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#refraction"
+    "@id" : "https://w3id.org/PaN/ESRFET#extended"
   } ]
 }, {
   "@id" : "_:genid45",
@@ -2042,21 +2040,10 @@
   } ]
 }, {
   "@id" : "_:genid450",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#imaging"
-  } ]
-}, {
-  "@id" : "_:genid452",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
-    }, {
-      "@id" : "_:genid462"
     }, {
       "@id" : "_:genid460"
     }, {
@@ -2065,19 +2052,12 @@
       "@id" : "_:genid456"
     }, {
       "@id" : "_:genid454"
+    }, {
+      "@id" : "_:genid452"
     } ]
   } ]
 }, {
-  "@id" : "_:genid454",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input_property"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#unmodified_beam"
-  } ]
-}, {
-  "@id" : "_:genid456",
+  "@id" : "_:genid452",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
@@ -2086,48 +2066,61 @@
     "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
+  "@id" : "_:genid454",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#atomic_core_excitation"
+  } ]
+}, {
+  "@id" : "_:genid456",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
+  } ]
+}, {
   "@id" : "_:genid458",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#transmission"
-  } ]
-}, {
-  "@id" : "_:genid460",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#refraction"
-  } ]
-}, {
-  "@id" : "_:genid462",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#tomography"
+    "@id" : "https://w3id.org/PaN/ESRFET#near_edge"
   } ]
 }, {
-  "@id" : "_:genid464",
+  "@id" : "_:genid460",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#micro_sample_spatial_resolution"
+  } ]
+}, {
+  "@id" : "_:genid462",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid472"
     }, {
       "@id" : "_:genid470"
     }, {
       "@id" : "_:genid468"
     }, {
       "@id" : "_:genid466"
+    }, {
+      "@id" : "_:genid464"
     } ]
   } ]
 }, {
-  "@id" : "_:genid466",
+  "@id" : "_:genid464",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
@@ -2136,13 +2129,22 @@
     "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
-  "@id" : "_:genid468",
+  "@id" : "_:genid466",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#refraction"
+    "@id" : "https://w3id.org/PaN/ESRFET#atomic_core_excitation"
+  } ]
+}, {
+  "@id" : "_:genid468",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
   } ]
 }, {
   "@id" : "_:genid47",
@@ -2169,75 +2171,10 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#imaging"
+    "@id" : "https://w3id.org/PaN/ESRFET#micro_sample_spatial_resolution"
   } ]
 }, {
   "@id" : "_:genid472",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
-    }, {
-      "@id" : "_:genid484"
-    }, {
-      "@id" : "_:genid482"
-    }, {
-      "@id" : "_:genid480"
-    }, {
-      "@id" : "_:genid478"
-    }, {
-      "@id" : "_:genid476"
-    }, {
-      "@id" : "_:genid474"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid474",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
-  } ]
-}, {
-  "@id" : "_:genid476",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
-  } ]
-}, {
-  "@id" : "_:genid478",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#atomic_core_excitation"
-  } ]
-}, {
-  "@id" : "_:genid480",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
-  } ]
-}, {
-  "@id" : "_:genid482",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#partial_photon_energy_window"
-  } ]
-}, {
-  "@id" : "_:genid484",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
@@ -2246,11 +2183,65 @@
     "@id" : "https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy"
   } ]
 }, {
-  "@id" : "_:genid486",
+  "@id" : "_:genid474",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid482"
+    }, {
+      "@id" : "_:genid480"
+    }, {
+      "@id" : "_:genid478"
+    }, {
+      "@id" : "_:genid476"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid476",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+  } ]
+}, {
+  "@id" : "_:genid478",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"
+  } ]
+}, {
+  "@id" : "_:genid480",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#scanning_imaging"
+  } ]
+}, {
+  "@id" : "_:genid482",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#micro_sample_spatial_resolution"
+  } ]
+}, {
+  "@id" : "_:genid484",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid496"
     }, {
       "@id" : "_:genid494"
     }, {
@@ -2259,16 +2250,27 @@
       "@id" : "_:genid490"
     }, {
       "@id" : "_:genid488"
+    }, {
+      "@id" : "_:genid486"
     } ]
   } ]
 }, {
-  "@id" : "_:genid488",
+  "@id" : "_:genid486",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#charged_particles"
+    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+  } ]
+}, {
+  "@id" : "_:genid488",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
   } ]
 }, {
   "@id" : "_:genid49",
@@ -2283,10 +2285,10 @@
   "@id" : "_:genid490",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_energy"
   } ]
 }, {
   "@id" : "_:genid492",
@@ -2295,39 +2297,43 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#photon_energy"
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
   } ]
 }, {
   "@id" : "_:genid494",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
+    "@id" : "https://w3id.org/PaN/ESRFET#scanning_imaging"
   } ]
 }, {
   "@id" : "_:genid496",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#micro_sample_spatial_resolution"
+  } ]
+}, {
+  "@id" : "_:genid498",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
     }, {
+      "@id" : "_:genid508"
+    }, {
+      "@id" : "_:genid506"
+    }, {
+      "@id" : "_:genid504"
+    }, {
       "@id" : "_:genid502"
     }, {
       "@id" : "_:genid500"
-    }, {
-      "@id" : "_:genid498"
     } ]
-  } ]
-}, {
-  "@id" : "_:genid498",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
   "@id" : "_:genid5",
@@ -2342,55 +2348,46 @@
   "@id" : "_:genid500",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"
-  } ]
-}, {
-  "@id" : "_:genid502",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#scanning_imaging"
-  } ]
-}, {
-  "@id" : "_:genid504",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
-    }, {
-      "@id" : "_:genid514"
-    }, {
-      "@id" : "_:genid512"
-    }, {
-      "@id" : "_:genid510"
-    }, {
-      "@id" : "_:genid508"
-    }, {
-      "@id" : "_:genid506"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid506",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
-  "@id" : "_:genid508",
+  "@id" : "_:genid502",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
+    "@id" : "https://w3id.org/PaN/ESRFET#atomic_core_excitation"
+  } ]
+}, {
+  "@id" : "_:genid504",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
+  } ]
+}, {
+  "@id" : "_:genid506",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#nano_sample_spatial_resolution"
+  } ]
+}, {
+  "@id" : "_:genid508",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#extended"
   } ]
 }, {
   "@id" : "_:genid51",
@@ -2403,15 +2400,42 @@
   } ]
 }, {
   "@id" : "_:genid510",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#photon_energy"
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid520"
+    }, {
+      "@id" : "_:genid518"
+    }, {
+      "@id" : "_:genid516"
+    }, {
+      "@id" : "_:genid514"
+    }, {
+      "@id" : "_:genid512"
+    } ]
   } ]
 }, {
   "@id" : "_:genid512",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+  } ]
+}, {
+  "@id" : "_:genid514",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#atomic_core_excitation"
+  } ]
+}, {
+  "@id" : "_:genid516",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
@@ -2420,86 +2444,67 @@
     "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
   } ]
 }, {
-  "@id" : "_:genid514",
+  "@id" : "_:genid518",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#scanning_imaging"
-  } ]
-}, {
-  "@id" : "_:genid516",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
-    }, {
-      "@id" : "_:genid522"
-    }, {
-      "@id" : "_:genid520"
-    }, {
-      "@id" : "_:genid518"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid518",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+    "@id" : "https://w3id.org/PaN/ESRFET#near_edge"
   } ]
 }, {
   "@id" : "_:genid520",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"
+    "@id" : "https://w3id.org/PaN/ESRFET#nano_sample_spatial_resolution"
   } ]
 }, {
   "@id" : "_:genid522",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#large_length_scales"
-  } ]
-}, {
-  "@id" : "_:genid524",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid532"
     }, {
       "@id" : "_:genid530"
     }, {
       "@id" : "_:genid528"
     }, {
       "@id" : "_:genid526"
+    }, {
+      "@id" : "_:genid524"
     } ]
   } ]
 }, {
-  "@id" : "_:genid526",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_type"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#single_crystal_sample"
-  } ]
-}, {
-  "@id" : "_:genid528",
+  "@id" : "_:genid524",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+  } ]
+}, {
+  "@id" : "_:genid526",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#atomic_core_excitation"
+  } ]
+}, {
+  "@id" : "_:genid528",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
   } ]
 }, {
   "@id" : "_:genid53",
@@ -2514,21 +2519,26 @@
   "@id" : "_:genid530",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"
+    "@id" : "https://w3id.org/PaN/ESRFET#nano_sample_spatial_resolution"
   } ]
 }, {
   "@id" : "_:genid532",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy"
+  } ]
+}, {
+  "@id" : "_:genid534",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
-    }, {
-      "@id" : "_:genid546"
-    }, {
-      "@id" : "_:genid544"
     }, {
       "@id" : "_:genid542"
     }, {
@@ -2537,12 +2547,10 @@
       "@id" : "_:genid538"
     }, {
       "@id" : "_:genid536"
-    }, {
-      "@id" : "_:genid534"
     } ]
   } ]
 }, {
-  "@id" : "_:genid534",
+  "@id" : "_:genid536",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
@@ -2551,22 +2559,13 @@
     "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
-  "@id" : "_:genid536",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
-  } ]
-}, {
   "@id" : "_:genid538",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#atomic_core_excitation"
+    "@id" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"
   } ]
 }, {
   "@id" : "_:genid54",
@@ -2581,54 +2580,42 @@
   "@id" : "_:genid540",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#photon_energy"
-  } ]
-}, {
-  "@id" : "_:genid542",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
-  } ]
-}, {
-  "@id" : "_:genid544",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#scanning_imaging"
   } ]
 }, {
-  "@id" : "_:genid546",
+  "@id" : "_:genid542",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_incident_energies"
+    "@id" : "https://w3id.org/PaN/ESRFET#nano_sample_spatial_resolution"
   } ]
 }, {
-  "@id" : "_:genid548",
+  "@id" : "_:genid544",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid556"
     }, {
       "@id" : "_:genid554"
     }, {
       "@id" : "_:genid552"
     }, {
       "@id" : "_:genid550"
+    }, {
+      "@id" : "_:genid548"
+    }, {
+      "@id" : "_:genid546"
     } ]
   } ]
 }, {
-  "@id" : "_:genid550",
+  "@id" : "_:genid546",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
@@ -2637,13 +2624,31 @@
     "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
-  "@id" : "_:genid552",
+  "@id" : "_:genid548",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
+  } ]
+}, {
+  "@id" : "_:genid550",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_energy"
+  } ]
+}, {
+  "@id" : "_:genid552",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
   } ]
 }, {
   "@id" : "_:genid554",
@@ -2652,28 +2657,34 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#serial_screening"
+    "@id" : "https://w3id.org/PaN/ESRFET#scanning_imaging"
   } ]
 }, {
   "@id" : "_:genid556",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#nano_sample_spatial_resolution"
+  } ]
+}, {
+  "@id" : "_:genid558",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
     }, {
-      "@id" : "_:genid560"
+      "@id" : "_:genid568"
     }, {
-      "@id" : "_:genid558"
+      "@id" : "_:genid566"
+    }, {
+      "@id" : "_:genid564"
+    }, {
+      "@id" : "_:genid562"
+    }, {
+      "@id" : "_:genid560"
     } ]
-  } ]
-}, {
-  "@id" : "_:genid558",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#electrons"
   } ]
 }, {
   "@id" : "_:genid56",
@@ -2688,37 +2699,28 @@
   "@id" : "_:genid560",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input_property"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#transmission"
+    "@id" : "https://w3id.org/PaN/ESRFET#unmodified_beam"
   } ]
 }, {
   "@id" : "_:genid562",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
-    }, {
-      "@id" : "_:genid572"
-    }, {
-      "@id" : "_:genid570"
-    }, {
-      "@id" : "_:genid568"
-    }, {
-      "@id" : "_:genid566"
-    }, {
-      "@id" : "_:genid564"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid564",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+  } ]
+}, {
+  "@id" : "_:genid564",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#transmission"
   } ]
 }, {
   "@id" : "_:genid566",
@@ -2727,57 +2729,46 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#total_electrons"
+    "@id" : "https://w3id.org/PaN/ESRFET#refraction"
   } ]
 }, {
   "@id" : "_:genid568",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#atomic_core_excitation"
-  } ]
-}, {
-  "@id" : "_:genid570",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#electron_count"
-  } ]
-}, {
-  "@id" : "_:genid572",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy"
+    "@id" : "https://w3id.org/PaN/ESRFET#imaging"
   } ]
 }, {
-  "@id" : "_:genid574",
+  "@id" : "_:genid570",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
-    }, {
-      "@id" : "_:genid586"
-    }, {
-      "@id" : "_:genid584"
-    }, {
-      "@id" : "_:genid582"
     }, {
       "@id" : "_:genid580"
     }, {
       "@id" : "_:genid578"
     }, {
       "@id" : "_:genid576"
+    }, {
+      "@id" : "_:genid574"
+    }, {
+      "@id" : "_:genid572"
     } ]
   } ]
 }, {
-  "@id" : "_:genid576",
+  "@id" : "_:genid572",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input_property"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#unmodified_beam"
+  } ]
+}, {
+  "@id" : "_:genid574",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
@@ -2786,13 +2777,22 @@
     "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
+  "@id" : "_:genid576",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#transmission"
+  } ]
+}, {
   "@id" : "_:genid578",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
+    "@id" : "https://w3id.org/PaN/ESRFET#refraction"
   } ]
 }, {
   "@id" : "_:genid58",
@@ -2807,62 +2807,71 @@
   "@id" : "_:genid580",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#atomic_core_excitation"
+    "@id" : "https://w3id.org/PaN/ESRFET#tomography"
   } ]
 }, {
   "@id" : "_:genid582",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid588"
+    }, {
+      "@id" : "_:genid586"
+    }, {
+      "@id" : "_:genid584"
+    } ]
   } ]
 }, {
   "@id" : "_:genid584",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#full_photon_energy_window"
+    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
   "@id" : "_:genid586",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy"
+    "@id" : "https://w3id.org/PaN/ESRFET#refraction"
   } ]
 }, {
   "@id" : "_:genid588",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#imaging"
+  } ]
+}, {
+  "@id" : "_:genid590",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid602"
+    }, {
+      "@id" : "_:genid600"
+    }, {
+      "@id" : "_:genid598"
     }, {
       "@id" : "_:genid596"
     }, {
       "@id" : "_:genid594"
     }, {
       "@id" : "_:genid592"
-    }, {
-      "@id" : "_:genid590"
     } ]
-  } ]
-}, {
-  "@id" : "_:genid590",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_type"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#chemical_solution"
   } ]
 }, {
   "@id" : "_:genid592",
@@ -2880,34 +2889,25 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
   } ]
 }, {
   "@id" : "_:genid596",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#detection_as_a_function_of_time"
+    "@id" : "https://w3id.org/PaN/ESRFET#atomic_core_excitation"
   } ]
 }, {
   "@id" : "_:genid598",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
-    }, {
-      "@id" : "_:genid608"
-    }, {
-      "@id" : "_:genid606"
-    }, {
-      "@id" : "_:genid604"
-    }, {
-      "@id" : "_:genid602"
-    }, {
-      "@id" : "_:genid600"
-    } ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
   } ]
 }, {
   "@id" : "_:genid60",
@@ -2931,22 +2931,47 @@
   "@id" : "_:genid600",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input_property"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#sample_incident_angle_smaller_than_critical_angle"
+    "@id" : "https://w3id.org/PaN/ESRFET#partial_photon_energy_window"
   } ]
 }, {
   "@id" : "_:genid602",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+    "@id" : "https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy"
   } ]
 }, {
   "@id" : "_:genid604",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid612"
+    }, {
+      "@id" : "_:genid610"
+    }, {
+      "@id" : "_:genid608"
+    }, {
+      "@id" : "_:genid606"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid606",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#charged_particles"
+  } ]
+}, {
+  "@id" : "_:genid608",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
@@ -2955,7 +2980,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
   } ]
 }, {
-  "@id" : "_:genid606",
+  "@id" : "_:genid610",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
@@ -2964,7 +2989,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#photon_energy"
   } ]
 }, {
-  "@id" : "_:genid608",
+  "@id" : "_:genid612",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
@@ -2973,21 +2998,21 @@
     "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
   } ]
 }, {
-  "@id" : "_:genid610",
+  "@id" : "_:genid614",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
     }, {
+      "@id" : "_:genid620"
+    }, {
+      "@id" : "_:genid618"
+    }, {
       "@id" : "_:genid616"
-    }, {
-      "@id" : "_:genid614"
-    }, {
-      "@id" : "_:genid612"
     } ]
   } ]
 }, {
-  "@id" : "_:genid612",
+  "@id" : "_:genid616",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
@@ -2996,36 +3021,13 @@
     "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
-  "@id" : "_:genid614",
+  "@id" : "_:genid618",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"
-  } ]
-}, {
-  "@id" : "_:genid616",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#ultra_large_length_scales"
-  } ]
-}, {
-  "@id" : "_:genid618",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
-    }, {
-      "@id" : "_:genid624"
-    }, {
-      "@id" : "_:genid622"
-    }, {
-      "@id" : "_:genid620"
-    } ]
   } ]
 }, {
   "@id" : "_:genid62",
@@ -3040,31 +3042,13 @@
   "@id" : "_:genid620",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#visual_spectrum"
+    "@id" : "https://w3id.org/PaN/ESRFET#scanning_imaging"
   } ]
 }, {
   "@id" : "_:genid622",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#micro_sample_spatial_resolution"
-  } ]
-}, {
-  "@id" : "_:genid624",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#full-field_imaging"
-  } ]
-}, {
-  "@id" : "_:genid626",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
@@ -3075,10 +3059,14 @@
       "@id" : "_:genid630"
     }, {
       "@id" : "_:genid628"
+    }, {
+      "@id" : "_:genid626"
+    }, {
+      "@id" : "_:genid624"
     } ]
   } ]
 }, {
-  "@id" : "_:genid628",
+  "@id" : "_:genid624",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
@@ -3087,22 +3075,40 @@
     "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
-  "@id" : "_:genid630",
+  "@id" : "_:genid626",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
   } ]
 }, {
-  "@id" : "_:genid632",
+  "@id" : "_:genid628",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#small_length_scales"
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_energy"
+  } ]
+}, {
+  "@id" : "_:genid630",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
+  } ]
+}, {
+  "@id" : "_:genid632",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#scanning_imaging"
   } ]
 }, {
   "@id" : "_:genid634",
@@ -3110,10 +3116,6 @@
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
-    }, {
-      "@id" : "_:genid644"
-    }, {
-      "@id" : "_:genid642"
     }, {
       "@id" : "_:genid640"
     }, {
@@ -3135,10 +3137,10 @@
   "@id" : "_:genid638",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_with_a_detector_type"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#wavelength_dispersive_detector"
+    "@id" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"
   } ]
 }, {
   "@id" : "_:genid64",
@@ -3153,45 +3155,36 @@
   "@id" : "_:genid640",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
+    "@id" : "https://w3id.org/PaN/ESRFET#large_length_scales"
   } ]
 }, {
   "@id" : "_:genid642",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#photon_energy"
-  } ]
-}, {
-  "@id" : "_:genid644",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
-  } ]
-}, {
-  "@id" : "_:genid646",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
     }, {
-      "@id" : "_:genid652"
-    }, {
-      "@id" : "_:genid650"
-    }, {
       "@id" : "_:genid648"
+    }, {
+      "@id" : "_:genid646"
+    }, {
+      "@id" : "_:genid644"
     } ]
   } ]
 }, {
-  "@id" : "_:genid648",
+  "@id" : "_:genid644",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_type"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#single_crystal_sample"
+  } ]
+}, {
+  "@id" : "_:genid646",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
@@ -3200,29 +3193,22 @@
     "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
-  "@id" : "_:genid650",
+  "@id" : "_:genid648",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#transmission"
+    "@id" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"
   } ]
 }, {
-  "@id" : "_:genid652",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#tomography"
-  } ]
-}, {
-  "@id" : "_:genid654",
+  "@id" : "_:genid650",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid664"
     }, {
       "@id" : "_:genid662"
     }, {
@@ -3231,10 +3217,14 @@
       "@id" : "_:genid658"
     }, {
       "@id" : "_:genid656"
+    }, {
+      "@id" : "_:genid654"
+    }, {
+      "@id" : "_:genid652"
     } ]
   } ]
 }, {
-  "@id" : "_:genid656",
+  "@id" : "_:genid652",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
@@ -3243,13 +3233,31 @@
     "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
-  "@id" : "_:genid658",
+  "@id" : "_:genid654",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
+  } ]
+}, {
+  "@id" : "_:genid656",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#atomic_core_excitation"
+  } ]
+}, {
+  "@id" : "_:genid658",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_energy"
   } ]
 }, {
   "@id" : "_:genid66",
@@ -3276,40 +3284,30 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#near_edge"
+    "@id" : "https://w3id.org/PaN/ESRFET#scanning_imaging"
   } ]
 }, {
   "@id" : "_:genid664",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_incident_energies"
+  } ]
+}, {
+  "@id" : "_:genid666",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
-    }, {
-      "@id" : "_:genid680"
-    }, {
-      "@id" : "_:genid678"
-    }, {
-      "@id" : "_:genid676"
-    }, {
-      "@id" : "_:genid674"
     }, {
       "@id" : "_:genid672"
     }, {
       "@id" : "_:genid670"
     }, {
       "@id" : "_:genid668"
-    }, {
-      "@id" : "_:genid666"
     } ]
-  } ]
-}, {
-  "@id" : "_:genid666",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
   "@id" : "_:genid668",
@@ -3318,43 +3316,46 @@
     "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#monochromatic_beam"
+    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
   "@id" : "_:genid670",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_with_a_detector_type"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#analyzer_crystal"
+    "@id" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"
   } ]
 }, {
   "@id" : "_:genid672",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#transmission"
+    "@id" : "https://w3id.org/PaN/ESRFET#serial_screening"
   } ]
 }, {
   "@id" : "_:genid674",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#refraction"
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid678"
+    }, {
+      "@id" : "_:genid676"
+    } ]
   } ]
 }, {
   "@id" : "_:genid676",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#diffusion"
+    "@id" : "https://w3id.org/PaN/ESRFET#electrons"
   } ]
 }, {
   "@id" : "_:genid678",
@@ -3363,7 +3364,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"
+    "@id" : "https://w3id.org/PaN/ESRFET#transmission"
   } ]
 }, {
   "@id" : "_:genid68",
@@ -3376,15 +3377,6 @@
   } ]
 }, {
   "@id" : "_:genid680",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#tomography"
-  } ]
-}, {
-  "@id" : "_:genid682",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
@@ -3397,16 +3389,27 @@
       "@id" : "_:genid686"
     }, {
       "@id" : "_:genid684"
+    }, {
+      "@id" : "_:genid682"
     } ]
   } ]
 }, {
-  "@id" : "_:genid684",
+  "@id" : "_:genid682",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+  } ]
+}, {
+  "@id" : "_:genid684",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#total_electrons"
   } ]
 }, {
   "@id" : "_:genid686",
@@ -3424,7 +3427,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
+    "@id" : "https://w3id.org/PaN/ESRFET#electron_count"
   } ]
 }, {
   "@id" : "_:genid690",
@@ -3441,6 +3444,14 @@
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid704"
+    }, {
+      "@id" : "_:genid702"
+    }, {
+      "@id" : "_:genid700"
+    }, {
+      "@id" : "_:genid698"
     }, {
       "@id" : "_:genid696"
     }, {
@@ -3460,28 +3471,19 @@
   "@id" : "_:genid696",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#laminography"
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
   } ]
 }, {
   "@id" : "_:genid698",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
-    }, {
-      "@id" : "_:genid708"
-    }, {
-      "@id" : "_:genid706"
-    }, {
-      "@id" : "_:genid704"
-    }, {
-      "@id" : "_:genid702"
-    }, {
-      "@id" : "_:genid700"
-    } ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#atomic_core_excitation"
   } ]
 }, {
   "@id" : "_:genid7",
@@ -3505,67 +3507,56 @@
   "@id" : "_:genid700",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
   } ]
 }, {
   "@id" : "_:genid702",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
+    "@id" : "https://w3id.org/PaN/ESRFET#full_photon_energy_window"
   } ]
 }, {
   "@id" : "_:genid704",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#photon_energy"
+    "@id" : "https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy"
   } ]
 }, {
   "@id" : "_:genid706",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
-  } ]
-}, {
-  "@id" : "_:genid708",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#high_detected_photon_energy_resolution"
-  } ]
-}, {
-  "@id" : "_:genid710",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
     }, {
-      "@id" : "_:genid720"
-    }, {
-      "@id" : "_:genid718"
-    }, {
-      "@id" : "_:genid716"
-    }, {
       "@id" : "_:genid714"
     }, {
       "@id" : "_:genid712"
+    }, {
+      "@id" : "_:genid710"
+    }, {
+      "@id" : "_:genid708"
     } ]
   } ]
 }, {
-  "@id" : "_:genid712",
+  "@id" : "_:genid708",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_type"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#chemical_solution"
+  } ]
+}, {
+  "@id" : "_:genid710",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
@@ -3574,31 +3565,49 @@
     "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
-  "@id" : "_:genid714",
+  "@id" : "_:genid712",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
+    "@id" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"
+  } ]
+}, {
+  "@id" : "_:genid714",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#detection_as_a_function_of_time"
   } ]
 }, {
   "@id" : "_:genid716",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#photon_energy"
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid726"
+    }, {
+      "@id" : "_:genid724"
+    }, {
+      "@id" : "_:genid722"
+    }, {
+      "@id" : "_:genid720"
+    }, {
+      "@id" : "_:genid718"
+    } ]
   } ]
 }, {
   "@id" : "_:genid718",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input_property"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
+    "@id" : "https://w3id.org/PaN/ESRFET#sample_incident_angle_smaller_than_critical_angle"
   } ]
 }, {
   "@id" : "_:genid72",
@@ -3622,44 +3631,54 @@
   "@id" : "_:genid720",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#tomography"
+    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
   "@id" : "_:genid722",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
+  } ]
+}, {
+  "@id" : "_:genid724",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_energy"
+  } ]
+}, {
+  "@id" : "_:genid726",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
+  } ]
+}, {
+  "@id" : "_:genid728",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
-    }, {
-      "@id" : "_:genid736"
     }, {
       "@id" : "_:genid734"
     }, {
       "@id" : "_:genid732"
     }, {
       "@id" : "_:genid730"
-    }, {
-      "@id" : "_:genid728"
-    }, {
-      "@id" : "_:genid726"
-    }, {
-      "@id" : "_:genid724"
     } ]
   } ]
 }, {
-  "@id" : "_:genid724",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input_property"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#speckle_pattern"
-  } ]
-}, {
-  "@id" : "_:genid726",
+  "@id" : "_:genid730",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
@@ -3668,69 +3687,45 @@
     "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
-  "@id" : "_:genid728",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#transmission"
-  } ]
-}, {
-  "@id" : "_:genid730",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#refraction"
-  } ]
-}, {
   "@id" : "_:genid732",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#diffusion"
+    "@id" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"
   } ]
 }, {
   "@id" : "_:genid734",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#simultaneous_reference"
+    "@id" : "https://w3id.org/PaN/ESRFET#ultra_large_length_scales"
   } ]
 }, {
   "@id" : "_:genid736",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#imaging"
-  } ]
-}, {
-  "@id" : "_:genid738",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
     }, {
-      "@id" : "_:genid750"
-    }, {
-      "@id" : "_:genid748"
-    }, {
-      "@id" : "_:genid746"
-    }, {
-      "@id" : "_:genid744"
-    }, {
       "@id" : "_:genid742"
     }, {
       "@id" : "_:genid740"
+    }, {
+      "@id" : "_:genid738"
     } ]
+  } ]
+}, {
+  "@id" : "_:genid738",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#visual_spectrum"
   } ]
 }, {
   "@id" : "_:genid74",
@@ -3745,13 +3740,36 @@
   "@id" : "_:genid740",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input_property"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#grating"
+    "@id" : "https://w3id.org/PaN/ESRFET#micro_sample_spatial_resolution"
   } ]
 }, {
   "@id" : "_:genid742",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#full-field_imaging"
+  } ]
+}, {
+  "@id" : "_:genid744",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid750"
+    }, {
+      "@id" : "_:genid748"
+    }, {
+      "@id" : "_:genid746"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid746",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
@@ -3760,40 +3778,22 @@
     "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
-  "@id" : "_:genid744",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#transmission"
-  } ]
-}, {
-  "@id" : "_:genid746",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#refraction"
-  } ]
-}, {
   "@id" : "_:genid748",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#diffusion"
+    "@id" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"
   } ]
 }, {
   "@id" : "_:genid750",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#tomography"
+    "@id" : "https://w3id.org/PaN/ESRFET#small_length_scales"
   } ]
 }, {
   "@id" : "_:genid752",
@@ -3801,8 +3801,6 @@
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
-    }, {
-      "@id" : "_:genid764"
     }, {
       "@id" : "_:genid762"
     }, {
@@ -3819,19 +3817,19 @@
   "@id" : "_:genid754",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input_property"
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#unmodified_beam"
+    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
   "@id" : "_:genid756",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_with_a_detector_type"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+    "@id" : "https://w3id.org/PaN/ESRFET#wavelength_dispersive_detector"
   } ]
 }, {
   "@id" : "_:genid758",
@@ -3840,7 +3838,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#transmission"
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
   } ]
 }, {
   "@id" : "_:genid76",
@@ -3855,13 +3853,54 @@
   "@id" : "_:genid760",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#refraction"
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_energy"
   } ]
 }, {
   "@id" : "_:genid762",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
+  } ]
+}, {
+  "@id" : "_:genid764",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid770"
+    }, {
+      "@id" : "_:genid768"
+    }, {
+      "@id" : "_:genid766"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid766",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+  } ]
+}, {
+  "@id" : "_:genid768",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#transmission"
+  } ]
+}, {
+  "@id" : "_:genid770",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
@@ -3870,16 +3909,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#tomography"
   } ]
 }, {
-  "@id" : "_:genid764",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_sample_to_detector_distance"
-  } ]
-}, {
-  "@id" : "_:genid766",
+  "@id" : "_:genid772",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
@@ -3892,25 +3922,10 @@
       "@id" : "_:genid776"
     }, {
       "@id" : "_:genid774"
-    }, {
-      "@id" : "_:genid772"
-    }, {
-      "@id" : "_:genid770"
-    }, {
-      "@id" : "_:genid768"
     } ]
   } ]
 }, {
-  "@id" : "_:genid768",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input_property"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#unmodified_beam"
-  } ]
-}, {
-  "@id" : "_:genid770",
+  "@id" : "_:genid774",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
@@ -3919,40 +3934,22 @@
     "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
-  "@id" : "_:genid772",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#transmission"
-  } ]
-}, {
-  "@id" : "_:genid774",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#refraction"
-  } ]
-}, {
   "@id" : "_:genid776",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#tomography"
+    "@id" : "https://w3id.org/PaN/ESRFET#atomic_core_excitation"
   } ]
 }, {
   "@id" : "_:genid778",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#nano_sample_spatial_resolution"
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
   } ]
 }, {
   "@id" : "_:genid78",
@@ -3970,7 +3967,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_sample_to_detector_distance"
+    "@id" : "https://w3id.org/PaN/ESRFET#near_edge"
   } ]
 }, {
   "@id" : "_:genid782",
@@ -3978,6 +3975,14 @@
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid798"
+    }, {
+      "@id" : "_:genid796"
+    }, {
+      "@id" : "_:genid794"
+    }, {
+      "@id" : "_:genid792"
     }, {
       "@id" : "_:genid790"
     }, {
@@ -4001,13 +4006,31 @@
   "@id" : "_:genid786",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#monochromatic_beam"
+  } ]
+}, {
+  "@id" : "_:genid788",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_with_a_detector_type"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#analyzer_crystal"
+  } ]
+}, {
+  "@id" : "_:genid790",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#transmission"
   } ]
 }, {
-  "@id" : "_:genid788",
+  "@id" : "_:genid792",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
@@ -4016,53 +4039,31 @@
     "@id" : "https://w3id.org/PaN/ESRFET#refraction"
   } ]
 }, {
-  "@id" : "_:genid790",
+  "@id" : "_:genid794",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#diffusion"
+  } ]
+}, {
+  "@id" : "_:genid796",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"
+  } ]
+}, {
+  "@id" : "_:genid798",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#tomography"
-  } ]
-}, {
-  "@id" : "_:genid792",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
-    }, {
-      "@id" : "_:genid794"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid794",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
-  } ]
-}, {
-  "@id" : "_:genid796",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
-    }, {
-      "@id" : "_:genid800"
-    }, {
-      "@id" : "_:genid798"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid798",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
   "@id" : "_:genid80",
@@ -4075,88 +4076,40 @@
   } ]
 }, {
   "@id" : "_:genid800",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#tomography"
-  } ]
-}, {
-  "@id" : "_:genid802",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
     }, {
+      "@id" : "_:genid808"
+    }, {
       "@id" : "_:genid806"
     }, {
       "@id" : "_:genid804"
+    }, {
+      "@id" : "_:genid802"
     } ]
+  } ]
+}, {
+  "@id" : "_:genid802",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
   "@id" : "_:genid804",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+    "@id" : "https://w3id.org/PaN/ESRFET#atomic_core_excitation"
   } ]
 }, {
   "@id" : "_:genid806",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"
-  } ]
-}, {
-  "@id" : "_:genid808",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
-    }, {
-      "@id" : "_:genid816"
-    }, {
-      "@id" : "_:genid814"
-    }, {
-      "@id" : "_:genid812"
-    }, {
-      "@id" : "_:genid810"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid810",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
-  } ]
-}, {
-  "@id" : "_:genid812",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
-  } ]
-}, {
-  "@id" : "_:genid814",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#photon_energy"
-  } ]
-}, {
-  "@id" : "_:genid816",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
@@ -4165,18 +4118,70 @@
     "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
   } ]
 }, {
-  "@id" : "_:genid818",
+  "@id" : "_:genid808",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy"
+  } ]
+}, {
+  "@id" : "_:genid810",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid814"
+    }, {
+      "@id" : "_:genid812"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid812",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+  } ]
+}, {
+  "@id" : "_:genid814",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#laminography"
+  } ]
+}, {
+  "@id" : "_:genid816",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid826"
     }, {
       "@id" : "_:genid824"
     }, {
       "@id" : "_:genid822"
     }, {
       "@id" : "_:genid820"
+    }, {
+      "@id" : "_:genid818"
     } ]
+  } ]
+}, {
+  "@id" : "_:genid818",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
   "@id" : "_:genid82",
@@ -4191,90 +4196,58 @@
   "@id" : "_:genid820",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_type"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#powder_sample"
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
   } ]
 }, {
   "@id" : "_:genid822",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_energy"
   } ]
 }, {
   "@id" : "_:genid824",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
   } ]
 }, {
   "@id" : "_:genid826",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
-    }, {
-      "@id" : "_:genid830"
-    }, {
-      "@id" : "_:genid828"
-    } ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#high_detected_photon_energy_resolution"
   } ]
 }, {
   "@id" : "_:genid828",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
-  } ]
-}, {
-  "@id" : "_:genid830",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#reflection"
-  } ]
-}, {
-  "@id" : "_:genid832",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
-    }, {
-      "@id" : "_:genid844"
-    }, {
-      "@id" : "_:genid842"
-    }, {
-      "@id" : "_:genid840"
     }, {
       "@id" : "_:genid838"
     }, {
       "@id" : "_:genid836"
     }, {
       "@id" : "_:genid834"
+    }, {
+      "@id" : "_:genid832"
+    }, {
+      "@id" : "_:genid830"
     } ]
   } ]
 }, {
-  "@id" : "_:genid834",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input_property"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#speckle_pattern"
-  } ]
-}, {
-  "@id" : "_:genid836",
+  "@id" : "_:genid830",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
@@ -4283,13 +4256,40 @@
     "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
-  "@id" : "_:genid838",
+  "@id" : "_:genid832",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#transmission"
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
+  } ]
+}, {
+  "@id" : "_:genid834",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_energy"
+  } ]
+}, {
+  "@id" : "_:genid836",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
+  } ]
+}, {
+  "@id" : "_:genid838",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#tomography"
   } ]
 }, {
   "@id" : "_:genid84",
@@ -4311,41 +4311,10 @@
   } ]
 }, {
   "@id" : "_:genid840",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#refraction"
-  } ]
-}, {
-  "@id" : "_:genid842",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#diffusion"
-  } ]
-}, {
-  "@id" : "_:genid844",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#imaging"
-  } ]
-}, {
-  "@id" : "_:genid846",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
-    }, {
-      "@id" : "_:genid858"
-    }, {
-      "@id" : "_:genid856"
     }, {
       "@id" : "_:genid854"
     }, {
@@ -4354,10 +4323,16 @@
       "@id" : "_:genid850"
     }, {
       "@id" : "_:genid848"
+    }, {
+      "@id" : "_:genid846"
+    }, {
+      "@id" : "_:genid844"
+    }, {
+      "@id" : "_:genid842"
     } ]
   } ]
 }, {
-  "@id" : "_:genid848",
+  "@id" : "_:genid842",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input_property"
@@ -4366,7 +4341,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#speckle_pattern"
   } ]
 }, {
-  "@id" : "_:genid850",
+  "@id" : "_:genid844",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
@@ -4375,7 +4350,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
-  "@id" : "_:genid852",
+  "@id" : "_:genid846",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
@@ -4384,7 +4359,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#transmission"
   } ]
 }, {
-  "@id" : "_:genid854",
+  "@id" : "_:genid848",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
@@ -4393,7 +4368,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#refraction"
   } ]
 }, {
-  "@id" : "_:genid856",
+  "@id" : "_:genid850",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
@@ -4402,13 +4377,51 @@
     "@id" : "https://w3id.org/PaN/ESRFET#diffusion"
   } ]
 }, {
-  "@id" : "_:genid858",
+  "@id" : "_:genid852",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#tomography"
+    "@id" : "https://w3id.org/PaN/ESRFET#simultaneous_reference"
+  } ]
+}, {
+  "@id" : "_:genid854",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#imaging"
+  } ]
+}, {
+  "@id" : "_:genid856",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid868"
+    }, {
+      "@id" : "_:genid866"
+    }, {
+      "@id" : "_:genid864"
+    }, {
+      "@id" : "_:genid862"
+    }, {
+      "@id" : "_:genid860"
+    }, {
+      "@id" : "_:genid858"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid858",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input_property"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#grating"
   } ]
 }, {
   "@id" : "_:genid86",
@@ -4422,44 +4435,6 @@
 }, {
   "@id" : "_:genid860",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onClass" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#detected_photon_energy_window"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
-  } ]
-}, {
-  "@id" : "_:genid861",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
-    }, {
-      "@id" : "_:genid869"
-    }, {
-      "@id" : "_:genid867"
-    }, {
-      "@id" : "_:genid865"
-    }, {
-      "@id" : "_:genid863"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid863",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_type"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#polycrystalline_sample"
-  } ]
-}, {
-  "@id" : "_:genid865",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
   } ],
@@ -4467,16 +4442,34 @@
     "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
   } ]
 }, {
-  "@id" : "_:genid867",
+  "@id" : "_:genid862",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"
+    "@id" : "https://w3id.org/PaN/ESRFET#transmission"
   } ]
 }, {
-  "@id" : "_:genid869",
+  "@id" : "_:genid864",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#refraction"
+  } ]
+}, {
+  "@id" : "_:genid866",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#diffusion"
+  } ]
+}, {
+  "@id" : "_:genid868",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
@@ -4485,36 +4478,60 @@
     "@id" : "https://w3id.org/PaN/ESRFET#tomography"
   } ]
 }, {
-  "@id" : "_:genid871",
-  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
-  "http://www.w3.org/2002/07/owl#members" : [ {
+  "@id" : "_:genid870",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
-      "@id" : "https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected"
+      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
     }, {
-      "@id" : "https://w3id.org/PaN/ESRFET#detected_cascade_of_events_property"
+      "@id" : "_:genid882"
     }, {
-      "@id" : "https://w3id.org/PaN/ESRFET#detector_type"
+      "@id" : "_:genid880"
     }, {
-      "@id" : "https://w3id.org/PaN/ESRFET#sample_input"
+      "@id" : "_:genid878"
     }, {
-      "@id" : "https://w3id.org/PaN/ESRFET#sample_input_property"
+      "@id" : "_:genid876"
     }, {
-      "@id" : "https://w3id.org/PaN/ESRFET#sample_type"
+      "@id" : "_:genid874"
     }, {
-      "@id" : "https://w3id.org/PaN/ESRFET#space_time"
+      "@id" : "_:genid872"
     } ]
   } ]
 }, {
-  "@id" : "_:genid879",
-  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
-  "http://www.w3.org/2002/07/owl#members" : [ {
-    "@list" : [ {
-      "@id" : "https://w3id.org/PaN/ESRFET#full_photon_energy_window"
-    }, {
-      "@id" : "https://w3id.org/PaN/ESRFET#narrow_photon_energy_window"
-    }, {
-      "@id" : "https://w3id.org/PaN/ESRFET#partial_photon_energy_window"
-    } ]
+  "@id" : "_:genid872",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input_property"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#unmodified_beam"
+  } ]
+}, {
+  "@id" : "_:genid874",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+  } ]
+}, {
+  "@id" : "_:genid876",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#transmission"
+  } ]
+}, {
+  "@id" : "_:genid878",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#refraction"
   } ]
 }, {
   "@id" : "_:genid88",
@@ -4524,6 +4541,109 @@
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+  } ]
+}, {
+  "@id" : "_:genid880",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#tomography"
+  } ]
+}, {
+  "@id" : "_:genid882",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_sample_to_detector_distance"
+  } ]
+}, {
+  "@id" : "_:genid884",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid898"
+    }, {
+      "@id" : "_:genid896"
+    }, {
+      "@id" : "_:genid894"
+    }, {
+      "@id" : "_:genid892"
+    }, {
+      "@id" : "_:genid890"
+    }, {
+      "@id" : "_:genid888"
+    }, {
+      "@id" : "_:genid886"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid886",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input_property"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#unmodified_beam"
+  } ]
+}, {
+  "@id" : "_:genid888",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+  } ]
+}, {
+  "@id" : "_:genid890",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#transmission"
+  } ]
+}, {
+  "@id" : "_:genid892",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#refraction"
+  } ]
+}, {
+  "@id" : "_:genid894",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#tomography"
+  } ]
+}, {
+  "@id" : "_:genid896",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#nano_sample_spatial_resolution"
+  } ]
+}, {
+  "@id" : "_:genid898",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_sample_to_detector_distance"
   } ]
 }, {
   "@id" : "_:genid9",
@@ -4544,6 +4664,107 @@
     "@id" : "https://w3id.org/PaN/ESRFET#atomic_core_excitation"
   } ]
 }, {
+  "@id" : "_:genid900",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid908"
+    }, {
+      "@id" : "_:genid906"
+    }, {
+      "@id" : "_:genid904"
+    }, {
+      "@id" : "_:genid902"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid902",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+  } ]
+}, {
+  "@id" : "_:genid904",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#transmission"
+  } ]
+}, {
+  "@id" : "_:genid906",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#refraction"
+  } ]
+}, {
+  "@id" : "_:genid908",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#tomography"
+  } ]
+}, {
+  "@id" : "_:genid910",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid912"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid912",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+  } ]
+}, {
+  "@id" : "_:genid914",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid918"
+    }, {
+      "@id" : "_:genid916"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid916",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+  } ]
+}, {
+  "@id" : "_:genid918",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#tomography"
+  } ]
+}, {
   "@id" : "_:genid92",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
@@ -4553,6 +4774,111 @@
     "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
   } ]
 }, {
+  "@id" : "_:genid920",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid924"
+    }, {
+      "@id" : "_:genid922"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid922",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+  } ]
+}, {
+  "@id" : "_:genid924",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"
+  } ]
+}, {
+  "@id" : "_:genid926",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid934"
+    }, {
+      "@id" : "_:genid932"
+    }, {
+      "@id" : "_:genid930"
+    }, {
+      "@id" : "_:genid928"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid928",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+  } ]
+}, {
+  "@id" : "_:genid930",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#characteristic_x-ray_emission"
+  } ]
+}, {
+  "@id" : "_:genid932",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_energy"
+  } ]
+}, {
+  "@id" : "_:genid934",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#photon_count"
+  } ]
+}, {
+  "@id" : "_:genid936",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid942"
+    }, {
+      "@id" : "_:genid940"
+    }, {
+      "@id" : "_:genid938"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid938",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_type"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#powder_sample"
+  } ]
+}, {
   "@id" : "_:genid94",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
@@ -4560,6 +4886,110 @@
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#detection_as_a_function_of_incident_energy"
+  } ]
+}, {
+  "@id" : "_:genid940",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+  } ]
+}, {
+  "@id" : "_:genid942",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"
+  } ]
+}, {
+  "@id" : "_:genid944",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid948"
+    }, {
+      "@id" : "_:genid946"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid946",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+  } ]
+}, {
+  "@id" : "_:genid948",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#reflection"
+  } ]
+}, {
+  "@id" : "_:genid950",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid962"
+    }, {
+      "@id" : "_:genid960"
+    }, {
+      "@id" : "_:genid958"
+    }, {
+      "@id" : "_:genid956"
+    }, {
+      "@id" : "_:genid954"
+    }, {
+      "@id" : "_:genid952"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid952",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input_property"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#speckle_pattern"
+  } ]
+}, {
+  "@id" : "_:genid954",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+  } ]
+}, {
+  "@id" : "_:genid956",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#transmission"
+  } ]
+}, {
+  "@id" : "_:genid958",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#refraction"
   } ]
 }, {
   "@id" : "_:genid96",
@@ -4578,6 +5008,127 @@
     } ]
   } ]
 }, {
+  "@id" : "_:genid960",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#diffusion"
+  } ]
+}, {
+  "@id" : "_:genid962",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#imaging"
+  } ]
+}, {
+  "@id" : "_:genid964",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid976"
+    }, {
+      "@id" : "_:genid974"
+    }, {
+      "@id" : "_:genid972"
+    }, {
+      "@id" : "_:genid970"
+    }, {
+      "@id" : "_:genid968"
+    }, {
+      "@id" : "_:genid966"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid966",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input_property"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#speckle_pattern"
+  } ]
+}, {
+  "@id" : "_:genid968",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+  } ]
+}, {
+  "@id" : "_:genid970",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#transmission"
+  } ]
+}, {
+  "@id" : "_:genid972",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#refraction"
+  } ]
+}, {
+  "@id" : "_:genid974",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#diffusion"
+  } ]
+}, {
+  "@id" : "_:genid976",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#tomography"
+  } ]
+}, {
+  "@id" : "_:genid978",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#maxQualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onClass" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#detected_photon_energy_window"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_interaction_result_property"
+  } ]
+}, {
+  "@id" : "_:genid979",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
+    }, {
+      "@id" : "_:genid987"
+    }, {
+      "@id" : "_:genid985"
+    }, {
+      "@id" : "_:genid983"
+    }, {
+      "@id" : "_:genid981"
+    } ]
+  } ]
+}, {
   "@id" : "_:genid98",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
@@ -4585,6 +5136,74 @@
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+  } ]
+}, {
+  "@id" : "_:genid981",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_type"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#polycrystalline_sample"
+  } ]
+}, {
+  "@id" : "_:genid983",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#requires_sample_input"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#x-ray"
+  } ]
+}, {
+  "@id" : "_:genid985",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_result_of_interaction"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"
+  } ]
+}, {
+  "@id" : "_:genid987",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#measures_as_a_function_of"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/PaN/ESRFET#tomography"
+  } ]
+}, {
+  "@id" : "_:genid989",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
+  "http://www.w3.org/2002/07/owl#members" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/PaN/ESRFET#cascade_of_events_being_detected"
+    }, {
+      "@id" : "https://w3id.org/PaN/ESRFET#detected_cascade_of_events_property"
+    }, {
+      "@id" : "https://w3id.org/PaN/ESRFET#detector_type"
+    }, {
+      "@id" : "https://w3id.org/PaN/ESRFET#sample_input"
+    }, {
+      "@id" : "https://w3id.org/PaN/ESRFET#sample_input_property"
+    }, {
+      "@id" : "https://w3id.org/PaN/ESRFET#sample_type"
+    }, {
+      "@id" : "https://w3id.org/PaN/ESRFET#space_time"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid997",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
+  "http://www.w3.org/2002/07/owl#members" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/PaN/ESRFET#full_photon_energy_window"
+    }, {
+      "@id" : "https://w3id.org/PaN/ESRFET#narrow_photon_energy_window"
+    }, {
+      "@id" : "https://w3id.org/PaN/ESRFET#partial_photon_energy_window"
+    } ]
   } ]
 }, {
   "@id" : "http://purl.org/dc/terms/abstract",
@@ -4703,7 +5322,7 @@
     "@value" : "3DXRD"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid861"
+    "@id" : "_:genid979"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "3D X-ray Diffraction"
@@ -5417,16 +6036,76 @@
     "@value" : "Laser-Driven Shock Compression X-ray Absorption Spectroscopy"
   } ]
 }, {
+  "@id" : "https://w3id.org/PaN/ESRFET#MACRO-EXAFS",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Macro Extended X-ray Absorption Fine Structure (MACRO-EXAFS) measures oscillations in X-ray absorption above an element’s absorption edge, with macroscale spatial resolution, providing information on the local atomic environment, including distances, coordination numbers, and disorder around the absorbing atoms."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "MACRO-EXAFS"
+  } ],
+  "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
+    "@id" : "_:genid378"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
+    "@value" : "Macro Extended X-ray Absorption Fine Structure"
+  } ]
+}, {
+  "@id" : "https://w3id.org/PaN/ESRFET#MACRO-XANES",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Macro X-ray Absorption Near Edge Structure (MACRO-XANES) measures the fine structure in X-ray absorption near an element’s absorption edge, with macroscale spatial resolution, providing information about the oxidation state, electronic structure, and coordination geometry of the absorbing atoms."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "MACRO-XANES"
+  } ],
+  "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
+    "@id" : "_:genid390"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
+    "@value" : "Macro X-ray Absorption Near Edge Structure"
+  } ]
+}, {
+  "@id" : "https://w3id.org/PaN/ESRFET#MACRO-XAS",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Macro X-ray Absorption Spectroscopy (MACRO-XAS) measures a signal related to the X-ray absorption probability—such as fluorescence, photon electrons, Auger electrons, or transmission—as a function of the incident X-ray photon energy, with macroscale spatial resolution. It probes atomic core-level excitations by removing core-shell electrons, providing element-specific information about the local chemical environment, oxidation state, and atomic structure around the absorbing atoms."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "MACRO-XAS"
+  } ],
+  "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
+    "@id" : "_:genid402"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
+    "@value" : "Macro X-ray Absorption Spectroscopy"
+  } ]
+}, {
+  "@id" : "https://w3id.org/PaN/ESRFET#MACRO-XRD",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Scanning Macro X-ray Diffraction (MACRO-XRD) measures X-ray diffraction while moving the sample through a beam sized according to macro spatial resolution, providing large-scale feature or phase distributions in a 2D projection of the sample in space."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "MACRO-XRD"
+  } ],
+  "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
+    "@id" : "_:genid414"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
+    "@value" : "Scanning Macro X-ray Diffraction"
+  } ]
+}, {
   "@id" : "https://w3id.org/PaN/ESRFET#MACRO-XRF",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "XRF which provides elemental distributions in a 2D projection of the sample in space. The spatial separation is achieved by moving the sample through a beam sized according to macro spacial resolution."
+    "@value" : "Scanning Macro X-ray Fluorescence (MACRO-XRF) measures X-ray fluorescence while moving the sample through a beam sized according to macro spatial resolution, providing elemental distributions in a 2D projection of the sample in space."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "MACRO-XRF"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid378"
+    "@id" : "_:genid424"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@value" : "MA-XRF"
@@ -5434,7 +6113,7 @@
     "@value" : "Macro-XRF"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
-    "@value" : "Scanning Macro X-ray fluorescence"
+    "@value" : "Scanning Macro X-ray Fluorescence"
   } ]
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#MAD",
@@ -5467,16 +6146,61 @@
     "@value" : "Mössbauer Spectroscopy"
   } ]
 }, {
+  "@id" : "https://w3id.org/PaN/ESRFET#MICRO-EXAFS",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Micro Extended X-ray Absorption Fine Structure (MICRO-EXAFS) measures oscillations in X-ray absorption above an element’s absorption edge, with microscale spatial resolution, providing information on the local atomic environment, including distances, coordination numbers, and disorder around the absorbing atoms."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "MICRO-EXAFS"
+  } ],
+  "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
+    "@id" : "_:genid438"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
+    "@value" : "Micro Extended X-ray Absorption Fine Structure"
+  } ]
+}, {
+  "@id" : "https://w3id.org/PaN/ESRFET#MICRO-XANES",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Micro X-ray Absorption Near Edge Structure (MICRO-XANES) measures the fine structure in X-ray absorption near an element’s absorption edge, with microscale spatial resolution, providing information about the oxidation state, electronic structure, and coordination geometry of the absorbing atoms."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "MICRO-XANES"
+  } ],
+  "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
+    "@id" : "_:genid450"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
+    "@value" : "Micro X-ray Absorption Near Edge Structure"
+  } ]
+}, {
+  "@id" : "https://w3id.org/PaN/ESRFET#MICRO-XAS",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Micro X-ray Absorption Spectroscopy (MICRO-XAS) measures a signal related to the X-ray absorption probability—such as fluorescence, photon electrons, Auger electrons, or transmission—as a function of the incident X-ray photon energy, with microscale spatial resolution. It probes atomic core-level excitations by removing core-shell electrons, providing element-specific information about the local chemical environment, oxidation state, and atomic structure around the absorbing atoms."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "MICRO-XAS"
+  } ],
+  "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
+    "@id" : "_:genid462"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
+    "@value" : "Micro X-ray Absorption Spectroscopy"
+  } ]
+}, {
   "@id" : "https://w3id.org/PaN/ESRFET#MICRO-XRD",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "XRD which provides small-scale feature or phase distributions in a 2D projection of the sample in space. The spatial separation is achieved by moving the sample through a beam sized according to micro spatial resolution."
+    "@value" : "Scanning Micro X-ray Diffraction (MICRO-XRD) measures X-ray diffraction while moving the sample through a beam sized according to micro spatial resolution, providing small-scale feature or phase distributions in a 2D projection of the sample in space."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "MICRO-XRD"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid392"
+    "@id" : "_:genid474"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@value" : "Micro-XRD"
@@ -5490,13 +6214,13 @@
   "@id" : "https://w3id.org/PaN/ESRFET#MICRO-XRF",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "XRF which provides elemental distributions in a 2D projection of the sample in space. The spatial separation is achieved by moving the sample through a beam sized according to micro spatial resolution."
+    "@value" : "Scanning Micro X-ray Fluorescence (MICRO-XRF) measures X-ray fluorescence while moving the sample through a beam sized according to micro spatial resolution, providing elemental distributions in a 2D projection of the sample in space."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "MICRO-XRF"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid402"
+    "@id" : "_:genid484"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@value" : "Micro-XRF"
@@ -5504,7 +6228,7 @@
     "@value" : "μ-XRF"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
-    "@value" : "Scanning Micro X-ray fluorescence"
+    "@value" : "Scanning Micro X-ray Fluorescence"
   } ]
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#MPES",
@@ -5552,16 +6276,61 @@
     "@value" : "Macromolecular Crystallography"
   } ]
 }, {
+  "@id" : "https://w3id.org/PaN/ESRFET#NANO-EXAFS",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Nano Extended X-ray Absorption Fine Structure (NANO-EXAFS) measures oscillations in X-ray absorption above an element’s absorption edge, with nanoscale spatial resolution, providing information on the local atomic environment, including distances, coordination numbers, and disorder around the absorbing atoms."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "NANO-EXAFS"
+  } ],
+  "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
+    "@id" : "_:genid498"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
+    "@value" : "Nano Extended X-ray Absorption Fine Structure"
+  } ]
+}, {
+  "@id" : "https://w3id.org/PaN/ESRFET#NANO-XANES",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Nano X-ray Absorption Near Edge Structure (NANO-XANES) measures the fine structure in X-ray absorption near an element’s absorption edge, with nanoscale spatial resolution, providing information about the oxidation state, electronic structure, and coordination geometry of the absorbing atoms."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "NANO-XANES"
+  } ],
+  "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
+    "@id" : "_:genid510"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
+    "@value" : "Nano X-ray Absorption Near Edge Structure"
+  } ]
+}, {
+  "@id" : "https://w3id.org/PaN/ESRFET#NANO-XAS",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Nano X-ray Absorption Spectroscopy (NANO-XAS) measures a signal related to the X-ray absorption probability—such as fluorescence, photon electrons, Auger electrons, or transmission—as a function of the incident X-ray photon energy, with nanoscale spatial resolution. It probes atomic core-level excitations by removing core-shell electrons, providing element-specific information about the local chemical environment, oxidation state, and atomic structure around the absorbing atoms."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "NANO-XAS"
+  } ],
+  "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
+    "@id" : "_:genid522"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
+    "@value" : "Nano X-ray Absorption Spectroscopy"
+  } ]
+}, {
   "@id" : "https://w3id.org/PaN/ESRFET#NANO-XRD",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "XRD which provides small-scale feature or phase distributions in a 2D projection of the sample in space. The spatial separation is achieved by moving the sample through a beam sized according to nano spatial resolution."
+    "@value" : "Scanning Nano X-ray Diffraction (NANO-XRD) measures X-ray diffraction while moving the sample through a beam sized according to nano spatial resolution, providing small-scale feature or phase distributions in a 2D projection of the sample in space."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "NANO-XRD"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid416"
+    "@id" : "_:genid534"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@value" : "Nano-XRD"
@@ -5569,19 +6338,19 @@
     "@value" : "nXRD"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
-    "@value" : "Scanning Nano X-ray diffraction"
+    "@value" : "Scanning Nano X-ray Diffraction"
   } ]
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#NANO-XRF",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "XRF which provides elemental distributions in a 2D projection of the sample in space. The spatial separation is achieved by moving the sample through a beam sized according to nano sample spatial resolution."
+    "@value" : "Scanning Nano X-ray Fluorescence (NANO-XRF) measures X-ray fluorescence while moving the sample through a beam sized according to nano spatial resolution, providing elemental distributions in a 2D projection of the sample in space."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "NANO-XRF"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid426"
+    "@id" : "_:genid544"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@value" : "Nano-XRF"
@@ -5589,7 +6358,7 @@
     "@value" : "n-XRF"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
-    "@value" : "Scanning Nano X-ray fluorescence"
+    "@value" : "Scanning Nano X-ray Fluorescence"
   } ]
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#NFP",
@@ -5678,7 +6447,7 @@
     "@value" : "PB-XPCI"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid440"
+    "@id" : "_:genid558"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "Propagation-Based X-ray Phase-Contrast Imaging"
@@ -5693,7 +6462,7 @@
     "@value" : "PB-XPCT"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid452"
+    "@id" : "_:genid570"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "Propagation-based X-ray Phase-Contrast Tomography"
@@ -5708,7 +6477,7 @@
     "@value" : "PCI"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid464"
+    "@id" : "_:genid582"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "Phase-Contrast X-ray Imaging"
@@ -5738,7 +6507,7 @@
     "@value" : "PFY-XAS"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid472"
+    "@id" : "_:genid590"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "Partial Fluorescence Yield X-ray Absorption Spectroscopy"
@@ -5753,7 +6522,7 @@
     "@value" : "PIXE"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid486"
+    "@id" : "_:genid604"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "Particle Induced X-ray Emission"
@@ -5861,7 +6630,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid496"
+    "@id" : "_:genid614"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@value" : "SXDM"
@@ -5883,7 +6652,7 @@
     "@value" : "S-XRF"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid504"
+    "@id" : "_:genid622"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "Scanning X-ray Fluorescence"
@@ -5913,7 +6682,7 @@
     "@value" : "SAXS"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid516"
+    "@id" : "_:genid634"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "Small-Angle X-ray Scattering"
@@ -5928,7 +6697,7 @@
     "@value" : "SCXRD"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid524"
+    "@id" : "_:genid642"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@value" : "SC-XRD"
@@ -5952,7 +6721,7 @@
     "@value" : "SIXES"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid532"
+    "@id" : "_:genid650"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "Selectively Induced X-ray Emission Spectroscopy"
@@ -5997,7 +6766,7 @@
     "@value" : "SSX"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid548"
+    "@id" : "_:genid666"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "Serial Synchrotron Crystallography"
@@ -6027,7 +6796,7 @@
     "@value" : "TEM"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid556"
+    "@id" : "_:genid674"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "Transmission Electron Microscopy"
@@ -6042,7 +6811,7 @@
     "@value" : "TEY-XAS"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid562"
+    "@id" : "_:genid680"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "Total Electron Yield X-ray Absorption Spectroscopy"
@@ -6057,7 +6826,7 @@
     "@value" : "TFY-XAS"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid574"
+    "@id" : "_:genid692"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "Total Fluorescence Yield X-ray Absorption Spectroscopy"
@@ -6132,7 +6901,7 @@
     "@value" : "TR-XSS"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid588"
+    "@id" : "_:genid706"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "Time-Resolved X-ray solution scattering"
@@ -6147,7 +6916,7 @@
     "@value" : "TXRF"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid598"
+    "@id" : "_:genid716"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "Total Reflection X-ray Fluorescence"
@@ -6177,7 +6946,7 @@
     "@value" : "USAXS"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid610"
+    "@id" : "_:genid728"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "Ultra-Small Angle X-ray Scattering"
@@ -6204,7 +6973,7 @@
     "@value" : "VLM"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid618"
+    "@id" : "_:genid736"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "Visible Light Microscopy"
@@ -6219,7 +6988,7 @@
     "@value" : "WAXS"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid626"
+    "@id" : "_:genid744"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "Wide-angle X-ray Scattering"
@@ -6234,7 +7003,7 @@
     "@value" : "WDS"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid634"
+    "@id" : "_:genid752"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "Wavelength Dispersive X-ray Spectroscopy"
@@ -6249,7 +7018,7 @@
     "@value" : "XACT"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid646"
+    "@id" : "_:genid764"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "X-ray Absorption Tomography"
@@ -6264,7 +7033,7 @@
     "@value" : "XANES"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid654"
+    "@id" : "_:genid772"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "X-ray Absorption Near Edge Structure"
@@ -6279,7 +7048,7 @@
     "@value" : "XAPCT"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid664"
+    "@id" : "_:genid782"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "X-ray Analyzer-Based Phase-Contrast Tomography"
@@ -6294,7 +7063,7 @@
     "@value" : "XAS"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid682"
+    "@id" : "_:genid800"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "X-ray Absorption Spectroscopy"
@@ -6324,7 +7093,7 @@
     "@value" : "XCL"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid692"
+    "@id" : "_:genid810"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "X-ray Computed Laminography"
@@ -6384,7 +7153,7 @@
     "@value" : "XES"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid698"
+    "@id" : "_:genid816"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "X-ray Emission Spectroscopy"
@@ -6399,7 +7168,7 @@
     "@value" : "XFCT"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid710"
+    "@id" : "_:genid828"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "X-ray Fluorescence Tomography"
@@ -6432,7 +7201,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid722"
+    "@id" : "_:genid840"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "X-ray Ghost Imaging"
@@ -6447,7 +7216,7 @@
     "@value" : "XGPCT"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid738"
+    "@id" : "_:genid856"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "X-ray Grating Phase-Contrast Tomography"
@@ -6462,7 +7231,7 @@
     "@value" : "XHT"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid752"
+    "@id" : "_:genid870"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "X-ray HoloTomography"
@@ -6552,7 +7321,7 @@
     "@value" : "XNHT"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid766"
+    "@id" : "_:genid884"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "X-ray Nano-HoloTomography"
@@ -6602,7 +7371,7 @@
     "@value" : "XPCT"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid782"
+    "@id" : "_:genid900"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "Phase-Contrast Tomography"
@@ -6635,7 +7404,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid792"
+    "@id" : "_:genid910"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "X-ray Radiation Technique"
@@ -6650,7 +7419,7 @@
     "@value" : "XRCT"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid796"
+    "@id" : "_:genid914"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "X-ray Computed Tomography"
@@ -6665,7 +7434,7 @@
     "@value" : "XRD"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid802"
+    "@id" : "_:genid920"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "X-ray Diffraction"
@@ -6680,7 +7449,7 @@
     "@value" : "XRF"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid808"
+    "@id" : "_:genid926"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "X-ray Fluorescence Spectroscopy"
@@ -6698,7 +7467,7 @@
     "@id" : "https://w3id.org/PaN/ESRFET#experimental_technique"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid818"
+    "@id" : "_:genid936"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "X-ray Powder Diffraction"
@@ -6713,7 +7482,7 @@
     "@value" : "XRR"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid826"
+    "@id" : "_:genid944"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@value" : "X-ray reflectivity"
@@ -6768,7 +7537,7 @@
     "@value" : "XSPCI"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid832"
+    "@id" : "_:genid950"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "X-ray Speckle Phase-Contrast Imaging"
@@ -6783,7 +7552,7 @@
     "@value" : "XSPCT"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid846"
+    "@id" : "_:genid964"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@value" : "X-ray Speckle Phase-Contrast Tomography"
@@ -7179,7 +7948,7 @@
     "@value" : "experimental technique"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid860"
+    "@id" : "_:genid978"
   } ]
 }, {
   "@id" : "https://w3id.org/PaN/ESRFET#extended",

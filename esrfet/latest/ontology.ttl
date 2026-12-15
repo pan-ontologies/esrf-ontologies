@@ -1266,6 +1266,126 @@ xsd:date rdf:type rdfs:Datatype .
           <http://www.w3.org/2004/02/skos/core#prefLabel> "Laser-Driven Shock Compression X-ray Absorption Spectroscopy" .
 
 
+###  https://w3id.org/PaN/ESRFET#MACRO-EXAFS
+:MACRO-EXAFS rdf:type owl:Class ;
+             owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
+                                                        [ rdf:type owl:Restriction ;
+                                                          owl:onProperty :measures_as_a_function_of ;
+                                                          owl:someValuesFrom :extended
+                                                        ]
+                                                        [ rdf:type owl:Restriction ;
+                                                          owl:onProperty :measures_as_a_function_of ;
+                                                          owl:someValuesFrom :macro_sample_spatial_resolution
+                                                        ]
+                                                        [ rdf:type owl:Restriction ;
+                                                          owl:onProperty :measures_interaction_result_property ;
+                                                          owl:someValuesFrom :photon_count
+                                                        ]
+                                                        [ rdf:type owl:Restriction ;
+                                                          owl:onProperty :measures_result_of_interaction ;
+                                                          owl:someValuesFrom :atomic_core_excitation
+                                                        ]
+                                                        [ rdf:type owl:Restriction ;
+                                                          owl:onProperty :requires_sample_input ;
+                                                          owl:someValuesFrom :x-ray
+                                                        ]
+                                                      ) ;
+                                   rdf:type owl:Class
+                                 ] ;
+             rdfs:comment "Macro Extended X-ray Absorption Fine Structure (MACRO-EXAFS) measures oscillations in X-ray absorption above an element’s absorption edge, with macroscale spatial resolution, providing information on the local atomic environment, including distances, coordination numbers, and disorder around the absorbing atoms." ;
+             rdfs:label "MACRO-EXAFS" ;
+             <http://www.w3.org/2004/02/skos/core#prefLabel> "Macro Extended X-ray Absorption Fine Structure" .
+
+
+###  https://w3id.org/PaN/ESRFET#MACRO-XANES
+:MACRO-XANES rdf:type owl:Class ;
+             owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
+                                                        [ rdf:type owl:Restriction ;
+                                                          owl:onProperty :measures_as_a_function_of ;
+                                                          owl:someValuesFrom :macro_sample_spatial_resolution
+                                                        ]
+                                                        [ rdf:type owl:Restriction ;
+                                                          owl:onProperty :measures_as_a_function_of ;
+                                                          owl:someValuesFrom :near_edge
+                                                        ]
+                                                        [ rdf:type owl:Restriction ;
+                                                          owl:onProperty :measures_interaction_result_property ;
+                                                          owl:someValuesFrom :photon_count
+                                                        ]
+                                                        [ rdf:type owl:Restriction ;
+                                                          owl:onProperty :measures_result_of_interaction ;
+                                                          owl:someValuesFrom :atomic_core_excitation
+                                                        ]
+                                                        [ rdf:type owl:Restriction ;
+                                                          owl:onProperty :requires_sample_input ;
+                                                          owl:someValuesFrom :x-ray
+                                                        ]
+                                                      ) ;
+                                   rdf:type owl:Class
+                                 ] ;
+             rdfs:comment "Macro X-ray Absorption Near Edge Structure (MACRO-XANES) measures the fine structure in X-ray absorption near an element’s absorption edge, with macroscale spatial resolution, providing information about the oxidation state, electronic structure, and coordination geometry of the absorbing atoms." ;
+             rdfs:label "MACRO-XANES" ;
+             <http://www.w3.org/2004/02/skos/core#prefLabel> "Macro X-ray Absorption Near Edge Structure" .
+
+
+###  https://w3id.org/PaN/ESRFET#MACRO-XAS
+:MACRO-XAS rdf:type owl:Class ;
+           owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
+                                                      [ rdf:type owl:Restriction ;
+                                                        owl:onProperty :measures_as_a_function_of ;
+                                                        owl:someValuesFrom :detection_as_a_function_of_incident_energy
+                                                      ]
+                                                      [ rdf:type owl:Restriction ;
+                                                        owl:onProperty :measures_as_a_function_of ;
+                                                        owl:someValuesFrom :macro_sample_spatial_resolution
+                                                      ]
+                                                      [ rdf:type owl:Restriction ;
+                                                        owl:onProperty :measures_interaction_result_property ;
+                                                        owl:someValuesFrom :photon_count
+                                                      ]
+                                                      [ rdf:type owl:Restriction ;
+                                                        owl:onProperty :measures_result_of_interaction ;
+                                                        owl:someValuesFrom :atomic_core_excitation
+                                                      ]
+                                                      [ rdf:type owl:Restriction ;
+                                                        owl:onProperty :requires_sample_input ;
+                                                        owl:someValuesFrom :x-ray
+                                                      ]
+                                                    ) ;
+                                 rdf:type owl:Class
+                               ] ;
+           rdfs:comment "Macro X-ray Absorption Spectroscopy (MACRO-XAS) measures a signal related to the X-ray absorption probability—such as fluorescence, photon electrons, Auger electrons, or transmission—as a function of the incident X-ray photon energy, with macroscale spatial resolution. It probes atomic core-level excitations by removing core-shell electrons, providing element-specific information about the local chemical environment, oxidation state, and atomic structure around the absorbing atoms." ;
+           rdfs:label "MACRO-XAS" ;
+           <http://www.w3.org/2004/02/skos/core#prefLabel> "Macro X-ray Absorption Spectroscopy" .
+
+
+###  https://w3id.org/PaN/ESRFET#MACRO-XRD
+:MACRO-XRD rdf:type owl:Class ;
+           owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
+                                                      [ rdf:type owl:Restriction ;
+                                                        owl:onProperty :measures_as_a_function_of ;
+                                                        owl:someValuesFrom :macro_sample_spatial_resolution
+                                                      ]
+                                                      [ rdf:type owl:Restriction ;
+                                                        owl:onProperty :measures_as_a_function_of ;
+                                                        owl:someValuesFrom :scanning_imaging
+                                                      ]
+                                                      [ rdf:type owl:Restriction ;
+                                                        owl:onProperty :measures_result_of_interaction ;
+                                                        owl:someValuesFrom :diffraction_of_elastic_scattering
+                                                      ]
+                                                      [ rdf:type owl:Restriction ;
+                                                        owl:onProperty :requires_sample_input ;
+                                                        owl:someValuesFrom :x-ray
+                                                      ]
+                                                    ) ;
+                                 rdf:type owl:Class
+                               ] ;
+           rdfs:comment "Scanning Macro X-ray Diffraction (MACRO-XRD) measures X-ray diffraction while moving the sample through a beam sized according to macro spatial resolution, providing large-scale feature or phase distributions in a 2D projection of the sample in space." ;
+           rdfs:label "MACRO-XRD" ;
+           <http://www.w3.org/2004/02/skos/core#prefLabel> "Scanning Macro X-ray Diffraction" .
+
+
 ###  https://w3id.org/PaN/ESRFET#MACRO-XRF
 :MACRO-XRF rdf:type owl:Class ;
            owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
@@ -1296,11 +1416,11 @@ xsd:date rdf:type rdfs:Datatype .
                                                     ) ;
                                  rdf:type owl:Class
                                ] ;
-           rdfs:comment "XRF which provides elemental distributions in a 2D projection of the sample in space. The spatial separation is achieved by moving the sample through a beam sized according to macro spacial resolution." ;
+           rdfs:comment "Scanning Macro X-ray Fluorescence (MACRO-XRF) measures X-ray fluorescence while moving the sample through a beam sized according to macro spatial resolution, providing elemental distributions in a 2D projection of the sample in space." ;
            rdfs:label "MACRO-XRF" ;
            <http://www.w3.org/2004/02/skos/core#altLabel> "MA-XRF" ,
                                                           "Macro-XRF" ;
-           <http://www.w3.org/2004/02/skos/core#prefLabel> "Scanning Macro X-ray fluorescence" .
+           <http://www.w3.org/2004/02/skos/core#prefLabel> "Scanning Macro X-ray Fluorescence" .
 
 
 ###  https://w3id.org/PaN/ESRFET#MAD
@@ -1317,6 +1437,99 @@ xsd:date rdf:type rdfs:Datatype .
      rdfs:comment "Mössbauer spectroscopy measures the resonant absorption of X-rays by atomic nuclei in a solid to derive information on oxidation state, magnetic properties, and local chemical environment of Mössbauer-active isotopes (e.g. Fe-57)." ;
      rdfs:label "MBS" ;
      <http://www.w3.org/2004/02/skos/core#prefLabel> "Mössbauer Spectroscopy" .
+
+
+###  https://w3id.org/PaN/ESRFET#MICRO-EXAFS
+:MICRO-EXAFS rdf:type owl:Class ;
+             owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
+                                                        [ rdf:type owl:Restriction ;
+                                                          owl:onProperty :measures_as_a_function_of ;
+                                                          owl:someValuesFrom :extended
+                                                        ]
+                                                        [ rdf:type owl:Restriction ;
+                                                          owl:onProperty :measures_as_a_function_of ;
+                                                          owl:someValuesFrom :micro_sample_spatial_resolution
+                                                        ]
+                                                        [ rdf:type owl:Restriction ;
+                                                          owl:onProperty :measures_interaction_result_property ;
+                                                          owl:someValuesFrom :photon_count
+                                                        ]
+                                                        [ rdf:type owl:Restriction ;
+                                                          owl:onProperty :measures_result_of_interaction ;
+                                                          owl:someValuesFrom :atomic_core_excitation
+                                                        ]
+                                                        [ rdf:type owl:Restriction ;
+                                                          owl:onProperty :requires_sample_input ;
+                                                          owl:someValuesFrom :x-ray
+                                                        ]
+                                                      ) ;
+                                   rdf:type owl:Class
+                                 ] ;
+             rdfs:comment "Micro Extended X-ray Absorption Fine Structure (MICRO-EXAFS) measures oscillations in X-ray absorption above an element’s absorption edge, with microscale spatial resolution, providing information on the local atomic environment, including distances, coordination numbers, and disorder around the absorbing atoms." ;
+             rdfs:label "MICRO-EXAFS" ;
+             <http://www.w3.org/2004/02/skos/core#prefLabel> "Micro Extended X-ray Absorption Fine Structure" .
+
+
+###  https://w3id.org/PaN/ESRFET#MICRO-XANES
+:MICRO-XANES rdf:type owl:Class ;
+             owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
+                                                        [ rdf:type owl:Restriction ;
+                                                          owl:onProperty :measures_as_a_function_of ;
+                                                          owl:someValuesFrom :micro_sample_spatial_resolution
+                                                        ]
+                                                        [ rdf:type owl:Restriction ;
+                                                          owl:onProperty :measures_as_a_function_of ;
+                                                          owl:someValuesFrom :near_edge
+                                                        ]
+                                                        [ rdf:type owl:Restriction ;
+                                                          owl:onProperty :measures_interaction_result_property ;
+                                                          owl:someValuesFrom :photon_count
+                                                        ]
+                                                        [ rdf:type owl:Restriction ;
+                                                          owl:onProperty :measures_result_of_interaction ;
+                                                          owl:someValuesFrom :atomic_core_excitation
+                                                        ]
+                                                        [ rdf:type owl:Restriction ;
+                                                          owl:onProperty :requires_sample_input ;
+                                                          owl:someValuesFrom :x-ray
+                                                        ]
+                                                      ) ;
+                                   rdf:type owl:Class
+                                 ] ;
+             rdfs:comment "Micro X-ray Absorption Near Edge Structure (MICRO-XANES) measures the fine structure in X-ray absorption near an element’s absorption edge, with microscale spatial resolution, providing information about the oxidation state, electronic structure, and coordination geometry of the absorbing atoms." ;
+             rdfs:label "MICRO-XANES" ;
+             <http://www.w3.org/2004/02/skos/core#prefLabel> "Micro X-ray Absorption Near Edge Structure" .
+
+
+###  https://w3id.org/PaN/ESRFET#MICRO-XAS
+:MICRO-XAS rdf:type owl:Class ;
+           owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
+                                                      [ rdf:type owl:Restriction ;
+                                                        owl:onProperty :measures_as_a_function_of ;
+                                                        owl:someValuesFrom :detection_as_a_function_of_incident_energy
+                                                      ]
+                                                      [ rdf:type owl:Restriction ;
+                                                        owl:onProperty :measures_as_a_function_of ;
+                                                        owl:someValuesFrom :micro_sample_spatial_resolution
+                                                      ]
+                                                      [ rdf:type owl:Restriction ;
+                                                        owl:onProperty :measures_interaction_result_property ;
+                                                        owl:someValuesFrom :photon_count
+                                                      ]
+                                                      [ rdf:type owl:Restriction ;
+                                                        owl:onProperty :measures_result_of_interaction ;
+                                                        owl:someValuesFrom :atomic_core_excitation
+                                                      ]
+                                                      [ rdf:type owl:Restriction ;
+                                                        owl:onProperty :requires_sample_input ;
+                                                        owl:someValuesFrom :x-ray
+                                                      ]
+                                                    ) ;
+                                 rdf:type owl:Class
+                               ] ;
+           rdfs:comment "Micro X-ray Absorption Spectroscopy (MICRO-XAS) measures a signal related to the X-ray absorption probability—such as fluorescence, photon electrons, Auger electrons, or transmission—as a function of the incident X-ray photon energy, with microscale spatial resolution. It probes atomic core-level excitations by removing core-shell electrons, providing element-specific information about the local chemical environment, oxidation state, and atomic structure around the absorbing atoms." ;
+           rdfs:label "MICRO-XAS" ;
+           <http://www.w3.org/2004/02/skos/core#prefLabel> "Micro X-ray Absorption Spectroscopy" .
 
 
 ###  https://w3id.org/PaN/ESRFET#MICRO-XRD
@@ -1341,7 +1554,7 @@ xsd:date rdf:type rdfs:Datatype .
                                                     ) ;
                                  rdf:type owl:Class
                                ] ;
-           rdfs:comment "XRD which provides small-scale feature or phase distributions in a 2D projection of the sample in space. The spatial separation is achieved by moving the sample through a beam sized according to micro spatial resolution." ;
+           rdfs:comment "Scanning Micro X-ray Diffraction (MICRO-XRD) measures X-ray diffraction while moving the sample through a beam sized according to micro spatial resolution, providing small-scale feature or phase distributions in a 2D projection of the sample in space." ;
            rdfs:label "MICRO-XRD" ;
            <http://www.w3.org/2004/02/skos/core#altLabel> "Micro-XRD" ,
                                                           "μ-XRD" ;
@@ -1378,11 +1591,11 @@ xsd:date rdf:type rdfs:Datatype .
                                                     ) ;
                                  rdf:type owl:Class
                                ] ;
-           rdfs:comment "XRF which provides elemental distributions in a 2D projection of the sample in space. The spatial separation is achieved by moving the sample through a beam sized according to micro spatial resolution." ;
+           rdfs:comment "Scanning Micro X-ray Fluorescence (MICRO-XRF) measures X-ray fluorescence while moving the sample through a beam sized according to micro spatial resolution, providing elemental distributions in a 2D projection of the sample in space." ;
            rdfs:label "MICRO-XRF" ;
            <http://www.w3.org/2004/02/skos/core#altLabel> "Micro-XRF" ,
                                                           "μ-XRF" ;
-           <http://www.w3.org/2004/02/skos/core#prefLabel> "Scanning Micro X-ray fluorescence" .
+           <http://www.w3.org/2004/02/skos/core#prefLabel> "Scanning Micro X-ray Fluorescence" .
 
 
 ###  https://w3id.org/PaN/ESRFET#MPES
@@ -1409,6 +1622,99 @@ xsd:date rdf:type rdfs:Datatype .
     <http://www.w3.org/2004/02/skos/core#prefLabel> "Macromolecular Crystallography" .
 
 
+###  https://w3id.org/PaN/ESRFET#NANO-EXAFS
+:NANO-EXAFS rdf:type owl:Class ;
+            owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
+                                                       [ rdf:type owl:Restriction ;
+                                                         owl:onProperty :measures_as_a_function_of ;
+                                                         owl:someValuesFrom :extended
+                                                       ]
+                                                       [ rdf:type owl:Restriction ;
+                                                         owl:onProperty :measures_as_a_function_of ;
+                                                         owl:someValuesFrom :nano_sample_spatial_resolution
+                                                       ]
+                                                       [ rdf:type owl:Restriction ;
+                                                         owl:onProperty :measures_interaction_result_property ;
+                                                         owl:someValuesFrom :photon_count
+                                                       ]
+                                                       [ rdf:type owl:Restriction ;
+                                                         owl:onProperty :measures_result_of_interaction ;
+                                                         owl:someValuesFrom :atomic_core_excitation
+                                                       ]
+                                                       [ rdf:type owl:Restriction ;
+                                                         owl:onProperty :requires_sample_input ;
+                                                         owl:someValuesFrom :x-ray
+                                                       ]
+                                                     ) ;
+                                  rdf:type owl:Class
+                                ] ;
+            rdfs:comment "Nano Extended X-ray Absorption Fine Structure (NANO-EXAFS) measures oscillations in X-ray absorption above an element’s absorption edge, with nanoscale spatial resolution, providing information on the local atomic environment, including distances, coordination numbers, and disorder around the absorbing atoms." ;
+            rdfs:label "NANO-EXAFS" ;
+            <http://www.w3.org/2004/02/skos/core#prefLabel> "Nano Extended X-ray Absorption Fine Structure" .
+
+
+###  https://w3id.org/PaN/ESRFET#NANO-XANES
+:NANO-XANES rdf:type owl:Class ;
+            owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
+                                                       [ rdf:type owl:Restriction ;
+                                                         owl:onProperty :measures_as_a_function_of ;
+                                                         owl:someValuesFrom :nano_sample_spatial_resolution
+                                                       ]
+                                                       [ rdf:type owl:Restriction ;
+                                                         owl:onProperty :measures_as_a_function_of ;
+                                                         owl:someValuesFrom :near_edge
+                                                       ]
+                                                       [ rdf:type owl:Restriction ;
+                                                         owl:onProperty :measures_interaction_result_property ;
+                                                         owl:someValuesFrom :photon_count
+                                                       ]
+                                                       [ rdf:type owl:Restriction ;
+                                                         owl:onProperty :measures_result_of_interaction ;
+                                                         owl:someValuesFrom :atomic_core_excitation
+                                                       ]
+                                                       [ rdf:type owl:Restriction ;
+                                                         owl:onProperty :requires_sample_input ;
+                                                         owl:someValuesFrom :x-ray
+                                                       ]
+                                                     ) ;
+                                  rdf:type owl:Class
+                                ] ;
+            rdfs:comment "Nano X-ray Absorption Near Edge Structure (NANO-XANES) measures the fine structure in X-ray absorption near an element’s absorption edge, with nanoscale spatial resolution, providing information about the oxidation state, electronic structure, and coordination geometry of the absorbing atoms." ;
+            rdfs:label "NANO-XANES" ;
+            <http://www.w3.org/2004/02/skos/core#prefLabel> "Nano X-ray Absorption Near Edge Structure" .
+
+
+###  https://w3id.org/PaN/ESRFET#NANO-XAS
+:NANO-XAS rdf:type owl:Class ;
+          owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
+                                                     [ rdf:type owl:Restriction ;
+                                                       owl:onProperty :measures_as_a_function_of ;
+                                                       owl:someValuesFrom :detection_as_a_function_of_incident_energy
+                                                     ]
+                                                     [ rdf:type owl:Restriction ;
+                                                       owl:onProperty :measures_as_a_function_of ;
+                                                       owl:someValuesFrom :nano_sample_spatial_resolution
+                                                     ]
+                                                     [ rdf:type owl:Restriction ;
+                                                       owl:onProperty :measures_interaction_result_property ;
+                                                       owl:someValuesFrom :photon_count
+                                                     ]
+                                                     [ rdf:type owl:Restriction ;
+                                                       owl:onProperty :measures_result_of_interaction ;
+                                                       owl:someValuesFrom :atomic_core_excitation
+                                                     ]
+                                                     [ rdf:type owl:Restriction ;
+                                                       owl:onProperty :requires_sample_input ;
+                                                       owl:someValuesFrom :x-ray
+                                                     ]
+                                                   ) ;
+                                rdf:type owl:Class
+                              ] ;
+          rdfs:comment "Nano X-ray Absorption Spectroscopy (NANO-XAS) measures a signal related to the X-ray absorption probability—such as fluorescence, photon electrons, Auger electrons, or transmission—as a function of the incident X-ray photon energy, with nanoscale spatial resolution. It probes atomic core-level excitations by removing core-shell electrons, providing element-specific information about the local chemical environment, oxidation state, and atomic structure around the absorbing atoms." ;
+          rdfs:label "NANO-XAS" ;
+          <http://www.w3.org/2004/02/skos/core#prefLabel> "Nano X-ray Absorption Spectroscopy" .
+
+
 ###  https://w3id.org/PaN/ESRFET#NANO-XRD
 :NANO-XRD rdf:type owl:Class ;
           owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
@@ -1431,11 +1737,11 @@ xsd:date rdf:type rdfs:Datatype .
                                                    ) ;
                                 rdf:type owl:Class
                               ] ;
-          rdfs:comment "XRD which provides small-scale feature or phase distributions in a 2D projection of the sample in space. The spatial separation is achieved by moving the sample through a beam sized according to nano spatial resolution." ;
+          rdfs:comment "Scanning Nano X-ray Diffraction (NANO-XRD) measures X-ray diffraction while moving the sample through a beam sized according to nano spatial resolution, providing small-scale feature or phase distributions in a 2D projection of the sample in space." ;
           rdfs:label "NANO-XRD" ;
           <http://www.w3.org/2004/02/skos/core#altLabel> "Nano-XRD" ,
                                                          "nXRD" ;
-          <http://www.w3.org/2004/02/skos/core#prefLabel> "Scanning Nano X-ray diffraction" .
+          <http://www.w3.org/2004/02/skos/core#prefLabel> "Scanning Nano X-ray Diffraction" .
 
 
 ###  https://w3id.org/PaN/ESRFET#NANO-XRF
@@ -1468,11 +1774,11 @@ xsd:date rdf:type rdfs:Datatype .
                                                    ) ;
                                 rdf:type owl:Class
                               ] ;
-          rdfs:comment "XRF which provides elemental distributions in a 2D projection of the sample in space. The spatial separation is achieved by moving the sample through a beam sized according to nano sample spatial resolution." ;
+          rdfs:comment "Scanning Nano X-ray Fluorescence (NANO-XRF) measures X-ray fluorescence while moving the sample through a beam sized according to nano spatial resolution, providing elemental distributions in a 2D projection of the sample in space." ;
           rdfs:label "NANO-XRF" ;
           <http://www.w3.org/2004/02/skos/core#altLabel> "Nano-XRF" ,
                                                          "n-XRF" ;
-          <http://www.w3.org/2004/02/skos/core#prefLabel> "Scanning Nano X-ray fluorescence" .
+          <http://www.w3.org/2004/02/skos/core#prefLabel> "Scanning Nano X-ray Fluorescence" .
 
 
 ###  https://w3id.org/PaN/ESRFET#NFP
