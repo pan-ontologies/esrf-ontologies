@@ -20,6 +20,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `rdfs:comment` for all classes and object properties that had none.
 - New `characteristic_x-ray_emission` equivalent to deprecated `fluorescence` (IUPAC Gold Book).
 - New `simultaneous_reference` equivalent to deprecated `simultanious_reference`.
+- MACRO-, MICRO- and NANO-XAS, -XANES and -EXAFS, and MACRO-XRD: new techniques.
 - LAUE, LAUE-MX and SMAD: new techniques.
 - New `crystalline_sample`, `data_analysis` with `sad_analysis` and `mad_analysis`, and `analyses_data`.
 - New `polychromatic_beam`, parent of `pink_beam` and `white_beam`.
@@ -34,6 +35,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Vacuum ranges follow ISO 3529-1.
 - `macro_sample_spatial_resolution`: more than 500 µm instead of more than 100 µm.
 - `ramp_compression` and `shock_compression`: defined by the absence or presence of a shock front instead of strain rates.
+- MACRO-XRF, MICRO-XRF, NANO-XRF, MICRO-XRD and NANO-XRD: labels and descriptions.
 - MX, SMX, SAD, MAD, TR-MX and TR-SSX: semantic definition.
 - SSX: requires `crystalline_sample`.
 - MAD: description.
