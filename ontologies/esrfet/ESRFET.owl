@@ -4128,10 +4128,6 @@
         <Class IRI="#named_photon_energy_ranges"/>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#TR-SSX"/>
-        <Class IRI="#experimental_technique"/>
-    </SubClassOf>
-    <SubClassOf>
         <Class IRI="#experimental_technique"/>
         <ObjectMaxCardinality cardinality="1">
             <ObjectProperty IRI="#measures_interaction_result_property"/>
