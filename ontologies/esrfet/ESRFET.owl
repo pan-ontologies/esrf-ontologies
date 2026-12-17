@@ -6578,6 +6578,16 @@ The second definition is chosen for this technique.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#analyses_data</IRI>
+        <Literal>Relates an experimental technique to the data analysis that is applied to its measured data to obtain the result of the experiment.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#analyses_data</IRI>
+        <Literal>analyses data</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#analyzer_crystal</IRI>
         <Literal>The technique detects photons or particles after an analyzer crystal. The crystal diffracts to the detector only the photons or particles in a narrow range of energy and direction (Bragg condition).</Literal>
     </AnnotationAssertion>
@@ -6697,9 +6707,19 @@ The second definition is chosen for this technique.</Literal>
         <Literal>A sample made of one or more crystals, e.g. a single crystal or many micro- or nano-crystals.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#crystalline_sample</IRI>
+        <Literal>crystalline sample</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#data_analysis</IRI>
         <Literal>The way the measured data are analysed to obtain the result of the experiment.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#data_analysis</IRI>
+        <Literal>data analysis</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -7271,6 +7291,11 @@ Resolving power (Δ2θ/2θ)</Literal>
         <Literal>macro sample spatial resolution</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#mad_analysis</IRI>
+        <Literal>MAD analysis</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#magnetic_field</IRI>
         <Literal>A magnetic field applied to the sample during the measurement.</Literal>
@@ -7536,6 +7561,11 @@ Resolving power (Δ2θ/2θ)</Literal>
         <Literal>Photon energy bandwidth broad enough to contain multiple wavelengths (pink or white beam).</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#polychromatic_beam</IRI>
+        <Literal>polychromatic beam</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#polycrystalline_sample</IRI>
         <Literal>A solid that is made of many small crystals (grains) with different orientations.</Literal>
@@ -7639,6 +7669,11 @@ Resolving power (Δ2θ/2θ)</Literal>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#right_circular_polarization</IRI>
         <Literal>right circular polarization</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#sad_analysis</IRI>
+        <Literal>SAD analysis</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
