@@ -7684,7 +7684,7 @@ Resolving power (Δ2θ/2θ)</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#sad_analysis</IRI>
-        <Literal>Treat Friedel pairs as non-equivalent in order to determine phases experimentally</Literal>
+        <Literal>Treat Friedel pairs as non-equivalent in order to determine phases experimentally at a single incident beam energy</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
