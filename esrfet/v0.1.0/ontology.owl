@@ -186,6 +186,18 @@
     
 
 
+    <!-- https://w3id.org/PaN/ESRFET#analyses_data -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/PaN/ESRFET#analyses_data">
+        <rdfs:domain rdf:resource="https://w3id.org/PaN/ESRFET#experimental_technique"/>
+        <rdfs:range rdf:resource="https://w3id.org/PaN/ESRFET#data_analysis"/>
+        <rdfs:comment>Relates an experimental technique to the data analysis that is applied to its measured data to obtain the result of the experiment.</rdfs:comment>
+        <rdfs:label>analyses data</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
     <!-- https://w3id.org/PaN/ESRFET#measures_as_a_function_of -->
 
 
@@ -1595,6 +1607,74 @@
     
 
 
+    <!-- https://w3id.org/PaN/ESRFET#LAUE -->
+
+
+    <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#LAUE">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/PaN/ESRFET#experimental_technique"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_result_of_interaction"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_input"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#polychromatic_beam"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_input"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#x-ray"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>Laue diffraction (LAUE) measures X-ray diffraction from a stationary crystal illuminated with a polychromatic (white or pink) beam, recording many reflections in a single exposure.</rdfs:comment>
+        <rdfs:label>LAUE</rdfs:label>
+        <skos:prefLabel>Laue diffraction</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/PaN/ESRFET#LAUE-MX -->
+
+
+    <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#LAUE-MX">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/PaN/ESRFET#experimental_technique"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_result_of_interaction"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_input"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#polychromatic_beam"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_input"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#x-ray"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_type"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#biological_sample"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_type"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#crystalline_sample"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>Laue Macromolecular Crystallography (LAUE-MX) measures X-ray diffraction from crystals of biological macromolecules with a polychromatic (white or pink) beam, recording many reflections in a single short exposure.</rdfs:comment>
+        <rdfs:label>LAUE-MX</rdfs:label>
+        <skos:prefLabel>Laue Macromolecular Crystallography</skos:prefLabel>
+    </owl:Class>
+    
+
+
     <!-- https://w3id.org/PaN/ESRFET#LDDS-XAS -->
 
 
@@ -1875,8 +1955,38 @@
 
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#MAD">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#experimental_technique"/>
-        <rdfs:comment>Multi-wavelength Anomalous Dispersion (MAD) measures diffraction at multiple X-ray wavelengths around an absorption edge to use anomalous scattering differences for more accurate phase determination in crystallography.</rdfs:comment>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/PaN/ESRFET#experimental_technique"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#analyses_data"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#mad_analysis"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_incident_energies"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_result_of_interaction"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_input"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#x-ray"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_type"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#biological_sample"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_type"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#crystalline_sample"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>Multi-wavelength Anomalous Dispersion (MAD) measures diffraction at multiple X-ray wavelengths around an absorption edge to use anomalous scattering differences for phase determination in crystallography.</rdfs:comment>
         <rdfs:label>MAD</rdfs:label>
         <skos:prefLabel>Multi-wavelength Anomalous Dispersion</skos:prefLabel>
     </owl:Class>
@@ -2117,7 +2227,29 @@
 
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#MX">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#experimental_technique"/>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/PaN/ESRFET#experimental_technique"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_result_of_interaction"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_input"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#x-ray"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_type"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#biological_sample"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_type"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#crystalline_sample"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
         <rdfs:comment>Macromolecular Crystallography (MX) measures X-ray diffraction from crystals of biological macromolecules to determine their 3D atomic structures, providing insights into protein folding, function, and interactions.</rdfs:comment>
         <rdfs:label>MX</rdfs:label>
         <skos:prefLabel>Macromolecular Crystallography</skos:prefLabel>
@@ -2722,7 +2854,33 @@
 
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#SAD">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#experimental_technique"/>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/PaN/ESRFET#experimental_technique"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#analyses_data"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#sad_analysis"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_result_of_interaction"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_input"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#x-ray"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_type"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#biological_sample"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_type"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#crystalline_sample"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
         <rdfs:comment>Single-wavelength Anomalous Diffraction (SAD) measures diffraction at one specific X-ray wavelength near an absorption edge to exploit anomalous scattering for phase determination in crystallography.</rdfs:comment>
         <rdfs:label>SAD</rdfs:label>
         <skos:prefLabel>Single-wavelength Anomalous Diffraction</skos:prefLabel>
@@ -2843,6 +3001,52 @@ The second definition is chosen for this technique.</rdfs:comment>
     
 
 
+    <!-- https://w3id.org/PaN/ESRFET#SMAD -->
+
+
+    <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#SMAD">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/PaN/ESRFET#experimental_technique"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#analyses_data"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#mad_analysis"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#detection_as_a_function_of_limited_number_of_incident_energies"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#serial_screening"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_result_of_interaction"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_input"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#x-ray"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_type"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#biological_sample"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_type"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#crystalline_sample"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>Serial Multi-wavelength Anomalous Dispersion (SMAD) measures diffraction from many small macromolecular crystals at multiple X-ray wavelengths around an absorption edge to use anomalous scattering differences for phase determination.</rdfs:comment>
+        <rdfs:label>SMAD</rdfs:label>
+        <skos:prefLabel>Serial Multi-wavelength Anomalous Dispersion</skos:prefLabel>
+    </owl:Class>
+    
+
+
     <!-- https://w3id.org/PaN/ESRFET#SMS -->
 
 
@@ -2859,7 +3063,33 @@ The second definition is chosen for this technique.</rdfs:comment>
 
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#SMX">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#experimental_technique"/>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/PaN/ESRFET#experimental_technique"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#serial_screening"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_result_of_interaction"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_input"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#x-ray"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_type"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#biological_sample"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_type"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#crystalline_sample"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
         <rdfs:comment>Serial Macromolecular Crystallography (SMX) is a subset of SSX focused on collecting diffraction data from many small macromolecular crystals, allowing high-resolution structural analysis of proteins and complexes that are challenging to crystallize.</rdfs:comment>
         <rdfs:label>SMX</rdfs:label>
         <skos:prefLabel>Serial Macromolecular Crystallography</skos:prefLabel>
@@ -2886,6 +3116,10 @@ The second definition is chosen for this technique.</rdfs:comment>
                     <owl:Restriction>
                         <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_input"/>
                         <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#x-ray"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_type"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#crystalline_sample"/>
                     </owl:Restriction>
                 </owl:intersectionOf>
             </owl:Class>
@@ -3019,7 +3253,33 @@ The second definition is chosen for this technique.</rdfs:comment>
 
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#TR-MX">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#experimental_technique"/>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/PaN/ESRFET#experimental_technique"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#detection_as_a_function_of_time"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_result_of_interaction"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_input"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#x-ray"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_type"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#biological_sample"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_type"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#crystalline_sample"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
         <rdfs:comment>Time-Resolved Macromolecular Crystallography (TR-MX) measures X-ray diffraction from macromolecular crystals at successive time points following a reaction trigger (e.g., laser pulse or substrate injection), enabling the observation of structural changes in biomolecules during a reaction or functional cycle.</rdfs:comment>
         <rdfs:label>TR-MX</rdfs:label>
         <skos:prefLabel>Time-Resolved Macromolecular Crystallography</skos:prefLabel>
@@ -3031,7 +3291,33 @@ The second definition is chosen for this technique.</rdfs:comment>
 
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#TR-SSX">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#experimental_technique"/>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/PaN/ESRFET#experimental_technique"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#detection_as_a_function_of_time"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_as_a_function_of"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#serial_screening"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#measures_result_of_interaction"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#diffraction_of_elastic_scattering"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_input"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#x-ray"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/PaN/ESRFET#requires_sample_type"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/PaN/ESRFET#crystalline_sample"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
         <rdfs:comment>Time-Resolved Serial Synchrotron Crystallography (TR-SSX) measures time-dependent diffraction from a sequence of micro- or nano-crystals, each at a slightly different time-delay after reaction initiation. By combining pump–probe triggering (e.g., laser or mix-and-inject) with high-speed fixed-target delivery and fast detectors, TR-SSX enables the reconstruction of 3D “molecular movies” that reveal structural changes in biomolecules under physiological conditions at microsecond to millisecond resolution.</rdfs:comment>
         <rdfs:label>TR-SSX</rdfs:label>
         <skos:prefLabel>Time-Resolved Serial Synchrotron Crystallography</skos:prefLabel>
@@ -4329,6 +4615,28 @@ The second definition is chosen for this technique.</rdfs:comment>
     
 
 
+    <!-- https://w3id.org/PaN/ESRFET#crystalline_sample -->
+
+
+    <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#crystalline_sample">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#sample_type"/>
+        <rdfs:comment>A sample made of one or more crystals, e.g. a single crystal or many micro- or nano-crystals.</rdfs:comment>
+        <rdfs:label>crystalline sample</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/PaN/ESRFET#data_analysis -->
+
+
+    <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#data_analysis">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#technique_property"/>
+        <rdfs:comment>The way the measured data are analysed to obtain the result of the experiment.</rdfs:comment>
+        <rdfs:label>data analysis</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- https://w3id.org/PaN/ESRFET#detected_cascade_of_events_property -->
 
 
@@ -4871,6 +5179,17 @@ Resolving power (Δ2θ/2θ)</rdfs:comment>
     
 
 
+    <!-- https://w3id.org/PaN/ESRFET#mad_analysis -->
+
+
+    <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#mad_analysis">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#data_analysis"/>
+        <rdfs:comment>Treat Friedel pairs as non-equivalent in order to determine phases experimentally at multiple incident beam energies</rdfs:comment>
+        <rdfs:label>MAD analysis</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- https://w3id.org/PaN/ESRFET#magnetic_field -->
 
 
@@ -5054,7 +5373,7 @@ Resolving power (Δ2θ/2θ)</rdfs:comment>
 
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#pink_beam">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#photon_energy_bandwidth"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#polychromatic_beam"/>
         <rdfs:comment>Relative photon energy bandwidth (ΔE/E) of approximately 1e-3 to 1e-1, typically 1e-2. For example, one undulator harmonic without a crystal monochromator, or the beam after a multilayer monochromator.</rdfs:comment>
         <rdfs:label>pink beam</rdfs:label>
     </owl:Class>
@@ -5079,6 +5398,17 @@ Resolving power (Δ2θ/2θ)</rdfs:comment>
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#detected_photon_property"/>
         <rdfs:comment>The technique measures the polarization of the detected photons.</rdfs:comment>
         <rdfs:label>polarization</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/PaN/ESRFET#polychromatic_beam -->
+
+
+    <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#polychromatic_beam">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#photon_energy_bandwidth"/>
+        <rdfs:comment>Photon energy bandwidth broad enough to contain multiple wavelengths (pink or white beam).</rdfs:comment>
+        <rdfs:label>polychromatic beam</rdfs:label>
     </owl:Class>
     
 
@@ -5157,6 +5487,17 @@ Resolving power (Δ2θ/2θ)</rdfs:comment>
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#polarization"/>
         <rdfs:comment>The technique detects right circularly polarized photons. The names left and right have opposite meanings in the optics and the IEEE conventions.</rdfs:comment>
         <rdfs:label>right circular polarization</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/PaN/ESRFET#sad_analysis -->
+
+
+    <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#sad_analysis">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#data_analysis"/>
+        <rdfs:comment>Treat Friedel pairs as non-equivalent in order to determine phases experimentally at a single incident beam energy</rdfs:comment>
+        <rdfs:label>SAD analysis</rdfs:label>
     </owl:Class>
     
 
@@ -5305,7 +5646,7 @@ and remove this class</rdfs:comment>
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#serial_screening">
         <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#space_time"/>
-        <rdfs:comment>The technique measures many similar objects and combines the data. For example, many crystals or many molecules. One object does not give enough data for the analysis.</rdfs:comment>
+        <rdfs:comment>A method of data collection where many individual samples of the same kind go through the sample input (e.g. X-ray beam) one at a time, in any way (e.g. jet, injector or fixed target). Measuring only one does not provide enough data that can be analyzed, you need many.</rdfs:comment>
         <rdfs:label>serial screening</rdfs:label>
     </owl:Class>
     
@@ -5577,7 +5918,7 @@ and remove this class</rdfs:comment>
 
 
     <owl:Class rdf:about="https://w3id.org/PaN/ESRFET#white_beam">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#photon_energy_bandwidth"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/PaN/ESRFET#polychromatic_beam"/>
         <rdfs:comment>Relative photon energy bandwidth (ΔE/E) greater than approximately 1e-1. For example, the beam of a bending magnet or a wiggler with only filters or mirrors. Energy-dispersive measurements at a fixed scattering angle can use a white beam.</rdfs:comment>
         <rdfs:label>white beam</rdfs:label>
     </owl:Class>

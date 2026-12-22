@@ -103,6 +103,14 @@ xsd:date rdf:type rdfs:Datatype .
 #    Object Properties
 #################################################################
 
+###  https://w3id.org/PaN/ESRFET#analyses_data
+:analyses_data rdf:type owl:ObjectProperty ;
+               rdfs:domain :experimental_technique ;
+               rdfs:range :data_analysis ;
+               rdfs:comment "Relates an experimental technique to the data analysis that is applied to its measured data to obtain the result of the experiment." ;
+               rdfs:label "analyses data" .
+
+
 ###  https://w3id.org/PaN/ESRFET#measures_as_a_function_of
 :measures_as_a_function_of rdf:type owl:ObjectProperty ;
                            rdfs:domain :experimental_technique ;
@@ -1196,6 +1204,60 @@ xsd:date rdf:type rdfs:Datatype .
        <http://www.w3.org/2004/02/skos/core#prefLabel> "K-edge Subtraction Tomography" .
 
 
+###  https://w3id.org/PaN/ESRFET#LAUE
+:LAUE rdf:type owl:Class ;
+      owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
+                                                 [ rdf:type owl:Restriction ;
+                                                   owl:onProperty :measures_result_of_interaction ;
+                                                   owl:someValuesFrom :diffraction_of_elastic_scattering
+                                                 ]
+                                                 [ rdf:type owl:Restriction ;
+                                                   owl:onProperty :requires_sample_input ;
+                                                   owl:someValuesFrom :polychromatic_beam
+                                                 ]
+                                                 [ rdf:type owl:Restriction ;
+                                                   owl:onProperty :requires_sample_input ;
+                                                   owl:someValuesFrom :x-ray
+                                                 ]
+                                               ) ;
+                            rdf:type owl:Class
+                          ] ;
+      rdfs:comment "Laue diffraction (LAUE) measures X-ray diffraction from a stationary crystal illuminated with a polychromatic (white or pink) beam, recording many reflections in a single exposure." ;
+      rdfs:label "LAUE" ;
+      <http://www.w3.org/2004/02/skos/core#prefLabel> "Laue diffraction" .
+
+
+###  https://w3id.org/PaN/ESRFET#LAUE-MX
+:LAUE-MX rdf:type owl:Class ;
+         owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
+                                                    [ rdf:type owl:Restriction ;
+                                                      owl:onProperty :measures_result_of_interaction ;
+                                                      owl:someValuesFrom :diffraction_of_elastic_scattering
+                                                    ]
+                                                    [ rdf:type owl:Restriction ;
+                                                      owl:onProperty :requires_sample_input ;
+                                                      owl:someValuesFrom :polychromatic_beam
+                                                    ]
+                                                    [ rdf:type owl:Restriction ;
+                                                      owl:onProperty :requires_sample_input ;
+                                                      owl:someValuesFrom :x-ray
+                                                    ]
+                                                    [ rdf:type owl:Restriction ;
+                                                      owl:onProperty :requires_sample_type ;
+                                                      owl:someValuesFrom :biological_sample
+                                                    ]
+                                                    [ rdf:type owl:Restriction ;
+                                                      owl:onProperty :requires_sample_type ;
+                                                      owl:someValuesFrom :crystalline_sample
+                                                    ]
+                                                  ) ;
+                               rdf:type owl:Class
+                             ] ;
+         rdfs:comment "Laue Macromolecular Crystallography (LAUE-MX) measures X-ray diffraction from crystals of biological macromolecules with a polychromatic (white or pink) beam, recording many reflections in a single short exposure." ;
+         rdfs:label "LAUE-MX" ;
+         <http://www.w3.org/2004/02/skos/core#prefLabel> "Laue Macromolecular Crystallography" .
+
+
 ###  https://w3id.org/PaN/ESRFET#LDDS-XAS
 :LDDS-XAS rdf:type owl:Class ;
           owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
@@ -1425,8 +1487,35 @@ xsd:date rdf:type rdfs:Datatype .
 
 ###  https://w3id.org/PaN/ESRFET#MAD
 :MAD rdf:type owl:Class ;
-     rdfs:subClassOf :experimental_technique ;
-     rdfs:comment "Multi-wavelength Anomalous Dispersion (MAD) measures diffraction at multiple X-ray wavelengths around an absorption edge to use anomalous scattering differences for more accurate phase determination in crystallography." ;
+     owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty :analyses_data ;
+                                                  owl:someValuesFrom :mad_analysis
+                                                ]
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty :measures_as_a_function_of ;
+                                                  owl:someValuesFrom :detection_as_a_function_of_limited_number_of_incident_energies
+                                                ]
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty :measures_result_of_interaction ;
+                                                  owl:someValuesFrom :diffraction_of_elastic_scattering
+                                                ]
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty :requires_sample_input ;
+                                                  owl:someValuesFrom :x-ray
+                                                ]
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty :requires_sample_type ;
+                                                  owl:someValuesFrom :biological_sample
+                                                ]
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty :requires_sample_type ;
+                                                  owl:someValuesFrom :crystalline_sample
+                                                ]
+                                              ) ;
+                           rdf:type owl:Class
+                         ] ;
+     rdfs:comment "Multi-wavelength Anomalous Dispersion (MAD) measures diffraction at multiple X-ray wavelengths around an absorption edge to use anomalous scattering differences for phase determination in crystallography." ;
      rdfs:label "MAD" ;
      <http://www.w3.org/2004/02/skos/core#prefLabel> "Multi-wavelength Anomalous Dispersion" .
 
@@ -1616,7 +1705,26 @@ xsd:date rdf:type rdfs:Datatype .
 
 ###  https://w3id.org/PaN/ESRFET#MX
 :MX rdf:type owl:Class ;
-    rdfs:subClassOf :experimental_technique ;
+    owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
+                                               [ rdf:type owl:Restriction ;
+                                                 owl:onProperty :measures_result_of_interaction ;
+                                                 owl:someValuesFrom :diffraction_of_elastic_scattering
+                                               ]
+                                               [ rdf:type owl:Restriction ;
+                                                 owl:onProperty :requires_sample_input ;
+                                                 owl:someValuesFrom :x-ray
+                                               ]
+                                               [ rdf:type owl:Restriction ;
+                                                 owl:onProperty :requires_sample_type ;
+                                                 owl:someValuesFrom :biological_sample
+                                               ]
+                                               [ rdf:type owl:Restriction ;
+                                                 owl:onProperty :requires_sample_type ;
+                                                 owl:someValuesFrom :crystalline_sample
+                                               ]
+                                             ) ;
+                          rdf:type owl:Class
+                        ] ;
     rdfs:comment "Macromolecular Crystallography (MX) measures X-ray diffraction from crystals of biological macromolecules to determine their 3D atomic structures, providing insights into protein folding, function, and interactions." ;
     rdfs:label "MX" ;
     <http://www.w3.org/2004/02/skos/core#prefLabel> "Macromolecular Crystallography" .
@@ -2085,7 +2193,30 @@ xsd:date rdf:type rdfs:Datatype .
 
 ###  https://w3id.org/PaN/ESRFET#SAD
 :SAD rdf:type owl:Class ;
-     rdfs:subClassOf :experimental_technique ;
+     owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty :analyses_data ;
+                                                  owl:someValuesFrom :sad_analysis
+                                                ]
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty :measures_result_of_interaction ;
+                                                  owl:someValuesFrom :diffraction_of_elastic_scattering
+                                                ]
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty :requires_sample_input ;
+                                                  owl:someValuesFrom :x-ray
+                                                ]
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty :requires_sample_type ;
+                                                  owl:someValuesFrom :biological_sample
+                                                ]
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty :requires_sample_type ;
+                                                  owl:someValuesFrom :crystalline_sample
+                                                ]
+                                              ) ;
+                           rdf:type owl:Class
+                         ] ;
      rdfs:comment "Single-wavelength Anomalous Diffraction (SAD) measures diffraction at one specific X-ray wavelength near an absorption edge to exploit anomalous scattering for phase determination in crystallography." ;
      rdfs:label "SAD" ;
      <http://www.w3.org/2004/02/skos/core#prefLabel> "Single-wavelength Anomalous Diffraction" .
@@ -2183,6 +2314,45 @@ The second definition is chosen for this technique.""" ;
        <http://www.w3.org/2004/02/skos/core#prefLabel> "Selectively Induced X-ray Emission Spectroscopy" .
 
 
+###  https://w3id.org/PaN/ESRFET#SMAD
+:SMAD rdf:type owl:Class ;
+      owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
+                                                 [ rdf:type owl:Restriction ;
+                                                   owl:onProperty :analyses_data ;
+                                                   owl:someValuesFrom :mad_analysis
+                                                 ]
+                                                 [ rdf:type owl:Restriction ;
+                                                   owl:onProperty :measures_as_a_function_of ;
+                                                   owl:someValuesFrom :detection_as_a_function_of_limited_number_of_incident_energies
+                                                 ]
+                                                 [ rdf:type owl:Restriction ;
+                                                   owl:onProperty :measures_as_a_function_of ;
+                                                   owl:someValuesFrom :serial_screening
+                                                 ]
+                                                 [ rdf:type owl:Restriction ;
+                                                   owl:onProperty :measures_result_of_interaction ;
+                                                   owl:someValuesFrom :diffraction_of_elastic_scattering
+                                                 ]
+                                                 [ rdf:type owl:Restriction ;
+                                                   owl:onProperty :requires_sample_input ;
+                                                   owl:someValuesFrom :x-ray
+                                                 ]
+                                                 [ rdf:type owl:Restriction ;
+                                                   owl:onProperty :requires_sample_type ;
+                                                   owl:someValuesFrom :biological_sample
+                                                 ]
+                                                 [ rdf:type owl:Restriction ;
+                                                   owl:onProperty :requires_sample_type ;
+                                                   owl:someValuesFrom :crystalline_sample
+                                                 ]
+                                               ) ;
+                            rdf:type owl:Class
+                          ] ;
+      rdfs:comment "Serial Multi-wavelength Anomalous Dispersion (SMAD) measures diffraction from many small macromolecular crystals at multiple X-ray wavelengths around an absorption edge to use anomalous scattering differences for phase determination." ;
+      rdfs:label "SMAD" ;
+      <http://www.w3.org/2004/02/skos/core#prefLabel> "Serial Multi-wavelength Anomalous Dispersion" .
+
+
 ###  https://w3id.org/PaN/ESRFET#SMS
 :SMS rdf:type owl:Class ;
      rdfs:subClassOf :experimental_technique ;
@@ -2193,7 +2363,30 @@ The second definition is chosen for this technique.""" ;
 
 ###  https://w3id.org/PaN/ESRFET#SMX
 :SMX rdf:type owl:Class ;
-     rdfs:subClassOf :experimental_technique ;
+     owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty :measures_as_a_function_of ;
+                                                  owl:someValuesFrom :serial_screening
+                                                ]
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty :measures_result_of_interaction ;
+                                                  owl:someValuesFrom :diffraction_of_elastic_scattering
+                                                ]
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty :requires_sample_input ;
+                                                  owl:someValuesFrom :x-ray
+                                                ]
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty :requires_sample_type ;
+                                                  owl:someValuesFrom :biological_sample
+                                                ]
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty :requires_sample_type ;
+                                                  owl:someValuesFrom :crystalline_sample
+                                                ]
+                                              ) ;
+                           rdf:type owl:Class
+                         ] ;
      rdfs:comment "Serial Macromolecular Crystallography (SMX) is a subset of SSX focused on collecting diffraction data from many small macromolecular crystals, allowing high-resolution structural analysis of proteins and complexes that are challenging to crystallize." ;
      rdfs:label "SMX" ;
      <http://www.w3.org/2004/02/skos/core#prefLabel> "Serial Macromolecular Crystallography" .
@@ -2213,6 +2406,10 @@ The second definition is chosen for this technique.""" ;
                                                 [ rdf:type owl:Restriction ;
                                                   owl:onProperty :requires_sample_input ;
                                                   owl:someValuesFrom :x-ray
+                                                ]
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty :requires_sample_type ;
+                                                  owl:someValuesFrom :crystalline_sample
                                                 ]
                                               ) ;
                            rdf:type owl:Class
@@ -2317,7 +2514,30 @@ The second definition is chosen for this technique.""" ;
 
 ###  https://w3id.org/PaN/ESRFET#TR-MX
 :TR-MX rdf:type owl:Class ;
-       rdfs:subClassOf :experimental_technique ;
+       owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
+                                                  [ rdf:type owl:Restriction ;
+                                                    owl:onProperty :measures_as_a_function_of ;
+                                                    owl:someValuesFrom :detection_as_a_function_of_time
+                                                  ]
+                                                  [ rdf:type owl:Restriction ;
+                                                    owl:onProperty :measures_result_of_interaction ;
+                                                    owl:someValuesFrom :diffraction_of_elastic_scattering
+                                                  ]
+                                                  [ rdf:type owl:Restriction ;
+                                                    owl:onProperty :requires_sample_input ;
+                                                    owl:someValuesFrom :x-ray
+                                                  ]
+                                                  [ rdf:type owl:Restriction ;
+                                                    owl:onProperty :requires_sample_type ;
+                                                    owl:someValuesFrom :biological_sample
+                                                  ]
+                                                  [ rdf:type owl:Restriction ;
+                                                    owl:onProperty :requires_sample_type ;
+                                                    owl:someValuesFrom :crystalline_sample
+                                                  ]
+                                                ) ;
+                             rdf:type owl:Class
+                           ] ;
        rdfs:comment "Time-Resolved Macromolecular Crystallography (TR-MX) measures X-ray diffraction from macromolecular crystals at successive time points following a reaction trigger (e.g., laser pulse or substrate injection), enabling the observation of structural changes in biomolecules during a reaction or functional cycle." ;
        rdfs:label "TR-MX" ;
        <http://www.w3.org/2004/02/skos/core#prefLabel> "Time-Resolved Macromolecular Crystallography" .
@@ -2325,7 +2545,30 @@ The second definition is chosen for this technique.""" ;
 
 ###  https://w3id.org/PaN/ESRFET#TR-SSX
 :TR-SSX rdf:type owl:Class ;
-        rdfs:subClassOf :experimental_technique ;
+        owl:equivalentClass [ owl:intersectionOf ( :experimental_technique
+                                                   [ rdf:type owl:Restriction ;
+                                                     owl:onProperty :measures_as_a_function_of ;
+                                                     owl:someValuesFrom :detection_as_a_function_of_time
+                                                   ]
+                                                   [ rdf:type owl:Restriction ;
+                                                     owl:onProperty :measures_as_a_function_of ;
+                                                     owl:someValuesFrom :serial_screening
+                                                   ]
+                                                   [ rdf:type owl:Restriction ;
+                                                     owl:onProperty :measures_result_of_interaction ;
+                                                     owl:someValuesFrom :diffraction_of_elastic_scattering
+                                                   ]
+                                                   [ rdf:type owl:Restriction ;
+                                                     owl:onProperty :requires_sample_input ;
+                                                     owl:someValuesFrom :x-ray
+                                                   ]
+                                                   [ rdf:type owl:Restriction ;
+                                                     owl:onProperty :requires_sample_type ;
+                                                     owl:someValuesFrom :crystalline_sample
+                                                   ]
+                                                 ) ;
+                              rdf:type owl:Class
+                            ] ;
         rdfs:comment "Time-Resolved Serial Synchrotron Crystallography (TR-SSX) measures time-dependent diffraction from a sequence of micro- or nano-crystals, each at a slightly different time-delay after reaction initiation. By combining pump–probe triggering (e.g., laser or mix-and-inject) with high-speed fixed-target delivery and fast detectors, TR-SSX enables the reconstruction of 3D “molecular movies” that reveal structural changes in biomolecules under physiological conditions at microsecond to millisecond resolution." ;
         rdfs:label "TR-SSX" ;
         <http://www.w3.org/2004/02/skos/core#prefLabel> "Time-Resolved Serial Synchrotron Crystallography" .
@@ -3311,6 +3554,20 @@ The second definition is chosen for this technique.""" ;
                        rdfs:label "cryogenic temperature" .
 
 
+###  https://w3id.org/PaN/ESRFET#crystalline_sample
+:crystalline_sample rdf:type owl:Class ;
+                    rdfs:subClassOf :sample_type ;
+                    rdfs:comment "A sample made of one or more crystals, e.g. a single crystal or many micro- or nano-crystals." ;
+                    rdfs:label "crystalline sample" .
+
+
+###  https://w3id.org/PaN/ESRFET#data_analysis
+:data_analysis rdf:type owl:Class ;
+               rdfs:subClassOf :technique_property ;
+               rdfs:comment "The way the measured data are analysed to obtain the result of the experiment." ;
+               rdfs:label "data analysis" .
+
+
 ###  https://w3id.org/PaN/ESRFET#detected_cascade_of_events_property
 :detected_cascade_of_events_property rdf:type owl:Class ;
                                      rdfs:subClassOf :technique_property ;
@@ -3667,6 +3924,13 @@ Resolving power (Δ2θ/2θ)""" ;
                                  rdfs:label "macro sample spatial resolution" .
 
 
+###  https://w3id.org/PaN/ESRFET#mad_analysis
+:mad_analysis rdf:type owl:Class ;
+              rdfs:subClassOf :data_analysis ;
+              rdfs:comment "Treat Friedel pairs as non-equivalent in order to determine phases experimentally at multiple incident beam energies" ;
+              rdfs:label "MAD analysis" .
+
+
 ###  https://w3id.org/PaN/ESRFET#magnetic_field
 :magnetic_field rdf:type owl:Class ;
                 rdfs:subClassOf :sample_input ;
@@ -3784,7 +4048,7 @@ Resolving power (Δ2θ/2θ)""" ;
 
 ###  https://w3id.org/PaN/ESRFET#pink_beam
 :pink_beam rdf:type owl:Class ;
-           rdfs:subClassOf :photon_energy_bandwidth ;
+           rdfs:subClassOf :polychromatic_beam ;
            rdfs:comment "Relative photon energy bandwidth (ΔE/E) of approximately 1e-3 to 1e-1, typically 1e-2. For example, one undulator harmonic without a crystal monochromator, or the beam after a multilayer monochromator." ;
            rdfs:label "pink beam" .
 
@@ -3801,6 +4065,13 @@ Resolving power (Δ2θ/2θ)""" ;
               rdfs:subClassOf :detected_photon_property ;
               rdfs:comment "The technique measures the polarization of the detected photons." ;
               rdfs:label "polarization" .
+
+
+###  https://w3id.org/PaN/ESRFET#polychromatic_beam
+:polychromatic_beam rdf:type owl:Class ;
+                    rdfs:subClassOf :photon_energy_bandwidth ;
+                    rdfs:comment "Photon energy bandwidth broad enough to contain multiple wavelengths (pink or white beam)." ;
+                    rdfs:label "polychromatic beam" .
 
 
 ###  https://w3id.org/PaN/ESRFET#polycrystalline_sample
@@ -3851,6 +4122,13 @@ Resolving power (Δ2θ/2θ)""" ;
                              rdfs:subClassOf :polarization ;
                              rdfs:comment "The technique detects right circularly polarized photons. The names left and right have opposite meanings in the optics and the IEEE conventions." ;
                              rdfs:label "right circular polarization" .
+
+
+###  https://w3id.org/PaN/ESRFET#sad_analysis
+:sad_analysis rdf:type owl:Class ;
+              rdfs:subClassOf :data_analysis ;
+              rdfs:comment "Treat Friedel pairs as non-equivalent in order to determine phases experimentally at a single incident beam energy" ;
+              rdfs:label "SAD analysis" .
 
 
 ###  https://w3id.org/PaN/ESRFET#sample_compression
@@ -3947,7 +4225,7 @@ and remove this class""" ;
 ###  https://w3id.org/PaN/ESRFET#serial_screening
 :serial_screening rdf:type owl:Class ;
                   rdfs:subClassOf :space_time ;
-                  rdfs:comment "The technique measures many similar objects and combines the data. For example, many crystals or many molecules. One object does not give enough data for the analysis." ;
+                  rdfs:comment "A method of data collection where many individual samples of the same kind go through the sample input (e.g. X-ray beam) one at a time, in any way (e.g. jet, injector or fixed target). Measuring only one does not provide enough data that can be analyzed, you need many." ;
                   rdfs:label "serial screening" .
 
 
@@ -4123,7 +4401,7 @@ and remove this class""" ;
 
 ###  https://w3id.org/PaN/ESRFET#white_beam
 :white_beam rdf:type owl:Class ;
-            rdfs:subClassOf :photon_energy_bandwidth ;
+            rdfs:subClassOf :polychromatic_beam ;
             rdfs:comment "Relative photon energy bandwidth (ΔE/E) greater than approximately 1e-1. For example, the beam of a bending magnet or a wiggler with only filters or mirrors. Energy-dispersive measurements at a fixed scattering angle can use a white beam." ;
             rdfs:label "white beam" .
 
